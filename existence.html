@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15121d">
+<title>存在的重量｜思想的邊界</title>
+
+<style>
+*{box-sizing:border-box}
+:root{
+--bg:#15121d;
+--panel:#231d2e;
+--gold:#d2bb91;
+--purple:#c6a5ed;
+--text:#f2edf8;
+--muted:#b5a9bf;
+--border:#50415c
+}
+body{
+margin:0;
+min-height:100vh;
+background:radial-gradient(ellipse at top,#403040,var(--bg) 65%);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif
+}
+main{max-width:620px;margin:auto;padding:24px 15px 50px}
+.panel{
+padding:28px 20px;
+background:var(--panel);
+border:1px solid var(--border);
+border-radius:24px;
+box-shadow:0 20px 60px #0005
+}
+.center{text-align:center}
+.hidden{display:none!important}
+.english{
+color:var(--purple);
+letter-spacing:3px;
+font-size:11px;
+line-height:2
+}
+h1{color:var(--gold);font-size:32px;letter-spacing:4px}
+h2{font-size:23px;line-height:1.7}
+h3{color:var(--gold);font-size:17px;line-height:1.6}
+p{line-height:1.9}
+.muted{color:var(--muted);font-size:13px}
+.divider{height:1px;background:var(--border);margin:26px 0}
+.home-link{
+display:inline-block;
+margin-bottom:20px;
+color:var(--gold);
+font-size:13px;
+text-decoration:none
+}
+.symbol{width:155px;margin:10px auto 20px}
+button{
+display:block;
+width:100%;
+padding:16px;
+margin-top:12px;
+border:1px solid var(--border);
+border-radius:13px;
+font:inherit;
+line-height:1.7;
+cursor:pointer;
+touch-action:manipulation
+}
+.primary{
+background:linear-gradient(135deg,#d2bb91,#ab8e64);
+color:#221b23;
+font-weight:700;
+border:0
+}
+.secondary{color:var(--muted);background:transparent}
+.option{
+display:flex;
+align-items:center;
+gap:13px;
+background:#30263b;
+color:var(--text);
+text-align:left
+}
+.option:hover,.option:focus-visible,.option.selected{
+background:#47354f;
+border-color:var(--gold)
+}
+.letter{color:var(--gold);font-size:19px;flex-shrink:0}
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+margin:26px 0;
+gap:5px
+}
+.stats strong{color:var(--gold);display:block;font-size:25px}
+.stats span{font-size:12px;color:var(--muted)}
+.tags{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tag{
+border:1px solid var(--border);
+border-radius:10px;
+padding:12px 6px;
+color:var(--muted);
+font-size:13px
+}
+.progress{
+height:6px;
+background:#44364e;
+border-radius:9px;
+overflow:hidden;
+margin:15px 0 25px
+}
+.progress-fill{
+background:var(--gold);
+height:100%;
+transition:width .25s
+}
+.question-count{
+display:flex;
+justify-content:space-between;
+color:var(--purple);
+font-size:12px;
+letter-spacing:2px
+}
+.radar{width:100%;max-width:460px;display:block;margin:15px auto}
+.result-title{
+color:var(--gold);
+font-size:28px;
+line-height:1.6;
+margin:14px 0
+}
+.score-row{margin:18px 0}
+.score-label{
+display:flex;
+justify-content:space-between;
+gap:12px;
+font-size:14px;
+margin-bottom:8px
+}
+.bar{height:7px;border-radius:9px;background:#42354e;overflow:hidden}
+.bar-fill{height:100%;border-radius:9px}
+.analysis{
+margin:18px 0;
+padding:18px;
+background:#30263c;
+border-radius:12px;
+border-left:3px solid var(--gold)
+}
+.analysis p{font-size:14px}
+.notice{
+color:var(--muted);
+font-size:11px;
+text-align:center;
+line-height:1.9
+}
+.quote{
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+padding:24px 8px;
+margin:30px 0;
+color:var(--gold);
+text-align:center;
+line-height:2;
+font-size:16px
+}
+.reading-reason{
+font-size:13px;
+color:var(--muted);
+line-height:1.8
+}
+a{color:var(--purple)}
+@media(prefers-reduced-motion:reduce){
+*{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 160 160"
+fill="none" stroke="#d2bb91">
+
+<circle cx="80" cy="80" r="74" opacity=".25"/>
+<circle cx="80" cy="80" r="59" opacity=".4"/>
+
+<path d="M48 28 H112
+C112 55 92 63 80 80
+C68 97 48 105 48 132
+H112
+C112 105 92 97 80 80
+C68 63 48 55 48 28 Z"
+stroke-width="1.4"/>
+
+<path d="M57 43 H103 L80 71 Z"
+fill="#d2bb91" opacity=".3"/>
+
+<path d="M57 122 H103 L80 99 Z"
+fill="#d2bb91" opacity=".65"/>
+
+<circle cx="80" cy="87" r="2"
+fill="#d2bb91"/>
+
+<circle cx="80" cy="80" r="39"
+stroke-dasharray="2 8" opacity=".4"/>
+
+</svg>
+
+<div class="english">THE WEIGHT OF EXISTENCE</div>
+
+<h1>存在的重量</h1>
+
+<p>
+倘若生命沒有既定的意義，<br>
+你還願意賦予它重量嗎？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>20</strong><span>思想情境題</span></div>
+<div><strong>6</strong><span>存在觀維度</span></div>
+<div><strong>5–7</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+<div class="tag">存在主義</div>
+<div class="tag">荒謬主義</div>
+<div class="tag">存在虛無主義</div>
+<div class="tag">生命肯定</div>
+<div class="tag">超越性意義</div>
+<div class="tag">人本意義</div>
+</div>
+
+<p class="muted">
+本測驗涉及苦難、死亡與生命意義的哲學思考。<br>
+你可以隨時停止，不必勉強自己回答。<br><br>
+沒有標準答案。<br>
+請選擇最接近自己真實想法的選項。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+開始存在探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+情境選擇・六維度存在觀分析
+</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+<h3 id="category"></h3>
+<h2 id="question"></h2>
+
+<p class="muted">
+請選擇最符合你想法的選項。
+</p>
+
+<div id="options"></div>
+
+<button class="secondary" id="back"
+onclick="previousQuestion()">
+← 上一題
+</button>
+
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+<div class="english">THE WEIGHT OF YOUR EXISTENCE</div>
+<h2>你的存在觀圖譜</h2>
+<div id="resultTitle" class="result-title"></div>
+<p id="resultSubtitle" class="muted"></p>
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 420 420"
+role="img"
+aria-label="六維度存在觀雷達圖">
+</svg>
+
+<p class="notice">
+六個思想維度獨立計分，
+百分比總和不必等於100%。
+</p>
+
+<div class="divider"></div>
+
+<div class="english">EXISTENTIAL RANKING</div>
+<h2>存在觀契合度排名</h2>
+<div id="scores"></div>
+
+<div class="divider"></div>
+
+<div class="english">CONVERGENCE OF THOUGHT</div>
+<h2>思想交會</h2>
+<div id="convergence"></div>
+
+<div class="divider"></div>
+
+<div class="english">PHILOSOPHICAL TENSION</div>
+<h2>思想張力</h2>
+<div id="tension"></div>
+
+<div class="divider"></div>
+
+<div class="english">YOUR EXISTENTIAL PERSPECTIVE</div>
+<h2>你的主要存在觀</h2>
+<div id="analysis"></div>
+
+<div class="divider"></div>
+
+<div class="english">FURTHER READING</div>
+<h2>延伸閱讀</h2>
+
+<p class="muted">
+測驗不是思想探索的終點。
+以下著作與學術資料，
+或許能陪伴你繼續追尋自己的問題。
+</p>
+
+<div id="reading"></div>
+
+<div class="quote">
+生命不必先被解釋，<br>
+才值得被經歷。
+</div>
+
+<button class="primary" onclick="shareResult()">
+分享我的存在觀圖譜
+</button>
+
+<button class="secondary" onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary"
+onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+本測驗為哲學思想探索用途。<br><br>
+六種維度為平台自行設計的探索性分類，
+並非互相排斥的哲學流派。<br><br>
+存在虛無主義的高分不代表憂鬱、
+絕望、自傷風險或心理疾病。
+生命肯定的低分也不代表心理健康異常。<br><br>
+權重未經學術信度與效度驗證，
+不得作為臨床診斷或心理健康評估。<br><br>
+本站不主動蒐集作答資料。
+</p>
+
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 存在主義
+// 1 荒謬主義
+// 2 存在虛無主義
+// 3 生命肯定
+// 4 超越性意義
+// 5 人本意義
+//
+// 4 高度契合
+// 3 明顯契合
+// 2 部分契合
+// 1 少量共通性
+// 0 未反映該維度
+//
+// 存在虛無主義只評估對客觀、
+// 終極生命意義的哲學立場，
+// 不評估悲觀程度或心理健康。
+
+const bank=[
+
+// 第一章：活著的理由
+
+{
+c:"沒有目標的清晨",
+q:"假如某天醒來，你發現自己沒有任何必須完成的事情，你會如何度過這一天？",
+a:[
+["尋找一件自己真正想做的事，重新建立生活方向。",[4,2,0,2,0,1]],
+["即使沒有目的，也可以享受這一天的經歷。",[2,4,1,4,0,1]],
+["不必刻意安排，生活本來就不一定需要目標。",[1,3,2,2,0,0]],
+["將時間留給自己重視的人，或做一些對他人有意義的事。",[2,1,0,3,1,4]]
+]
+},
+
+{
+c:"被安排的人生",
+q:"假如你按照家人與社會的期待生活，獲得了人人羨慕的成就，卻始終感受不到滿足，你會？",
+a:[
+["重新選擇自己真正想要的人生。",[4,2,0,3,0,1]],
+["思考成就與滿足是否本來就沒有必然關係。",[2,3,2,1,0,1]],
+["尋找超越物質成就的精神價值。",[1,0,0,2,4,1]],
+["重新檢視自己與他人、生活之間的連結。",[2,1,0,3,1,4]]
+]
+},
+
+{
+c:"存在的必要性",
+q:"假如有人問你：「世界上少了你，又會有什麼不同？」你會如何回答？",
+a:[
+["我不需要證明自己的存在對世界而言是必要的。",[4,3,2,2,0,0]],
+["世界未必有所不同，但我仍然可以肯定自己的存在。",[2,4,2,4,0,1]],
+["對某些與我相遇的人而言，或許會有所不同。",[1,1,0,2,0,4]],
+["個體存在的意義，可能超出我們所能理解的範圍。",[0,0,0,1,4,1]]
+]
+},
+
+{
+c:"生命的價值",
+q:"你認為一個人的生命價值應當如何衡量？",
+a:[
+["取決於他如何選擇並實踐自己的人生。",[4,1,1,2,0,1]],
+["生命不一定具有能夠客觀衡量的價值。",[2,2,4,1,0,1]],
+["取決於他與其他生命建立了怎樣的連結。",[1,1,0,2,1,4]],
+["生命本身可能具有不依賴成就與評價的神聖價值。",[0,0,0,3,4,2]]
+]
+},
+
+// 第二章：苦難與荒謬
+
+{
+c:"沒有理由的苦難",
+q:"假如一場意外摧毀了你長期努力建立的生活，而且這件事沒有任何值得安慰的理由，你會？",
+a:[
+["不強求苦難具有意義，但仍然選擇繼續生活。",[2,4,2,3,0,1]],
+["思考自己能否重新決定往後的人生。",[4,2,0,3,0,1]],
+["接受這件事可能只是毫無目的地發生了。",[1,3,3,1,0,0]],
+["尋找能夠支持自己的信念與精神力量。",[1,0,0,2,4,2]]
+]
+},
+
+{
+c:"徒勞的努力",
+q:"假如你花費十年完成一件作品，卻知道它終究會消失，你還願意繼續創作嗎？",
+a:[
+["願意，創作是我自主選擇的人生方式。",[4,2,1,3,0,0]],
+["願意，即使結果終將消失，創作仍值得進行。",[2,4,1,3,0,1]],
+["我不認為作品必須永恆才能具有當下的價值。",[2,3,2,4,0,1]],
+["如果它曾經影響或陪伴其他人，我便認為值得。",[1,1,0,3,1,4]]
+]
+},
+
+{
+c:"世界的不公平",
+q:"當你發現善良的人未必得到善報，而傷害他人的人也可能生活幸福，你會？",
+a:[
+["承認世界沒有義務按照人類的道德期待運作。",[1,4,3,1,0,0]],
+["即使世界不公平，我仍然可以選擇自己的行為。",[4,3,1,2,0,2]],
+["相信現實中的不公平未必是價值判斷的終點。",[1,1,0,1,3,2]],
+["正因世界不公平，人與人之間的關懷才更加重要。",[2,3,1,2,1,4]]
+]
+},
+
+{
+c:"無法改變的過去",
+q:"如果你有機會抹去人生中最痛苦的一段經歷，但同時會改變如今的自己，你會？",
+a:[
+["保留現在的人生，包含那些不完美的經歷。",[2,3,0,4,1,1]],
+["選擇改變過去，因為痛苦本身不必具有特殊意義。",[3,2,2,1,0,0]],
+["依照自己真正重視的價值作出選擇，而不是被過去束縛。",[4,2,1,2,0,1]],
+["考慮這段經歷是否讓我更加理解其他人的處境。",[2,1,0,2,1,4]]
+]
+},
+
+// 第三章：時間與死亡
+
+{
+c:"無人記得的存在",
+q:"假如你知道百年之後，世上將不再有人記得你的名字，你會如何看待自己現在的人生？",
+a:[
+["不影響我決定自己想成為怎樣的人。",[4,2,1,3,0,0]],
+["遺忘是自然的結果，生命不必留下永恆的痕跡。",[1,3,2,2,0,0]],
+["即使無人記得，曾經存在過的經歷依然值得肯定。",[2,3,1,4,0,1]],
+["被記住並非最重要的，曾經給予他人的影響才是。",[1,1,0,2,1,4]]
+]
+},
+
+{
+c:"永恆的生命",
+q:"如果你可以永遠活著，卻必須不斷經歷相遇、離別與變化，你會如何看待？",
+a:[
+["永恆意味著我有更多機會重新選擇自己的人生。",[4,1,0,3,0,1]],
+["活得再久，也不會因此獲得客觀的生命意義。",[1,2,4,1,0,0]],
+["無論時間長短，我都更重視生命本身的體驗。",[2,3,1,4,0,1]],
+["我會思考永恆的存在是否具有更深層的精神意義。",[1,0,0,1,4,1]]
+]
+},
+
+{
+c:"生命的終點",
+q:"當你想到死亡終究無法避免時，哪一種想法最接近你？",
+a:[
+["正因時間有限，我更應該自主決定如何生活。",[4,2,0,3,0,1]],
+["死亡不必成為解釋生命意義的理由。",[2,3,2,1,0,0]],
+["死亡並不抹去我曾經感受過的幸福與痛苦。",[2,3,1,4,0,2]],
+["死亡可能只是存在形式的轉變，而非一切的終結。",[0,0,0,1,4,0]]
+]
+},
+
+{
+c:"時間的交易",
+q:"假如你可以用十年的生命換取一項自己夢寐以求的成就，你最在意的是？",
+a:[
+["這項成就是否真正符合我自主選擇的人生方向。",[4,1,0,2,0,1]],
+["成就是否只是人類賦予某件事物的價值。",[2,2,3,1,0,0]],
+["為了成就而失去十年的生命體驗是否值得。",[2,2,0,4,0,1]],
+["這項成就是否能對其他人產生重要的幫助。",[1,1,0,2,1,4]]
+]
+},
+
+// 第四章：自我與他人
+
+{
+c:"身分的消失",
+q:"假如有一天，你失去了職業、財富、社會地位與所有熟悉的身分，你認為自己還剩下什麼？",
+a:[
+["重新選擇並塑造自己的可能性。",[4,2,1,2,0,0]],
+["一個不需要固定定義的存在。",[3,3,2,2,0,0]],
+["曾經經歷的一切，以及仍然能感受世界的自己。",[2,2,1,4,0,1]],
+["與他人建立的情感、記憶及關係。",[1,1,0,3,1,4]]
+]
+},
+
+{
+c:"無條件的價值",
+q:"當一個人因為疾病而失去工作能力，也無法再為社會創造經濟價值，你認為他的生命價值來自何處？",
+a:[
+["他仍有選擇如何面對自身處境的可能。",[4,2,0,2,0,2]],
+["生命本來就不應依照生產力衡量。",[2,1,0,3,1,3]],
+["生命本身值得肯定，不必透過成就證明。",[2,2,0,4,2,3]],
+["人與人之間的愛、尊重及關懷，不應以能力為條件。",[1,1,0,3,1,4]]
+]
+},
+
+{
+c:"獨自存在",
+q:"假如世界上只剩下你一個人，但你的生活所需都能得到滿足，你會如何理解此時的人生？",
+a:[
+["我依然能夠創造自己的生活方向。",[4,2,1,3,0,0]],
+["即使沒有其他人，也可以繼續體驗世界。",[2,3,1,4,0,0]],
+["失去與他人的連結，會使生命失去重要的一部分。",[1,1,0,1,0,4]],
+["即使沒有其他人，我仍可能透過信仰或精神追尋理解自己的存在。",[1,0,0,2,4,0]]
+]
+},
+
+{
+c:"被理解的渴望",
+q:"如果你發現自己最深刻的思想永遠無法被其他人完全理解，你會？",
+a:[
+["不再以他人的認同作為建立自我的必要條件。",[4,2,1,2,0,0]],
+["接受人與人之間或許永遠存在無法消除的隔閡。",[1,3,1,1,0,1]],
+["即使無法完全理解，彼此陪伴仍然具有價值。",[2,3,0,3,0,4]],
+["相信個體之間的隔閡之外，可能還存在更深層的精神連結。",[1,0,0,2,4,3]]
+]
+},
+
+// 第五章：意義的終極考驗
+
+{
+c:"完美的人生劇本",
+q:"如果有一位全知的存在願意替你安排一生，保證你幸福且不會遭遇重大失敗，你會？",
+a:[
+["拒絕，我更重視自己選擇人生的權利。",[4,2,0,2,0,0]],
+["拒絕，完美的安排未必能回答生命為何存在。",[2,4,3,1,0,0]],
+["拒絕，我願意接受真實人生包含的不確定與缺陷。",[3,3,1,4,0,1]],
+["如果這份安排具有值得信任的更高目的，我願意考慮接受。",[0,0,0,1,4,1]]
+]
+},
+
+{
+c:"意義的真偽",
+q:"假如人類所感受到的生命意義，最終都能被解釋為大腦與社會環境共同作用的結果，你會？",
+a:[
+["意義如何形成，不妨礙我自主選擇重視什麼。",[4,3,2,2,0,1]],
+["這可能說明生命並不存在獨立於人類認知之外的意義。",[2,3,4,1,0,0]],
+["即使意義具有自然成因，人與人之間的情感依然值得珍惜。",[2,2,1,3,0,4]],
+["解釋意義的形成過程，不代表已經否定超越性的意義。",[1,0,0,1,4,1]]
+]
+},
+
+{
+c:"沒有答案的問題",
+q:"假如你窮盡一生思考存在的意義，最後仍然得不到答案，你會如何看待這段追尋？",
+a:[
+["追尋的過程本身就是我所選擇的人生。",[4,3,1,3,0,0]],
+["即使無法獲得答案，我仍願意與這個問題共存。",[2,4,2,2,0,0]],
+["或許生命從來就沒有一個等待被發現的終極答案。",[2,3,4,1,0,0]],
+["未能找到答案，不代表更深層的意義不存在。",[1,0,0,1,4,1]]
+]
+},
+
+{
+c:"最後的回答",
+q:"假如有一天，有人請你用一句話說明自己為什麼而活，哪一句最接近你的答案？",
+a:[
+["因為我仍然可以決定自己要成為怎樣的人。",[4,2,1,3,0,0]],
+["我不必先找到活著的理由，才有資格體驗人生。",[2,4,3,3,0,0]],
+["因為生命包含的一切，仍然值得我去感受。",[2,3,1,4,0,1]],
+["因為我的存在與其他生命、世界或更深層的價值有所連結。",[1,1,0,3,3,4]]
+]
+}
+
+];
+
+const chapters=[
+"第一章｜活著的理由",
+"第二章｜苦難與荒謬",
+"第三章｜時間與死亡",
+"第四章｜自我與他人",
+"第五章｜意義的終極考驗"
+];
+
+const profiles=[
+
+{
+name:"存在主義",
+short:"存在主義",
+english:"Existentialism",
+title:"自我的雕塑者",
+color:"#bda1e8",
+keywords:"自由、選擇、責任、自我形塑",
+desc:"你可能較重視個人如何在具體處境中作出選擇，而不是接受外界為你安排好的生命劇本。你傾向透過行動形塑自己，並探索自主與責任之間的關係。",
+theme:"在既有限制中透過選擇與行動建立自身的存在",
+question:"如果你的選擇受到家庭、社會與過往經驗限制，自由又應當如何被理解？",
+books:[
+{
+author:"尚-保羅・沙特",
+title:"《存在主義是一種人道主義》",
+reason:"適合作為存在主義的入門，探索人如何透過選擇與行動塑造自身，以及自由如何伴隨責任。"
+},
+{
+author:"西蒙・波娃",
+title:"《模糊性的倫理學》",
+reason:"進一步理解個人的自由如何與他人的自由相互關聯，以及存在主義如何面對倫理問題。"
+}
+],
+link:"https://plato.stanford.edu/entries/existentialism/",
+linkName:"存在主義｜史丹佛哲學百科"
+},
+
+{
+name:"荒謬主義",
+short:"荒謬主義",
+english:"Absurdism",
+title:"荒謬中的旅人",
+color:"#d58e91",
+keywords:"荒謬、清醒、反抗、共存",
+desc:"你可能不要求世界必須提供合理的解釋，才願意繼續生活。面對人類對意義的渴望與世界的不確定性，你傾向承認這種張力，而不是急著用終極答案消除它。",
+theme:"在世界未能提供終極答案時，仍然清醒地生活",
+question:"如果生命的某些問題永遠沒有答案，你能否與問題本身共同生活？",
+books:[
+{
+author:"阿爾貝・卡繆",
+title:"《薛西弗斯的神話》",
+reason:"理解荒謬如何產生於人類對意義的追尋與世界之間的張力，並探索清醒生活的可能。"
+},
+{
+author:"阿爾貝・卡繆",
+title:"《瘟疫》",
+reason:"透過文學情境思考苦難、不確定性、團結與人在無法完全控制世界時的行動選擇。"
+}
+],
+link:"https://plato.stanford.edu/entries/camus/",
+linkName:"卡繆的哲學｜史丹佛哲學百科"
+},
+
+{
+name:"存在虛無主義",
+short:"存在虛無",
+english:"Existential Nihilism",
+title:"虛無的凝視者",
+color:"#a7a9c4",
+keywords:"非固有意義、終極價值、客觀性",
+desc:"你可能較傾向質疑生命是否具有獨立於人類認知之外的固有或終極意義。這不代表你否定個人經驗、人際關係或生活中的主觀價值，也不代表你感到絕望。",
+theme:"質疑生命是否具有客觀、固有或終極的意義",
+question:"如果生命沒有客觀意義，人類所感受到的主觀價值是否仍然真實？",
+books:[
+{
+author:"多瑪斯・內格爾",
+title:"〈荒謬〉（The Absurd）",
+reason:"從人類能夠反思自身生活的能力出發，探討我們為何會質疑人生的意義。"
+},
+{
+author:"伯特蘭・羅素",
+title:"《哲學問題》",
+reason:"練習區分我們所知道的事、所相信的事，以及我們賦予世界的價值。"
+}
+],
+link:"https://plato.stanford.edu/entries/life-meaning/",
+linkName:"生命的意義與虛無主義｜史丹佛哲學百科"
+},
+
+{
+name:"生命肯定",
+short:"生命肯定",
+english:"Life Affirmation",
+title:"生命的擁抱者",
+color:"#d2bb91",
+keywords:"生命經驗、接納、肯定、創造",
+desc:"你可能重視存在本身的經驗價值，不認為生命必須完美、有用或具有永恆成果，才值得珍惜。你可以肯定人生，同時承認其中存在不公平、缺陷與痛苦。",
+theme:"肯定生命本身及其不完美的經驗",
+question:"肯定生命是否意味著必須接受所有經歷，還是也包含拒絕傷害與改變處境的權利？",
+books:[
+{
+author:"弗里德里希・尼采",
+title:"《快樂的科學》",
+reason:"探索價值創造、永恆輪迴與生命肯定，思考人能否在不依賴終極保證的情況下肯定人生。"
+},
+{
+author:"弗里德里希・尼采",
+title:"《查拉圖斯特拉如是說》",
+reason:"透過寓言與象徵探索自我超越、生命變化及重新理解價值的可能性。"
+}
+],
+link:"https://plato.stanford.edu/entries/nietzsche/",
+linkName:"尼采的哲學｜史丹佛哲學百科"
+},
+
+{
+name:"超越性意義",
+short:"超越意義",
+english:"Transcendent Meaning",
+title:"彼岸的追尋者",
+color:"#83b7d5",
+keywords:"精神價值、信仰、超越、終極意義",
+desc:"你可能對生命存在超越個人欲望、社會成就或物質經驗的意義抱持開放態度。這種追尋可能涉及宗教信仰、精神價值，或對更深層存在根源的探索。",
+theme:"探索超越個體生命與物質成就的意義根源",
+question:"如果某個更高目的與你的個人自由發生衝突，你會如何理解這種關係？",
+books:[
+{
+author:"李奧・托爾斯泰",
+title:"《懺悔錄》",
+reason:"從作者自身的存在危機出發，理解死亡、理性、信仰與生命意義之間的關聯。"
+},
+{
+author:"索倫・齊克果",
+title:"《恐懼與戰慄》",
+reason:"探討信仰、倫理、個人選擇與無法單靠普遍理性解決的存在問題。"
+}
+],
+link:"https://plato.stanford.edu/entries/life-meaning/",
+linkName:"生命意義的超自然主義理論｜史丹佛哲學百科"
+},
+
+{
+name:"人本意義",
+short:"人本意義",
+english:"Humanistic Meaning",
+title:"人間的繫念者",
+color:"#85b8a5",
+keywords:"人際連結、關懷、尊嚴、貢獻",
+desc:"你可能較重視人與人之間的關係，並從關懷、陪伴、理解及成長之中感受生命的意義。這不代表個體必須依賴他人才能具有價值，也不意味著需要無條件犧牲自己。",
+theme:"透過人際連結、關懷與對其他生命的尊重建立意義",
+question:"當他人的需求與自己的生活方向發生衝突時，你如何維護彼此的價值與界線？",
+books:[
+{
+author:"維克多・法蘭克",
+title:"《活出意義來》",
+reason:"探討人在難以改變的處境中如何追尋生命意義，並認識意義可能來自創造、經驗與態度。"
+},
+{
+author:"馬丁・布伯",
+title:"《我與你》",
+reason:"深入思考人與他者如何建立真正的相遇，以及關係在人類存在中具有怎樣的地位。"
+}
+],
+link:"https://plato.stanford.edu/entries/life-meaning/",
+linkName:"生命意義的自然主義理論｜史丹佛哲學百科"
+}
+
+];
+
+// 六種維度，共15種思想配對。
+// 思想交會與張力不代表受測者必然矛盾。
+
+const pairs={
+
+"0-1":{
+common:"兩者都重視人在缺乏既定答案時如何生活，而不是單純接受外界預設的人生劇本。",
+tension:"存在主義可以強調透過選擇建立意義，荒謬主義則提醒我們不必用新的終極答案消除荒謬。創造意義與保留無解的問題，應如何共存？"
+},
+
+"0-2":{
+common:"兩者都可以質疑人類是否具有與生俱來的固定使命或生命目的。",
+tension:"如果生命沒有固有的客觀意義，透過自主選擇建立的價值，是否足以成為真實的生命意義？"
+},
+
+"0-3":{
+common:"兩者都可以肯定個人主動參與生命、創造價值與重新理解自己的可能。",
+tension:"如果你有權重新選擇自己的人生，是否也需要肯定那些從未由你選擇的經歷？改變生命與接納生命之間的界線在哪裡？"
+},
+
+"0-4":{
+common:"存在主義與超越性意義並不必然互斥，宗教存在主義同樣重視個人的選擇、信仰與責任。",
+tension:"如果生命存在更高目的，個體是否仍能拒絕這個目的？自主選擇與超越性的價值根源應如何相容？"
+},
+
+"0-5":{
+common:"個人的自主選擇可以包含對他人、關係及共同生活的承諾。",
+tension:"當忠於自己的選擇可能令他人失望時，個人自由與人際責任之間應如何取得平衡？"
+},
+
+"1-2":{
+common:"兩者都可以質疑世界是否具有可被人類發現的終極生命意義。",
+tension:"虛無主義是關於意義是否存在的立場，荒謬主義則著重人如何面對追尋意義與世界沉默之間的張力。接受沒有答案之後，應如何繼續生活？"
+},
+
+"1-3":{
+common:"即使無法消除人生的不確定性與苦難，兩者都可以肯定當下的生活經驗。",
+tension:"肯定生命是否意味著將苦難轉化為值得肯定的事物？還是可以承認苦難沒有特殊價值，同時繼續熱愛人生？"
+},
+
+"1-4":{
+common:"兩者都可能從人類存在的有限性與對終極問題的追尋出發。",
+tension:"荒謬主義通常拒絕以超越性的終極答案消解荒謬，但你也可能願意保留信仰的可能。如何區分信仰、希望與逃避不確定性？"
+},
+
+"1-5":{
+common:"即使世界沒有預設的公正秩序，人與人之間的團結、陪伴及關懷仍然可以具有價值。",
+tension:"當人際關係也無法消除存在的荒謬時，陪伴是否仍然足以構成重要的生命價值？"
+},
+
+"2-3":{
+common:"不承認生命具有客觀意義，不妨礙個體珍惜自己的生活經驗。",
+tension:"如果生命的價值只是主觀經驗所形成的，這會降低它的真實性嗎？價值是否必須客觀存在，才能值得肯定？"
+},
+
+"2-4":{
+common:"兩者都涉及生命是否具有超出個人經驗的終極意義這項問題。",
+tension:"否定終極意義與相信超越性的生命意義，在特定定義下可能互相衝突。你是在否定某一種既定目的，還是對所有終極意義都保留懷疑？"
+},
+
+"2-5":{
+common:"即使人類不存在宇宙賦予的使命，也可以建立關係並重視他人的感受。",
+tension:"如果意義完全依賴人類的存在，人際連結所產生的價值是否足夠？這些價值需要外在的客觀根據嗎？"
+},
+
+"3-4":{
+common:"兩者都可能認為生命的價值不能只用成就、效率或物質利益衡量。",
+tension:"你所肯定的是現實生命本身，還是它所指向的更高目的？如果兩者發生衝突，你會優先保留哪一種價值？"
+},
+
+"3-5":{
+common:"生命經驗與人際連結都可以成為不依賴外部成就的價值來源。",
+tension:"肯定自己的生命與關懷其他生命都很重要，但當照顧他人使自身生活受到重大限制時，你應如何維持平衡？"
+},
+
+"4-5":{
+common:"超越個人利益的精神價值可以透過對他人的關懷、尊重與行動具體呈現。",
+tension:"當宗教或精神信念與個別生命的實際需求發生衝突時，你如何理解更高價值與具體人性之間的關係？"
+}
+
+};
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalRanking=[];
+let finalTitle="";
+
+function shuffle(items){
+
+const arr=[...items];
+
+for(let i=arr.length-1;i>0;i--){
+
+const j=Math.floor(Math.random()*(i+1));
+
+[arr[i],arr[j]]=[arr[j],arr[i]];
+
+}
+
+return arr;
+
+}
+
+function showPage(id){
+
+["home","quiz","result"].forEach(name=>{
+
+$(name).classList.toggle("hidden",name!==id);
+
+});
+
+window.scrollTo(0,0);
+
+}
+
+function startQuiz(){
+
+questions=bank.map((item,index)=>({
+
+...item,
+
+chapter:chapters[Math.floor(index/4)],
+
+a:shuffle(item.a)
+
+}));
+
+answers=Array(questions.length).fill(null);
+
+current=0;
+
+finalScores=[];
+
+finalRanking=[];
+
+finalTitle="";
+
+showPage("quiz");
+
+renderQuestion();
+
+}
+
+function renderQuestion(){
+
+const item=questions[current];
+
+const percent=Math.round(current/questions.length*100);
+
+$("counter").textContent=
+
+"QUESTION "+String(current+1).padStart(2,"0")+
+
+" / "+questions.length;
+
+$("percent").textContent=percent+"%";
+
+$("progress").style.width=percent+"%";
+
+$("chapter").textContent=item.chapter;
+
+$("category").textContent=item.c;
+
+$("question").textContent=item.q;
+
+$("options").innerHTML="";
+
+const questionIndex=current;
+
+item.a.forEach((choice,index)=>{
+
+const button=document.createElement("button");
+
+button.className="option";
+
+if(answers[current]===index){
+
+button.classList.add("selected");
+
+}
+
+const letter=document.createElement("span");
+
+letter.className="letter";
+
+letter.textContent=["A","B","C","D"][index];
+
+const content=document.createElement("span");
+
+content.textContent=choice[0];
+
+button.append(letter,content);
+
+button.onclick=()=>selectAnswer(index,questionIndex);
+
+$("options").appendChild(button);
+
+});
+
+$("back").style.visibility=current===0?"hidden":"visible";
+
+}
+
+function selectAnswer(index,questionIndex){
+
+if(current!==questionIndex)return;
+
+if(current>=questions.length)return;
+
+answers[current]=index;
+
+current++;
+
+if(current<questions.length){
+
+renderQuestion();
+
+window.scrollTo(0,0);
+
+}else{
+
+showResult();
+
+}
+
+}
+
+function previousQuestion(){
+
+if(current>0){
+
+current--;
+
+renderQuestion();
+
+window.scrollTo(0,0);
+
+}
+
+}
+
+// 六維度獨立標準化。
+// 沒有區辨能力的題目不影響該維度的範圍。
+
+function calculateScores(items,responses){
+
+if(items.length!==responses.length){
+
+throw new Error("Incomplete answers");
+
+}
+
+const totals=Array(6).fill(0);
+
+const minima=Array(6).fill(0);
+
+const maxima=Array(6).fill(0);
+
+items.forEach((item,index)=>{
+
+const answer=responses[index];
+
+if(!Number.isInteger(answer)||answer<0||answer>=item.a.length){
+
+throw new Error("Invalid answer");
+
+}
+
+const weights=item.a[answer][1];
+
+for(let k=0;k<6;k++){
+
+totals[k]+=weights[k];
+
+const values=item.a.map(option=>option[1][k]);
+
+minima[k]+=Math.min(...values);
+
+maxima[k]+=Math.max(...values);
+
+}
+
+});
+
+return totals.map((total,k)=>{
+
+const range=maxima[k]-minima[k];
+
+if(range===0)return 0;
+
+return Math.max(0,Math.min(100,
+
+Math.round((total-minima[k])/range*100)));
+
+});
+
+}
+
+function radarChart(scores){
+
+const cx=210,cy=210,radius=119;
+
+function point(index,ratio){
+
+const angle=-Math.PI/2+index*Math.PI/3;
+
+return [
+
+cx+Math.cos(angle)*radius*ratio,
+
+cy+Math.sin(angle)*radius*ratio
+
+];
+
+}
+
+function polygon(ratio){
+
+return profiles.map((p,i)=>
+
+point(i,ratio).join(",")
+
+).join(" ");
+
+}
+
+let markup="";
+
+for(let level=1;level<=5;level++){
+
+markup+=`<polygon points="${polygon(level/5)}"
+fill="none"
+stroke="#665571"
+stroke-width=".8"/>`;
+
+}
+
+profiles.forEach((p,i)=>{
+
+const [x,y]=point(i,1);
+
+markup+=`<line x1="${cx}" y1="${cy}"
+x2="${x}" y2="${y}"
+stroke="#665571"
+stroke-width=".8"/>`;
+
+});
+
+for(let level=1;level<=5;level++){
+
+markup+=`<text x="${cx+6}"
+y="${cy-radius*level/5+3}"
+font-size="9"
+fill="#a99ab6">${level*20}</text>`;
+
+}
+
+const vertices=scores.map((score,i)=>
+
+point(i,score/100).join(",")
+
+).join(" ");
+
+markup+=`<polygon points="${vertices}"
+fill="#c6a5ed"
+fill-opacity=".25"
+stroke="#d2bb91"
+stroke-width="2.4"/>`;
+
+scores.forEach((score,i)=>{
+
+const [x,y]=point(i,score/100);
+
+markup+=`<circle cx="${x}" cy="${y}"
+r="4" fill="${profiles[i].color}"/>`;
+
+});
+
+profiles.forEach((p,i)=>{
+
+const [x,y]=point(i,1.33);
+
+markup+=`<text x="${x}" y="${y-4}"
+text-anchor="middle"
+font-size="12"
+fill="${p.color}">${p.short}</text>`;
+
+markup+=`<text x="${x}" y="${y+13}"
+text-anchor="middle"
+font-size="13"
+fill="${p.color}">${scores[i]}%</text>`;
+
+});
+
+$("radar").innerHTML=markup;
+
+}
+
+function pairKey(a,b){
+
+return [a,b].sort((x,y)=>x-y).join("-");
+
+}
+
+function highProfiles(ranking){
+
+const threshold=ranking[2].score;
+
+return ranking.filter(p=>
+
+p.score>=50&&p.score>=threshold);
+
+}
+
+function getComparisons(leading){
+
+const comparisons=[];
+
+for(let i=0;i<leading.length;i++){
+
+for(let j=i+1;j<leading.length;j++){
+
+const a=leading[i];
+
+const b=leading[j];
+
+const pair=pairs[pairKey(a.index,b.index)];
+
+comparisons.push({
+
+a,
+
+b,
+
+score:a.score+b.score,
+
+common:pair.common,
+
+tension:pair.tension
+
+});
+
+}
+
+}
+
+return comparisons.sort((a,b)=>b.score-a.score);
+
+}
+
+function renderConvergence(ranking){
+
+const leading=highProfiles(ranking);
+
+if(!leading.length){
+
+$("convergence").innerHTML=`
+
+<div class="analysis">
+
+<h3>仍在探索的存在觀</h3>
+
+<p>本次作答未呈現明顯突出的思想維度。
+這可能反映你的價值觀具有其他方向，
+或這六種分類不足以完整涵蓋你的想法。</p>
+
+<p>這不代表你的生命缺乏意義，
+也不代表你的心理健康狀況存在問題。</p>
+
+</div>`;
+
+return;
+
+}
+
+const themes=leading.map(p=>`
+
+<p><strong>${p.name}：</strong>${p.theme}。</p>
+
+`).join("");
+
+const comparisons=getComparisons(leading);
+
+$("convergence").innerHTML=`
+
+<div class="analysis">
+
+<h3>${leading.map(p=>p.name).join(" × ")}</h3>
+
+${themes}
+
+${comparisons.slice(0,3).map(p=>`
+
+<h3>${p.a.short} × ${p.b.short}</h3>
+
+<p>${p.common}</p>
+
+`).join("")}
+
+<p>這些思想傾向可以在同一個人身上共存，
+不必將自己限制在單一的哲學標籤之中。</p>
+
+</div>`;
+
+}
+
+function renderTension(ranking){
+
+const leading=highProfiles(ranking);
+
+if(leading.length<2){
+
+$("tension").innerHTML=`
+
+<div class="analysis">
+
+<h3>延伸反思</h3>
+
+<p>${ranking[0].question}</p>
+
+<p>本次沒有足夠的高分思想配對，
+因此不強行推論你的存在觀存在矛盾。</p>
+
+</div>`;
+
+return;
+
+}
+
+const comparisons=getComparisons(leading);
+
+$("tension").innerHTML=comparisons.map(p=>`
+
+<div class="analysis">
+
+<h3>${p.a.name} × ${p.b.name}</h3>
+
+<p>${p.tension}</p>
+
+</div>
+
+`).join("")+
+
+`<p class="notice">
+
+思想張力是哲學比較與反思提示，
+
+並不代表受測者自相矛盾。
+
+</p>`;
+
+}
+
+function showResult(){
+
+if(answers.some(a=>a===null))return;
+
+finalScores=calculateScores(questions,answers);
+
+const ranking=profiles.map((p,index)=>({
+
+...p,index,score:finalScores[index]
+
+})).sort((a,b)=>b.score-a.score);
+
+finalRanking=ranking;
+
+const top=ranking[0];
+
+const leading=ranking.filter(p=>
+
+p.score>=50&&top.score-p.score<=8);
+
+if(top.score<50){
+
+finalTitle="存在的獨立探索者";
+
+$("resultSubtitle").textContent=
+
+"目前沒有明顯的主要存在觀傾向。";
+
+}else if(leading.length>1){
+
+finalTitle="多元的存在探索者";
+
+$("resultSubtitle").textContent=
+
+leading.map(p=>p.name).join(" × ");
+
+}else{
+
+finalTitle=top.title;
+
+$("resultSubtitle").textContent=
+
+"主要存在觀："+top.name;
+
+}
+
+$("resultTitle").textContent=finalTitle;
+
+radarChart(finalScores);
+
+$("scores").innerHTML=ranking.map(p=>{
+
+const rank=ranking.findIndex(x=>x.score===p.score)+1;
+
+return `
+
+<div class="score-row">
+
+<div class="score-label">
+
+<span>${String(rank).padStart(2,"0")} · ${p.name}</span>
+
+<strong style="color:${p.color}">${p.score}%</strong>
+
+</div>
+
+<div class="bar">
+
+<div class="bar-fill"
+style="width:${p.score}%;background:${p.color}">
+
+</div>
+
+</div>
+
+<p class="muted">${p.keywords}</p>
+
+</div>`;
+
+}).join("");
+
+renderConvergence(ranking);
+
+renderTension(ranking);
+
+const detailed=ranking.filter(p=>
+
+p.score>=ranking[2].score);
+
+$("analysis").innerHTML=detailed.map(p=>`
+
+<div class="analysis"
+style="border-left-color:${p.color}">
+
+<div class="english">${p.english}</div>
+
+<h3 style="color:${p.color}">
+
+${p.name} · ${p.score}%
+
+</h3>
+
+<p>${p.score>=50?p.desc:
+
+"這是本次測驗中相對接近的思想方向之一，但契合程度有限，不宜直接將以下觀點視為你的個人信念。"
+
+}</p>
+
+<h3>核心思想</h3>
+
+<p>${p.keywords}</p>
+
+<h3>留給你的問題</h3>
+
+<p>${p.question}</p>
+
+</div>
+
+`).join("");
+
+// 升級版延伸閱讀：
+// 作者、著作、推薦理由、學術連結。
+
+$("reading").innerHTML=detailed.map(p=>`
+
+<div class="analysis"
+style="border-left-color:${p.color}">
+
+<div class="english">${p.english}</div>
+
+<h3>${p.name}</h3>
+
+${p.books.map(book=>`
+
+<div class="divider"></div>
+
+<p class="muted">${book.author}</p>
+
+<strong>${book.title}</strong>
+
+<p class="reading-reason">
+
+<strong>推薦理由：</strong>${book.reason}
+
+</p>
+
+`).join("")}
+
+<div class="divider"></div>
+
+<a href="${p.link}"
+target="_blank"
+rel="noopener noreferrer">
+
+${p.linkName} ↗
+
+</a>
+
+</div>
+
+`).join("");
+
+showPage("result");
+
+}
+
+async function shareResult(){
+
+const text=
+
+"《存在的重量》V1.0\n\n"+
+
+"我的存在觀："+finalTitle+"\n\n"+
+
+finalRanking.map(p=>
+
+p.name+"："+p.score+"%"
+
+).join("\n")+
+
+"\n\n生命不必先被解釋，才值得被經歷。\n\n"+
+
+"探索你的存在觀：\n"+
+
+location.origin+location.pathname;
+
+try{
+
+if(navigator.share){
+
+await navigator.share({
+
+title:"存在的重量",
+
+text
+
+});
+
+}else if(navigator.clipboard){
+
+await navigator.clipboard.writeText(text);
+
+alert("測驗結果已複製！");
+
+}else{
+
+prompt("複製測驗結果",text);
+
+}
+
+}catch(error){
+
+if(error.name!=="AbortError"){
+
+prompt("複製測驗結果",text);
+
+}
+
+}
+
+}
+
+// 內建自動檢查：
+// 題數、選項、權重、思想配對、
+// 閱讀資料、計分上下限、選項順序。
+
+function selfTest(){
+
+if(bank.length!==20){
+
+throw new Error("Incorrect question count");
+
+}
+
+if(profiles.length!==6){
+
+throw new Error("Incorrect dimension count");
+
+}
+
+bank.forEach(item=>{
+
+if(item.a.length!==4){
+
+throw new Error("Incorrect option count");
+
+}
+
+item.a.forEach(option=>{
+
+if(option[1].length!==6||
+
+option[1].some(v=>
+
+!Number.isInteger(v)||v<0||v>4
+
+)){
+
+throw new Error("Invalid weights");
+
+}
+
+});
+
+});
+
+const audit=[];
+
+for(let k=0;k<6;k++){
+
+const best=bank.map(item=>
+
+item.a.reduce((best,option,i)=>
+
+option[1][k]>item.a[best][1][k]?i:best,0));
+
+const worst=bank.map(item=>
+
+item.a.reduce((worst,option,i)=>
+
+option[1][k]<item.a[worst][1][k]?i:worst,0));
+
+if(calculateScores(bank,best)[k]!==100){
+
+throw new Error("Maximum scoring error");
+
+}
+
+if(calculateScores(bank,worst)[k]!==0){
+
+throw new Error("Minimum scoring error");
+
+}
+
+const minimum=bank.reduce((sum,item)=>
+
+sum+Math.min(...item.a.map(a=>a[1][k])),0);
+
+const maximum=bank.reduce((sum,item)=>
+
+sum+Math.max(...item.a.map(a=>a[1][k])),0);
+
+const coverage=bank.filter(item=>{
+
+const values=item.a.map(a=>a[1][k]);
+
+return Math.max(...values)>Math.min(...values);
+
+}).length;
+
+audit.push({
+
+dimension:profiles[k].name,
+
+minimum,
+
+maximum,
+
+coverage
+
+});
+
+for(let j=k+1;j<6;j++){
+
+const pair=pairs[pairKey(k,j)];
+
+if(!pair||!pair.common||!pair.tension){
+
+throw new Error("Missing philosophy pair");
+
+}
+
+}
+
+if(!profiles[k].books.length||
+
+profiles[k].books.some(book=>
+
+!book.title||!book.author||!book.reason
+
+)){
+
+throw new Error("Missing reading recommendation");
+
+}
+
+}
+
+const original=Array(20).fill(0);
+
+const reversed=bank.map(item=>({
+
+...item,a:[...item.a].reverse()
+
+}));
+
+const first=calculateScores(bank,original);
+
+const second=calculateScores(reversed,Array(20).fill(3));
+
+if(first.some((v,i)=>v!==second[i])){
+
+throw new Error("Option ordering error");
+
+}
+
+console.table(audit);
+
+console.log("Existence V1.0 self-test passed");
+
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
