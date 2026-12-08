@@ -3,13 +3,12 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#15121d">
 <title>信仰的天秤｜思想的邊界</title>
 
 <style>
 *{box-sizing:border-box}
-
 :root{
   --bg:#15121d;
   --panel:#231d2e;
@@ -19,86 +18,60 @@
   --muted:#b5a9bf;
   --border:#50415c;
 }
-
 body{
   margin:0;
   min-height:100vh;
+  color:var(--text);
   background:radial-gradient(
     ellipse at top,#392443,var(--bg) 65%);
-  color:var(--text);
   font-family:-apple-system,BlinkMacSystemFont,
   "Noto Sans TC","Microsoft JhengHei",sans-serif;
 }
-
 main{
-  max-width:560px;
+  max-width:580px;
   margin:auto;
   padding:25px 16px 50px;
 }
-
 .panel{
+  padding:28px 20px;
   background:var(--panel);
   border:1px solid var(--border);
   border-radius:24px;
-  padding:28px 20px;
   box-shadow:0 20px 60px #0005;
 }
-
 .center{text-align:center}
 .hidden{display:none!important}
-
 .english{
   color:var(--purple);
   font-size:11px;
   letter-spacing:3px;
   line-height:2;
 }
-
 .symbol{
   width:125px;
   margin:15px auto;
   color:var(--purple);
 }
-
-h1{
-  font-size:34px;
-  letter-spacing:5px;
-}
-
-h2{
-  font-size:23px;
-  line-height:1.7;
-}
-
-h3{
-  font-size:17px;
-  color:var(--purple);
-}
-
+h1{font-size:34px;letter-spacing:5px}
+h2{font-size:23px;line-height:1.7}
+h3{font-size:17px;color:var(--purple)}
 p{line-height:1.9}
-
-.muted{
-  color:var(--muted);
-  font-size:13px;
-}
-
+.muted{color:var(--muted);font-size:13px}
 .divider{
   height:1px;
   background:var(--border);
   margin:25px 0;
 }
-
 button{
   width:100%;
   font:inherit;
-  padding:15px;
-  margin-top:11px;
+  padding:16px;
+  margin-top:12px;
   border-radius:13px;
   border:1px solid var(--border);
   cursor:pointer;
   touch-action:manipulation;
 }
-
 .primary{
   background:linear-gradient(
     135deg,#c6a5ed,#9777bd);
@@ -106,41 +79,42 @@ button{
   font-weight:700;
   border:0;
 }
-
 .secondary{
   color:var(--muted);
   background:transparent;
 }
-
 .option{
+  display:flex;
+  align-items:center;
+  gap:13px;
   background:#30263b;
   color:var(--text);
   text-align:left;
-  line-height:1.7;
+  line-height:1.8;
 }
-
 .option:hover,.option:focus-visible,.selected{
   border-color:var(--purple);
   background:#483653;
 }
-
+.letter{
+  color:var(--purple);
+  font-size:19px;
+  flex-shrink:0;
+}
 .stats{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   margin:26px 0;
 }
-
 .stats strong{
   display:block;
   color:var(--purple);
   font-size:24px;
 }
-
 .stats span{
   color:var(--muted);
   font-size:12px;
 }
-
 .progress{
   height:6px;
   background:#44364e;
@@ -148,13 +122,11 @@ button{
   overflow:hidden;
   margin:15px 0 25px;
 }
-
 .progress-fill{
   background:var(--purple);
   height:100%;
   transition:width .25s;
 }
-
 .question-count{
   display:flex;
   justify-content:space-between;
@@ -162,7 +134,6 @@ button{
   letter-spacing:2px;
   color:var(--purple);
 }
-
 .home-link{
   color:var(--gold);
   text-decoration:none;
@@ -170,16 +141,13 @@ button{
   display:inline-block;
   margin-bottom:20px;
 }
-
 .radar{
   display:block;
   width:100%;
   max-width:420px;
   margin:20px auto;
 }
-
 .score-row{margin:22px 0}
-
 .score-label{
   display:flex;
   justify-content:space-between;
@@ -187,19 +155,13 @@ button{
   gap:10px;
   margin-bottom:8px;
 }
-
 .bar{
   height:8px;
   background:#40344c;
   border-radius:8px;
   overflow:hidden;
 }
-
-.bar-fill{
-  height:100%;
-  border-radius:8px;
-}
-
+.bar-fill{height:100%;border-radius:8px}
 .analysis{
   padding:18px;
   margin:20px 0;
@@ -207,24 +169,19 @@ button{
   border-left:3px solid var(--purple);
   border-radius:10px;
 }
-
 .analysis p{font-size:14px}
-
 .result-title{
   color:var(--purple);
   font-size:27px;
   line-height:1.6;
 }
-
 .notice{
   color:var(--muted);
   font-size:11px;
   line-height:1.9;
   text-align:center;
 }
-
 a{color:var(--purple)}
-
 @media(prefers-reduced-motion:reduce){
   *{transition:none!important}
 }
@@ -242,7 +199,6 @@ a{color:var(--purple)}
 
 <svg class="symbol" viewBox="0 0 120 120"
 fill="none" stroke="currentColor">
-
 <circle cx="60" cy="60" r="55" opacity=".3"/>
 <circle cx="60" cy="60" r="45"/>
 <path d="M60 20 V94 M30 94 H90"/>
@@ -250,12 +206,9 @@ fill="none" stroke="currentColor">
 <path d="M30 42 L15 72 H45 Z"/>
 <path d="M90 42 L75 72 H105 Z"/>
 <circle cx="60" cy="25" r="5"/>
-
 </svg>
 
-<div class="english">
-THE BALANCE OF BELIEF
-</div>
+<div class="english">THE BALANCE OF BELIEF</div>
 
 <h1>信仰的天秤</h1>
 
@@ -267,14 +220,14 @@ THE BALANCE OF BELIEF
 <div class="divider"></div>
 
 <div class="stats">
-<div><strong>12</strong><span>道探索題</span></div>
+<div><strong>12</strong><span>道情境題</span></div>
 <div><strong>3 min</strong><span>預估時間</span></div>
 <div><strong>3</strong><span>思想維度</span></div>
 </div>
 
 <p class="muted">
-沒有正確答案，也沒有優劣之分。<br>
-請依照自己的真實想法作答。
+沒有標準答案，也沒有思想上的優劣。<br>
+請選擇最接近自己真實想法的答案。
 </p>
 
 <button class="primary" onclick="startQuiz()">
@@ -282,8 +235,8 @@ THE BALANCE OF BELIEF
 </button>
 
 <p class="notice">
-VERSION 2.0<br>
-獨立維度計分・思想探索測驗
+VERSION 2.1<br>
+情境選擇・多維度加權分析
 </p>
 
 </section>
@@ -296,22 +249,20 @@ VERSION 2.0<br>
 </div>
 
 <div class="progress">
-<div class="progress-fill" id="progress"></div>
+<div id="progress" class="progress-fill"></div>
 </div>
 
-<div class="english">
-EXPLORING YOUR VALUES
-</div>
+<div class="english" id="category"></div>
 
 <h2 id="question"></h2>
 
 <p class="muted">
-請選擇你對這個觀點的認同程度。
+請選擇最符合你想法的選項。
 </p>
 
 <div id="options"></div>
 
-<button id="back" class="secondary"
+<button class="secondary" id="back"
 onclick="previousQuestion()">
 ← 上一題
 </button>
@@ -321,29 +272,23 @@ onclick="previousQuestion()">
 <section id="result" class="panel hidden">
 
 <div class="center">
-
-<div class="english">
-YOUR PHILOSOPHICAL PROFILE
-</div>
-
+<div class="english">YOUR PHILOSOPHICAL PROFILE</div>
 <h2>你的思想傾向</h2>
-
 <div id="resultTitle" class="result-title"></div>
-
 <p id="resultSubtitle" class="muted"></p>
-
 </div>
 
 <svg id="radar" class="radar"
-viewBox="0 0 340 300"
+viewBox="0 0 340 290"
 role="img"
-aria-label="三種哲學思想認同程度雷達圖">
+aria-label="三種哲學思想傾向雷達圖">
 </svg>
 
 <div id="scores"></div>
 
 <p class="notice">
-各維度獨立計分，總和不必等於100%。
+三種思想維度獨立計分，
+因此總和不必等於100%。
 </p>
 
 <div class="divider"></div>
@@ -366,21 +311,149 @@ onclick="location.href='index.html'">
 </button>
 
 <p class="notice">
-本測驗參考撒旦聖殿及拉維撒旦教的代表性思想，
-另設和諧與精神倫理維度作為探索方向。<br><br>
-每個維度各有4題，獨立計分。
-百分比代表對所選觀點的認同程度，
-並非宗教身分判定或人格相似機率。<br><br>
-本測驗未經心理計量信效度驗證，
-不是官方測驗或臨床診斷工具。<br>
+本測驗參考撒旦聖殿與拉維撒旦教的代表性思想，
+並加入和諧與精神倫理作為第三個探索維度。<br><br>
+各選項採自訂多維度加權計分。
+百分比代表與本測驗所設定價值觀的相對契合程度，
+並非宗教身分、人格機率或臨床診斷。<br><br>
+本測驗非官方測驗，
+亦未經學術信效度驗證。
 本站不主動蒐集作答資料。
 </p>
 
 </section>
-
 </main>
 
 <script>
+
+// 權重順序：
+// 撒旦聖殿、拉維撒旦教、和諧與精神倫理
+// 每個維度獨立計算。
+// 每題每個維度的最高權重為4。
+
+const bank=[
+
+{
+category:"慈悲與善意",
+q:"當陌生人向你尋求幫助時，你通常會？",
+a:[
+["衡量對方的需求與自己能提供的協助。",[4,2,2]],
+["判斷對方是否值得自己付出。",[1,4,0]],
+["在能力允許的情況下，盡可能給予幫助。",[3,0,4]]
+]
+},
+
+{
+category:"冒犯與自由",
+q:"當有人公開批評你所認同的價值觀時，你會？",
+a:[
+["直接反駁，捍衛自己的立場。",[2,4,0]],
+["尊重彼此的差異，避免不必要的爭執。",[2,1,4]],
+["接受對方批評的權利，並檢視其論點。",[4,2,2]]
+]
+},
+
+{
+category:"欲望與享受",
+q:"你如何看待人類的欲望？",
+a:[
+["適度克制欲望，有助於內在成長。",[1,0,4]],
+["欲望是生命的一部分，應當坦然享受。",[2,4,0]],
+["欲望本身沒有善惡，應視其造成的影響而定。",[4,2,2]]
+]
+},
+
+{
+category:"付出與界線",
+q:"當朋友反覆向你尋求情緒支持時，你會？",
+a:[
+["理解對方的困境，但設定合理的界線。",[4,3,2]],
+["重視彼此的情誼，盡可能持續陪伴。",[2,0,4]],
+["評估這段關係是否值得繼續投入。",[1,4,0]]
+]
+},
+
+{
+category:"傷害與原諒",
+q:"曾經傷害你的人向你道歉，你最在意的是？",
+a:[
+["對方是否承擔了相應的代價。",[2,4,0]],
+["對方是否真誠反省並彌補傷害。",[4,2,2]],
+["雙方是否能夠放下怨恨。",[2,0,4]]
+]
+},
+
+{
+category:"信念與證據",
+q:"當新的科學研究與你長期相信的觀念發生衝突時，你會？",
+a:[
+["檢視證據，必要時修正自己的信念。",[4,3,1]],
+["依據個人經驗，判斷哪些觀念值得保留。",[1,4,1]],
+["嘗試尋找科學與原有信念共存的方式。",[2,1,4]]
+]
+},
+
+{
+category:"規則與秩序",
+q:"你認為社會規範最重要的功能是什麼？",
+a:[
+["維持群體的穩定與和諧。",[1,0,4]],
+["保障每個人的自由與基本權利。",[4,2,1]],
+["確立個人領域，避免彼此侵犯。",[3,4,1]]
+]
+},
+
+{
+category:"正義與利益",
+q:"當你發現某項制度對他人不公平，卻對自己有利時，你會？",
+a:[
+["在保障自身利益的前提下作出選擇。",[1,4,0]],
+["透過協調尋求兼顧各方的改善方式。",[3,2,4]],
+["即使可能失去部分利益，仍願意挑戰不公平的制度。",[4,1,2]]
+]
+},
+
+{
+category:"善行的價值",
+q:"你認為一件善行最值得重視的是什麼？",
+a:[
+["行為是否真正改善了他人的處境。",[4,2,2]],
+["付出是否具有相應的價值與意義。",[2,4,1]],
+["行善者是否具有真誠的慈悲之心。",[2,0,4]]
+]
+},
+
+{
+category:"善意與拒絕",
+q:"當別人拒絕你主動提供的幫助時，你會？",
+a:[
+["收回善意，將精力留給其他值得付出的人。",[2,4,0]],
+["尊重對方的決定，即使自己並不理解。",[4,3,2]],
+["關心對方拒絕的原因，保留日後協助的可能。",[3,1,4]]
+]
+},
+
+{
+category:"生命的追求",
+q:"以下哪一種人生最吸引你？",
+a:[
+["擁有內心的平靜與精神上的充實。",[1,1,4]],
+["充分體驗生命，實現自身的欲望與價值。",[2,4,0]],
+["自由地探索世界，並為自己的選擇負責。",[4,3,1]]
+]
+},
+
+{
+category:"思想與權威",
+q:"當你發現自己長期認同的思想存在矛盾時，你會？",
+a:[
+["保留對自己有價值的部分，捨棄其餘內容。",[3,4,1]],
+["深入理解其思想背景，尋找可能的解釋。",[2,1,4]],
+["重新檢視整套思想，必要時改變自己的立場。",[4,3,1]]
+]
+}
+
+];
 
 const profiles=[
 
@@ -389,9 +462,9 @@ name:"撒旦聖殿傾向",
 short:"撒旦聖殿",
 title:"理性的自由探索者",
 color:"#c6a5ed",
-desc:"你可能重視理性、科學、同理心與個體自主，認為信仰和道德規範都應接受現實及證據的檢驗。",
-strength:"尊重自由、重視責任、願意修正錯誤。",
-reflection:"當個人自由與公共利益發生衝突時，你如何決定合理的界線？",
+desc:"你的選擇較接近以理性、慈悲、科學與個體自主為基礎的倫理觀。你重視行為造成的實際影響，也願意檢視信念與權威。",
+strength:"獨立思考、個體自由、理性慈悲、責任承擔。",
+reflection:"當個體自由與公共利益發生衝突時，你會如何衡量兩者？",
 source:"https://thesatanictemple.com/pages/about-us"
 },
 
@@ -400,9 +473,9 @@ name:"拉維撒旦教傾向",
 short:"拉維撒旦教",
 title:"個人主權的捍衛者",
 color:"#d48888",
-desc:"你可能重視自我實現、個人利益、互惠原則與清楚的人際界線，不認為欲望本身就是罪惡。",
-strength:"重視自我保護、拒絕盲從、肯定現世生活。",
-reflection:"在保護個人利益的同時，如何避免忽略他人的處境？",
+desc:"你的選擇較接近重視個人主權、自我實現、互惠關係與現世生活的思想。你可能不願為了迎合外部期待，而無條件犧牲自己的利益。",
+strength:"自我保護、人際界線、自我實現、互惠原則。",
+reflection:"當自身利益與他人的福祉發生衝突時，你願意承擔多少責任？",
 source:"https://churchofsatan.com/nine-satanic-statements/"
 },
 
@@ -411,101 +484,15 @@ name:"和諧與精神倫理傾向",
 short:"精神倫理",
 title:"和諧與精神的追尋者",
 color:"#83b7ac",
-desc:"你可能重視精神成長、人際和諧、寬恕及超越個人利益的生命價值。這是一個綜合性的思想維度，不代表特定宗教。",
-strength:"重視關係、精神反思、理解與包容。",
-reflection:"當維持和諧需要放棄個人權益時，你願意接受多少代價？",
+desc:"你的選擇較重視精神成長、人際連結、寬恕與內在安寧。你可能傾向透過理解、包容與關係修復處理價值衝突。",
+strength:"精神反思、關係修復、包容與和諧。",
+reflection:"當維持和諧需要犧牲個人權益時，你如何判斷合理的界線？",
 source:""
 }
 
 ];
 
-// 每個維度各4題。
-// reverse:true 為反向計分。
-// 不同維度可以同時取得高分。
-
-const bank=[
-
-{
-id:0,
-reverse:false,
-q:"當可靠的科學證據與我的信念衝突時，我願意修正自己的信念。"
-},
-
-{
-id:1,
-reverse:false,
-q:"只要沒有不當侵犯他人的權益，我認為享受欲望是人生值得肯定的一部分。"
-},
-
-{
-id:2,
-reverse:false,
-q:"即使沒有實際利益，精神修養與內心的平靜仍然是我重視的人生目標。"
-},
-
-{
-id:0,
-reverse:false,
-q:"每個人都應有權決定自己的身體與人生，即使他的選擇不符合我的價值觀。"
-},
-
-{
-id:1,
-reverse:false,
-q:"我認為善意與付出應考量對方的態度，而不是要求自己對所有人一視同仁。"
-},
-
-{
-id:2,
-reverse:false,
-q:"面對人際傷害時，我通常更重視寬恕與關係修復，而非要求對方受到懲罰。"
-},
-
-{
-id:0,
-reverse:false,
-q:"比起遵守教條的字面要求，我更重視行為是否符合慈悲、理性與正義。"
-},
-
-{
-id:1,
-reverse:false,
-q:"遭受不公平的對待時，我認為讓對方承擔相應代價，比單方面忍讓更重要。"
-},
-
-{
-id:2,
-reverse:false,
-q:"適度克制自己的欲望，即使需要放棄部分享受，也可能具有精神上的價值。"
-},
-
-{
-id:0,
-reverse:true,
-q:"只要一項信念來自我所尊敬的權威，即使缺少證據，也不必再接受質疑。"
-},
-
-{
-id:1,
-reverse:true,
-q:"即使對方長期不尊重我的付出，我仍認為自己有義務持續給予善意。"
-},
-
-{
-id:2,
-reverse:true,
-q:"對我而言，精神上的成長與人際和諧都不如實際的個人利益重要。"
-}
-
-];
-
-const scale=[
-["非常不同意",0],
-["不太同意",1],
-["中立／視情況而定",2],
-["大致同意",3],
-["非常同意",4]
-];
+const $=id=>document.getElementById(id);
 
 let questions=[];
 let answers=[];
@@ -513,9 +500,8 @@ let current=0;
 let finalScores=[];
 let finalTitle="";
 
-const $=id=>document.getElementById(id);
-
 function shuffle(items){
+
   const arr=[...items];
 
   for(let i=arr.length-1;i>0;i--){
@@ -527,20 +513,27 @@ function shuffle(items){
 }
 
 function showPage(id){
+
   ["home","quiz","result"].forEach(name=>{
-    $(name).classList.toggle(
-      "hidden",name!==id
-    );
+    $(name).classList.toggle("hidden",name!==id);
   });
 
   window.scrollTo(0,0);
 }
 
 function startQuiz(){
-  questions=shuffle(bank);
-  answers=[];
+
+  questions=bank.map(item=>({
+    ...item,
+    a:shuffle(item.a)
+  }));
+
+  answers=Array(questions.length).fill(null);
+
   current=0;
   finalScores=[];
+  finalTitle="";
+
   showPage("quiz");
   renderQuestion();
 }
@@ -559,26 +552,35 @@ function renderQuestion(){
     " / "+questions.length;
 
   $("percent").textContent=progress+"%";
-
   $("progress").style.width=progress+"%";
-
+  $("category").textContent=item.category;
   $("question").textContent=item.q;
 
   $("options").innerHTML="";
 
-  scale.forEach(([label,value])=>{
+  const questionIndex=current;
+
+  item.a.forEach((choice,index)=>{
 
     const button=document.createElement("button");
-
     button.className="option";
 
-    if(answers[current]===value){
+    if(answers[current]===index){
       button.classList.add("selected");
     }
 
-    button.textContent=label;
+    const letter=document.createElement("span");
+    letter.className="letter";
+    letter.textContent=["A","B","C"][index];
 
-    button.onclick=()=>selectAnswer(value);
+    const content=document.createElement("span");
+    content.textContent=choice[0];
+
+    button.append(letter,content);
+
+    button.onclick=()=>{
+      selectAnswer(index,questionIndex);
+    };
 
     $("options").appendChild(button);
   });
@@ -587,11 +589,12 @@ function renderQuestion(){
     current===0?"hidden":"visible";
 }
 
-function selectAnswer(value){
+function selectAnswer(index,questionIndex){
 
+  if(current!==questionIndex)return;
   if(current>=questions.length)return;
 
-  answers[current]=value;
+  answers[current]=index;
   current++;
 
   if(current<questions.length){
@@ -611,34 +614,53 @@ function previousQuestion(){
 
 function calculateScores(items,responses){
 
+  if(items.length!==responses.length){
+    throw new Error("Incomplete answers");
+  }
+
   const totals=[0,0,0];
+  const minima=[0,0,0];
   const maxima=[0,0,0];
 
   items.forEach((item,index)=>{
 
-    const value=responses[index];
+    const answer=responses[index];
 
-    if(!Number.isInteger(value) ||
-       value<0 || value>4){
+    if(!Number.isInteger(answer) ||
+       answer<0 || answer>=item.a.length){
       throw new Error("Invalid answer");
     }
 
-    const score=item.reverse?4-value:value;
+    const weights=item.a[answer][1];
 
-    totals[item.id]+=score;
-    maxima[item.id]+=4;
+    for(let k=0;k<3;k++){
+
+      totals[k]+=weights[k];
+
+      const values=item.a.map(option=>option[1][k]);
+
+      minima[k]+=Math.min(...values);
+      maxima[k]+=Math.max(...values);
+    }
   });
 
-  return totals.map((total,index)=>
-    Math.round(total/maxima[index]*100)
-  );
+  return totals.map((total,k)=>{
+
+    const range=maxima[k]-minima[k];
+
+    if(range===0)return 0;
+
+    const score=Math.round(
+      (total-minima[k])/range*100
+    );
+
+    return Math.max(0,Math.min(100,score));
+  });
 }
 
 function radarChart(scores){
 
-  const cx=170;
-  const cy=145;
-  const radius=95;
+  const cx=170,cy=145,radius=95;
 
   function point(index,ratio){
 
@@ -652,7 +674,6 @@ function radarChart(scores){
   }
 
   function polygon(ratio){
-
     return [0,1,2].map(index=>
       point(index,ratio).join(",")
     ).join(" ");
@@ -663,10 +684,10 @@ function radarChart(scores){
   for(let level=1;level<=4;level++){
 
     markup+=`<polygon
-      points="${polygon(level/4)}"
-      fill="none"
-      stroke="#665571"
-      stroke-width="1"/>`;
+    points="${polygon(level/4)}"
+    fill="none"
+    stroke="#665571"
+    stroke-width="1"/>`;
   }
 
   profiles.forEach((profile,index)=>{
@@ -674,10 +695,9 @@ function radarChart(scores){
     const [x,y]=point(index,1);
 
     markup+=`<line
-      x1="${cx}" y1="${cy}"
-      x2="${x}" y2="${y}"
-      stroke="#665571"/>`;
-
+    x1="${cx}" y1="${cy}"
+    x2="${x}" y2="${y}"
+    stroke="#665571"/>`;
   });
 
   const vertices=scores.map((score,index)=>
@@ -687,7 +707,7 @@ function radarChart(scores){
   markup+=`<polygon
     points="${vertices}"
     fill="#c6a5ed"
-    fill-opacity=".24"
+    fill-opacity=".25"
     stroke="#c6a5ed"
     stroke-width="2"/>`;
 
@@ -696,15 +716,12 @@ function radarChart(scores){
     const [x,y]=point(index,score/100);
 
     markup+=`<circle
-      cx="${x}" cy="${y}"
-      r="4"
-      fill="${profiles[index].color}"/>`;
+    cx="${x}" cy="${y}" r="4"
+    fill="${profiles[index].color}"/>`;
   });
 
   const labels=[
-    [170,20],
-    [265,224],
-    [75,224]
+    [170,20],[265,224],[75,224]
   ];
 
   profiles.forEach((profile,index)=>{
@@ -712,19 +729,19 @@ function radarChart(scores){
     const [x,y]=labels[index];
 
     markup+=`<text
-      x="${x}" y="${y}"
-      text-anchor="middle"
-      font-size="12"
-      fill="${profile.color}">
-      ${profile.short}
+    x="${x}" y="${y}"
+    text-anchor="middle"
+    font-size="12"
+    fill="${profile.color}">
+    ${profile.short}
     </text>`;
 
     markup+=`<text
-      x="${x}" y="${y+18}"
-      text-anchor="middle"
-      font-size="14"
-      fill="${profile.color}">
-      ${scores[index]}%
+    x="${x}" y="${y+18}"
+    text-anchor="middle"
+    font-size="15"
+    fill="${profile.color}">
+    ${scores[index]}%
     </text>`;
   });
 
@@ -733,9 +750,7 @@ function radarChart(scores){
 
 function showResult(){
 
-  if(answers.length!==questions.length){
-    return;
-  }
+  if(answers.some(answer=>answer===null))return;
 
   finalScores=calculateScores(
     questions,answers
@@ -750,7 +765,7 @@ function showResult(){
   const top=ranking[0];
 
   const leading=ranking.filter(p=>
-    top.score-p.score<=7
+    top.score-p.score<=8
   );
 
   if(top.score<50){
@@ -758,7 +773,7 @@ function showResult(){
     finalTitle="獨立思想探索者";
 
     $("resultSubtitle").textContent=
-      "目前沒有明顯高度認同的思想維度。";
+      "目前沒有明顯的主要思想傾向。";
 
   }else if(leading.length>1){
 
@@ -780,48 +795,48 @@ function showResult(){
 
   $("scores").innerHTML=profiles.map((p,index)=>`
 
-    <div class="score-row">
-
-      <div class="score-label">
-        <span>${p.name}</span>
-        <strong>${finalScores[index]}%</strong>
-      </div>
-
-      <div class="bar">
-        <div class="bar-fill"
-        style="width:${finalScores[index]}%;
-        background:${p.color}">
-        </div>
-      </div>
-
+  <div class="score-row">
+    <div class="score-label">
+      <span>${p.name}</span>
+      <strong>${finalScores[index]}%</strong>
     </div>
+    <div class="bar">
+      <div class="bar-fill"
+      style="width:${finalScores[index]}%;
+      background:${p.color}">
+      </div>
+    </div>
+  </div>
 
   `).join("");
 
   $("analysis").innerHTML=ranking.map(p=>`
 
-    <div class="analysis">
+  <div class="analysis">
 
-      <h3 style="color:${p.color}">
-        ${p.name} · ${p.score}%
-      </h3>
+    <h3 style="color:${p.color}">
+      ${p.name} · ${p.score}%
+    </h3>
 
-      <p>${p.desc}</p>
+    <p>${p.score>=50?
+      p.desc:
+      "你在本次測驗中的選擇，與這個思想維度的契合程度相對有限。"
+    }</p>
 
-      <h3>相關價值觀</h3>
-      <p>${p.strength}</p>
+    <h3>此思想重視的價值</h3>
+    <p>${p.strength}</p>
 
-      <h3>值得思考的問題</h3>
-      <p>${p.reflection}</p>
+    <h3>值得思考的問題</h3>
+    <p>${p.reflection}</p>
 
-      ${p.source?
-        `<a href="${p.source}"
-        target="_blank"
-        rel="noopener noreferrer">
-        官方理念與延伸閱讀 ↗
-        </a>`:""}
+    ${p.source?
+      `<a href="${p.source}"
+      target="_blank"
+      rel="noopener noreferrer">
+      官方理念與延伸閱讀 ↗
+      </a>`:""}
 
-    </div>
+  </div>
 
   `).join("");
 
@@ -831,14 +846,13 @@ function showResult(){
 async function shareResult(){
 
   const text=
-    "《信仰的天秤》V2.0\n"+
+    "《信仰的天秤》V2.1\n"+
     "我的結果："+finalTitle+"\n\n"+
     profiles.map((p,index)=>
       p.name+"："+finalScores[index]+"%"
     ).join("\n")+
-    "\n\n各維度獨立計分\n"+
-    "探索你的思想傾向：\n"+
-    location.href;
+    "\n\n探索你的思想傾向：\n"+
+    location.origin+location.pathname;
 
   try{
 
@@ -852,7 +866,6 @@ async function shareResult(){
     }else if(navigator.clipboard){
 
       await navigator.clipboard.writeText(text);
-
       alert("測驗結果已複製！");
 
     }else{
@@ -868,42 +881,76 @@ async function shareResult(){
   }
 }
 
-// 計分系統自我檢查。
-// 驗證單一維度滿分及其他維度零分。
+// 自動檢查計分上下限及選項順序。
 
 function selfTest(){
 
-  for(let target=0;target<3;target++){
+  if(bank.length!==12){
+    throw new Error("Incorrect question count");
+  }
 
-    const testAnswers=bank.map(item=>{
+  bank.forEach(item=>{
 
-      const desired=item.id===target?4:0;
+    if(item.a.length!==3){
+      throw new Error("Incorrect option count");
+    }
 
-      return item.reverse?
-        4-desired:desired;
+    item.a.forEach(option=>{
+
+      if(option[1].length!==3 ||
+         option[1].some(v=>
+           !Number.isInteger(v)||v<0||v>4
+         )){
+        throw new Error("Invalid weights");
+      }
     });
+  });
 
-    const result=calculateScores(
-      bank,testAnswers
+  for(let k=0;k<3;k++){
+
+    const best=bank.map(item=>
+      item.a.reduce((best,option,index)=>
+        option[1][k]>item.a[best][1][k]?
+        index:best,0)
     );
 
-    const expected=[0,0,0];
-    expected[target]=100;
+    const worst=bank.map(item=>
+      item.a.reduce((worst,option,index)=>
+        option[1][k]<item.a[worst][1][k]?
+        index:worst,0)
+    );
 
-    if(result.some((v,i)=>v!==expected[i])){
-      throw new Error("Scoring test failed");
+    if(calculateScores(bank,best)[k]!==100){
+      throw new Error("Maximum scoring error");
+    }
+
+    if(calculateScores(bank,worst)[k]!==0){
+      throw new Error("Minimum scoring error");
     }
   }
 
-  const neutral=calculateScores(
-    bank,Array(12).fill(2)
+  const originalAnswers=Array(12).fill(0);
+
+  const reversed=bank.map(item=>({
+    ...item,
+    a:[...item.a].reverse()
+  }));
+
+  const reversedAnswers=Array(12).fill(2);
+
+  const first=calculateScores(
+    bank,originalAnswers
   );
 
-  if(neutral.some(v=>v!==50)){
-    throw new Error("Neutral scoring test failed");
+  const second=calculateScores(
+    reversed,reversedAnswers
+  );
+
+  if(first.some((v,i)=>v!==second[i])){
+    throw new Error("Option ordering error");
   }
 
-  console.log("Scoring self-test passed.");
+  console.log("V2.1 scoring self-test passed");
 }
 
 selfTest();
