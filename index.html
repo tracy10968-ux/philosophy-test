@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#15121d">
+<title>思想的邊界｜哲學探索平台</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top,
+    #392b45, #15121d 60%);
+  color: #f0eaf4;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+}
+
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  padding: 24px 0 35px;
+}
+
+.symbol {
+  width: 110px;
+  color: #c9b28b;
+}
+
+.english {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #c9b28b;
+  line-height: 2;
+}
+
+h1 {
+  font-size: 38px;
+  letter-spacing: 7px;
+  margin: 18px 0;
+}
+
+.subtitle {
+  color: #c9b28b;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.intro {
+  color: #a89caf;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.divider {
+  height: 1px;
+  background: #493c53;
+  margin: 25px 0;
+}
+
+.chapter {
+  margin: 35px 0;
+}
+
+.chapter-number {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a99ab9;
+}
+
+h2 {
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin: 10px 0 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 19px 15px;
+  border: 1px solid #51425e;
+  border-radius: 16px;
+  background: #292333;
+  color: #f0eaf4;
+  text-decoration: none;
+  min-height: 175px;
+  transition: transform .2s, border-color .2s;
+}
+
+.card.available:hover {
+  transform: translateY(-4px);
+  border-color: #c9b28b;
+}
+
+.card.locked {
+  opacity: .65;
+}
+
+.psychology .card {
+  background: #203030;
+  border-color: #405853;
+}
+
+.ethics .card {
+  background: #382529;
+  border-color: #63464c;
+}
+
+.icon {
+  font-size: 28px;
+  color: #c6a5ed;
+  margin-bottom: 13px;
+}
+
+.psychology .icon {
+  color: #91c4b8;
+}
+
+.ethics .icon {
+  color: #d1a087;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 0 0 9px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #b7adbf;
+  line-height: 1.7;
+  margin: 0 0 15px;
+}
+
+.status {
+  margin-top: auto;
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #a49aa9;
+}
+
+.available .status {
+  color: #a4d9c2;
+}
+
+.progress-panel {
+  padding: 18px;
+  border-radius: 15px;
+  background: #211c2a;
+  border: 1px solid #493c53;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #c9b28b;
+}
+
+.progress {
+  height: 5px;
+  background: #403449;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.progress-fill {
+  background: #c9b28b;
+  height: 100%;
+  width: 10%;
+}
+
+footer {
+  text-align: center;
+  color: #a89caf;
+  font-size: 11px;
+  line-height: 1.9;
+  padding: 20px 0;
+}
+
+.motto {
+  color: #c9b28b;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ethics .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 350px) {
+  h1 { font-size: 30px; }
+  .card h3 { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <svg class="symbol" viewBox="0 0 100 100"
+    fill="none" stroke="currentColor">
+    <circle cx="50" cy="50" r="46" opacity=".4"/>
+    <circle cx="50" cy="50" r="35"/>
+    <path d="M50 10 L85 70 L15 70 Z
+             M50 90 L15 30 L85 30 Z"/>
+    <circle cx="50" cy="50" r="12"/>
+    <circle cx="50" cy="50" r="3"
+      fill="currentColor"/>
+  </svg>
+
+  <div class="english">
+    THE BOUNDARIES OF THOUGHT
+  </div>
+
+  <h1>思想的邊界</h1>
+
+  <p class="subtitle">
+    沒有絕對的答案，<br>
+    只有不斷延伸的問題。
+  </p>
+
+  <p class="intro">
+    哲學・心理・人性・倫理<br>
+    一座屬於自由思想的探索實驗室
+  </p>
+</header>
+
+<div class="progress-panel">
+  <div class="progress-label">
+    <span>探索領域開放進度</span>
+    <span>01 / 10</span>
+  </div>
+  <div class="progress">
+    <div class="progress-fill"></div>
+  </div>
+</div>
+
+<section class="chapter philosophy">
+
+  <div class="chapter-number">CHAPTER I</div>
+  <h2>哲學與存在</h2>
+
+  <div class="grid">
+
+    <article class="card locked">
+      <div class="icon">✧</div>
+      <h3>思想家的靈魂</h3>
+      <p>你與哪位哲學家的思想最接近？</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">◎</div>
+      <h3>宇宙的凝視</h3>
+      <p>探索宇宙、神性與存在的本質。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">◈</div>
+      <h3>存在的重量</h3>
+      <p>存在主義、虛無與生命的意義。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">∞</div>
+      <h3>命運的囚徒</h3>
+      <p>自由意志與決定論的交鋒。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+  </div>
+</section>
+
+<section class="chapter psychology">
+
+  <div class="chapter-number">CHAPTER II</div>
+  <h2>心理與自我</h2>
+
+  <div class="grid">
+
+    <article class="card locked">
+      <div class="icon">◇</div>
+      <h3>無形的疆界</h3>
+      <p>探索人際界線、自主性與責任。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">◉</div>
+      <h3>理性的盲區</h3>
+      <p>辨識藏在思考中的認知偏誤。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">♡</div>
+      <h3>慈悲的代價</h3>
+      <p>愛、欲望、利他與自我利益。</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <a class="card available" href="religion.html">
+      <div class="icon">✦</div>
+      <h3>信仰的天秤</h3>
+      <p>探索宗教哲學與個人價值觀。</p>
+      <div class="status">12 題 · 開始探索 →</div>
+    </a>
+
+  </div>
+</section>
+
+<section class="chapter ethics">
+
+  <div class="chapter-number">CHAPTER III</div>
+  <h2>人性與倫理</h2>
+
+  <div class="grid">
+
+    <article class="card locked">
+      <div class="icon">⚖</div>
+      <h3>善惡的兩端</h3>
+      <p>當不同道德原則發生衝突，
+         你的選擇是什麼？</p>
+      <div class="status">籌備中</div>
+    </article>
+
+    <article class="card locked">
+      <div class="icon">♛</div>
+      <h3>人性的底線</h3>
+      <p>沉浸式思想實驗。
+         在權力、生存與道德之間抉擇。</p>
+      <div class="status">籌備中 · 劇情模式</div>
+    </article>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<footer>
+
+  <div class="motto">
+    SAPERE AUDE — 敢於求知
+  </div>
+
+  <p>
+    本平台以哲學與心理學知識為基礎，
+    提供思想探索與教育性互動體驗。<br>
+    測驗並非臨床診斷或正式心理量表。
+  </p>
+
+  <p>本站測驗不主動蒐集作答資料。</p>
+
+  <p>
+    思想的邊界 © 2026<br>
+    VERSION 2.0
+  </p>
+
+</footer>
+
+</main>
+</body>
+</html>
