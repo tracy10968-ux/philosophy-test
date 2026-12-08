@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#15121d">
 <title>思想的邊界｜哲學探索平台</title>
+
 <style>
 * { box-sizing: border-box; }
 
@@ -107,6 +108,11 @@ h2 {
   border-color: #c9b28b;
 }
 
+.card.available:focus-visible {
+  outline: 2px solid #c9b28b;
+  outline-offset: 3px;
+}
+
 .card.locked {
   opacity: .65;
 }
@@ -183,7 +189,8 @@ h2 {
 .progress-fill {
   background: #c9b28b;
   height: 100%;
-  width: 10%;
+  width: 20%;
+  transition: width .5s ease;
 }
 
 footer {
@@ -255,10 +262,19 @@ footer {
 <div class="progress-panel">
   <div class="progress-label">
     <span>探索領域開放進度</span>
-    <span>01 / 10</span>
+    <span id="progress-count" aria-live="polite">
+      02 / 10
+    </span>
   </div>
-  <div class="progress">
-    <div class="progress-fill"></div>
+  <div class="progress"
+    id="progress-bar"
+    role="progressbar"
+    aria-label="探索領域開放進度"
+    aria-valuemin="0"
+    aria-valuemax="10"
+    aria-valuenow="2">
+    <div class="progress-fill"
+      id="progress-fill"></div>
   </div>
 </div>
 
@@ -269,28 +285,34 @@ footer {
 
   <div class="grid">
 
-    <article class="card locked">
+    <a class="card available"
+      href="philosopher.html">
       <div class="icon">✧</div>
       <h3>思想家的靈魂</h3>
       <p>你與哪位哲學家的思想最接近？</p>
-      <div class="status">籌備中</div>
-    </article>
+      <div class="status">
+        25 題 · 開始探索 →
+      </div>
+    </a>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="universe.html">
       <div class="icon">◎</div>
       <h3>宇宙的凝視</h3>
       <p>探索宇宙、神性與存在的本質。</p>
       <div class="status">籌備中</div>
     </article>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="existence.html">
       <div class="icon">◈</div>
       <h3>存在的重量</h3>
       <p>存在主義、虛無與生命的意義。</p>
       <div class="status">籌備中</div>
     </article>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="freewill.html">
       <div class="icon">∞</div>
       <h3>命運的囚徒</h3>
       <p>自由意志與決定論的交鋒。</p>
@@ -307,32 +329,38 @@ footer {
 
   <div class="grid">
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="boundary.html">
       <div class="icon">◇</div>
       <h3>無形的疆界</h3>
       <p>探索人際界線、自主性與責任。</p>
       <div class="status">籌備中</div>
     </article>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="cognition.html">
       <div class="icon">◉</div>
       <h3>理性的盲區</h3>
       <p>辨識藏在思考中的認知偏誤。</p>
       <div class="status">籌備中</div>
     </article>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="compassion.html">
       <div class="icon">♡</div>
       <h3>慈悲的代價</h3>
       <p>愛、欲望、利他與自我利益。</p>
       <div class="status">籌備中</div>
     </article>
 
-    <a class="card available" href="religion.html">
+    <a class="card available"
+      href="religion.html">
       <div class="icon">✦</div>
       <h3>信仰的天秤</h3>
       <p>探索宗教哲學與個人價值觀。</p>
-      <div class="status">12 題 · 開始探索 →</div>
+      <div class="status">
+        12 題 · 開始探索 →
+      </div>
     </a>
 
   </div>
@@ -345,7 +373,8 @@ footer {
 
   <div class="grid">
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="morality.html">
       <div class="icon">⚖</div>
       <h3>善惡的兩端</h3>
       <p>當不同道德原則發生衝突，
@@ -353,12 +382,16 @@ footer {
       <div class="status">籌備中</div>
     </article>
 
-    <article class="card locked">
+    <article class="card locked"
+      data-page="humanity.html"
+      data-status="劇情模式 · 開始探索 →">
       <div class="icon">♛</div>
       <h3>人性的底線</h3>
       <p>沉浸式思想實驗。
          在權力、生存與道德之間抉擇。</p>
-      <div class="status">籌備中 · 劇情模式</div>
+      <div class="status">
+        籌備中 · 劇情模式
+      </div>
     </article>
 
   </div>
@@ -382,11 +415,160 @@ footer {
 
   <p>
     思想的邊界 © 2026<br>
-    VERSION 2.0
+    VERSION 2.1
   </p>
 
 </footer>
 
 </main>
+
+<script>
+
+// 思想的邊界 V2.1
+// 自動解鎖及開放進度管理
+
+function updateProgress() {
+
+  const total =
+    document.querySelectorAll(".card").length;
+
+  const available =
+    document.querySelectorAll(".card.available").length;
+
+  const percentage =
+    total ? available / total * 100 : 0;
+
+  document.getElementById(
+    "progress-count"
+  ).textContent =
+    String(available).padStart(2, "0") +
+    " / " +
+    String(total).padStart(2, "0");
+
+  document.getElementById(
+    "progress-fill"
+  ).style.width = percentage + "%";
+
+  const bar =
+    document.getElementById("progress-bar");
+
+  bar.setAttribute("aria-valuemax", total);
+  bar.setAttribute("aria-valuenow", available);
+}
+
+// 將已存在的測驗轉為可點擊卡片
+
+function unlockCard(card) {
+
+  if (!card.classList.contains("locked")) {
+    return;
+  }
+
+  const link = document.createElement("a");
+
+  link.className = "card available";
+  link.href = card.dataset.page;
+  link.innerHTML = card.innerHTML;
+
+  const status = link.querySelector(".status");
+
+  status.textContent =
+    card.dataset.status || "開始探索 →";
+
+  card.replaceWith(link);
+
+  updateProgress();
+}
+
+// 檢查尚未開放的測驗是否已部署
+
+async function checkCard(card) {
+
+  const page = card.dataset.page;
+
+  if (!page) return;
+
+  const controller = new AbortController();
+
+  const timeout = setTimeout(
+    () => controller.abort(),
+    6000
+  );
+
+  try {
+
+    const response = await fetch(page, {
+      method: "GET",
+      cache: "no-store",
+      signal: controller.signal
+    });
+
+    if (!response.ok) return;
+
+    const contentType =
+      response.headers.get("content-type") || "";
+
+    if (!contentType.includes("text/html")) {
+      return;
+    }
+
+    const html = await response.text();
+
+    const parsed = new DOMParser()
+      .parseFromString(html, "text/html");
+
+    const expected =
+      card.querySelector("h3").textContent.trim();
+
+    const actual =
+      parsed.title.trim();
+
+    // 檢查頁面標題是否與測驗名稱一致，
+    // 避免將一般錯誤頁面判定為正式測驗。
+
+    if (!actual.includes(expected)) {
+      return;
+    }
+
+    unlockCard(card);
+
+  } catch (error) {
+
+    // 網路失敗時維持原有狀態。
+    // 不影響其他已開放的測驗。
+
+    console.debug(
+      "尚未確認測驗頁面：", page
+    );
+
+  } finally {
+
+    clearTimeout(timeout);
+
+  }
+}
+
+async function initializeHomepage() {
+
+  updateProgress();
+
+  const lockedCards = Array.from(
+    document.querySelectorAll(
+      ".card.locked[data-page]"
+    )
+  );
+
+  await Promise.allSettled(
+    lockedCards.map(checkCard)
+  );
+
+  updateProgress();
+
+}
+
+initializeHomepage();
+
+</script>
+
 </body>
 </html>
