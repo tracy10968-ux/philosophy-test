@@ -1,0 +1,2071 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15121d">
+<title>命運的囚徒｜思想的邊界</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+--bg:#15121d;
+--panel:#231d2e;
+--gold:#d2bb91;
+--purple:#c6a5ed;
+--text:#f2edf8;
+--muted:#b5a9bf;
+--border:#50415c
+}
+
+body{
+margin:0;
+min-height:100vh;
+background:radial-gradient(
+ellipse at top,#343046,var(--bg) 65%);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,
+"Noto Sans TC","Microsoft JhengHei",sans-serif
+}
+
+main{
+max-width:620px;
+margin:auto;
+padding:24px 15px 50px
+}
+
+.panel{
+padding:28px 20px;
+background:var(--panel);
+border:1px solid var(--border);
+border-radius:24px;
+box-shadow:0 20px 60px #0005
+}
+
+.center{text-align:center}
+.hidden{display:none!important}
+
+.english{
+color:var(--purple);
+letter-spacing:3px;
+font-size:11px;
+line-height:2
+}
+
+h1{
+color:var(--gold);
+font-size:32px;
+letter-spacing:4px
+}
+
+h2{font-size:23px;line-height:1.7}
+h3{color:var(--gold);font-size:17px;line-height:1.6}
+p{line-height:1.9}
+
+.muted{
+color:var(--muted);
+font-size:13px
+}
+
+.divider{
+height:1px;
+background:var(--border);
+margin:26px 0
+}
+
+.home-link{
+display:inline-block;
+margin-bottom:20px;
+color:var(--gold);
+font-size:13px;
+text-decoration:none
+}
+
+.symbol{
+width:155px;
+margin:10px auto 20px
+}
+
+button{
+display:block;
+width:100%;
+padding:16px;
+margin-top:12px;
+border:1px solid var(--border);
+border-radius:13px;
+font:inherit;
+line-height:1.7;
+cursor:pointer;
+touch-action:manipulation
+}
+
+button:focus-visible,a:focus-visible{
+outline:2px solid var(--gold);
+outline-offset:3px
+}
+
+.primary{
+background:linear-gradient(
+135deg,#d2bb91,#ab8e64);
+color:#221b23;
+font-weight:700;
+border:0
+}
+
+.secondary{
+color:var(--muted);
+background:transparent
+}
+
+.option{
+display:flex;
+align-items:center;
+gap:13px;
+background:#30263b;
+color:var(--text);
+text-align:left
+}
+
+.option:hover,
+.option:focus-visible,
+.option.selected{
+background:#47354f;
+border-color:var(--gold)
+}
+
+.letter{
+color:var(--gold);
+font-size:19px;
+flex-shrink:0
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+margin:26px 0;
+gap:5px
+}
+
+.stats strong{
+color:var(--gold);
+display:block;
+font-size:25px
+}
+
+.stats span{
+font-size:12px;
+color:var(--muted)
+}
+
+.tags{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px
+}
+
+.tag{
+border:1px solid var(--border);
+border-radius:10px;
+padding:12px 6px;
+color:var(--muted);
+font-size:13px
+}
+
+.progress{
+height:6px;
+background:#44364e;
+border-radius:9px;
+overflow:hidden;
+margin:15px 0 25px
+}
+
+.progress-fill{
+background:var(--gold);
+height:100%;
+transition:width .25s
+}
+
+.question-count{
+display:flex;
+justify-content:space-between;
+color:var(--purple);
+font-size:12px;
+letter-spacing:2px
+}
+
+.radar{
+width:100%;
+max-width:460px;
+display:block;
+margin:15px auto
+}
+
+.result-title{
+color:var(--gold);
+font-size:28px;
+line-height:1.6;
+margin:14px 0
+}
+
+.score-row{margin:18px 0}
+
+.score-label{
+display:flex;
+justify-content:space-between;
+gap:12px;
+font-size:14px;
+margin-bottom:8px
+}
+
+.bar{
+height:7px;
+border-radius:9px;
+background:#42354e;
+overflow:hidden
+}
+
+.bar-fill{
+height:100%;
+border-radius:9px
+}
+
+.analysis{
+margin:18px 0;
+padding:18px;
+background:#30263c;
+border-radius:12px;
+border-left:3px solid var(--gold)
+}
+
+.analysis p{font-size:14px}
+
+.notice{
+color:var(--muted);
+font-size:11px;
+text-align:center;
+line-height:1.9
+}
+
+.quote{
+border-top:1px solid var(--border);
+border-bottom:1px solid var(--border);
+padding:24px 8px;
+margin:30px 0;
+color:var(--gold);
+text-align:center;
+line-height:2;
+font-size:16px
+}
+
+.reading-reason{
+font-size:13px;
+color:var(--muted);
+line-height:1.8
+}
+
+a{color:var(--purple)}
+
+@media(prefers-reduced-motion:reduce){
+*{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol"
+viewBox="0 0 160 160"
+fill="none" stroke="#d2bb91">
+
+<circle cx="80" cy="80" r="74" opacity=".25"/>
+<circle cx="80" cy="80" r="59" opacity=".6"/>
+<circle cx="80" cy="80" r="45" opacity=".3"/>
+
+<g opacity=".65">
+<path d="M80 5 V20 M80 140 V155"/>
+<path d="M5 80 H20 M140 80 H155"/>
+<path d="M27 27 L38 38 M122 122 L133 133"/>
+<path d="M27 133 L38 122 M122 38 L133 27"/>
+</g>
+
+<g opacity=".7">
+<path d="M43 46 V114 M62 32 V128"/>
+<path d="M80 25 V135 M98 32 V128"/>
+<path d="M117 46 V114"/>
+</g>
+
+<path d="M40 80
+C40 53 66 53 80 80
+C94 107 120 107 120 80
+C120 53 94 53 80 80
+C66 107 40 107 40 80"
+stroke-width="3"/>
+
+<circle cx="80" cy="80" r="5" fill="#d2bb91"/>
+
+</svg>
+
+<div class="english">
+THE PRISONERS OF FATE
+</div>
+
+<h1>命運的囚徒</h1>
+
+<p>
+如果每一次選擇都有其原因，<br>
+那麼究竟是你選擇了命運，<br>
+還是命運使你作出了選擇？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div>
+<strong>20</strong>
+<span>思想情境題</span>
+</div>
+<div>
+<strong>6</strong>
+<span>自由意志維度</span>
+</div>
+<div>
+<strong>5–7</strong>
+<span>分鐘</span>
+</div>
+</div>
+
+<div class="tags">
+<div class="tag">強硬決定論</div>
+<div class="tag">自由意志論</div>
+<div class="tag">相容論</div>
+<div class="tag">宿命論</div>
+<div class="tag">自由意志懷疑論</div>
+<div class="tag">實踐自主觀</div>
+</div>
+
+<p class="muted">
+沒有標準答案。<br>
+請選擇最接近你真實想法的選項。<br><br>
+至於你是否真的能夠自由選擇——<br>
+那正是這場思想實驗想探索的問題。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+開始自由探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+情境選擇・六維度自由意志分析
+</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress"
+id="progressBar"
+role="progressbar"
+aria-label="測驗進度"
+aria-valuemin="0"
+aria-valuemax="20"
+aria-valuenow="0">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+
+<h3 id="category"></h3>
+
+<h2 id="question" tabindex="-1"></h2>
+
+<p class="muted">
+請選擇最符合你想法的選項。
+</p>
+
+<div id="options"></div>
+
+<button class="secondary"
+id="back"
+onclick="previousQuestion()">
+← 上一題
+</button>
+
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+
+<div class="english">
+YOUR FREE WILL PROFILE
+</div>
+
+<h2>你的自由意志圖譜</h2>
+
+<div id="resultTitle"
+class="result-title"></div>
+
+<p id="resultSubtitle"
+class="muted"></p>
+
+</div>
+
+<svg id="radar"
+class="radar"
+viewBox="0 0 440 420"
+role="img"
+aria-label="六維度自由意志雷達圖">
+</svg>
+
+<p class="notice">
+六個思想維度獨立計分，<br>
+百分比總和不必等於100%。
+</p>
+
+<div class="divider"></div>
+
+<div class="english">
+FREE WILL RANKING
+</div>
+
+<h2>思想契合度排名</h2>
+
+<div id="scores"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+CONVERGENCE OF THOUGHT
+</div>
+
+<h2>思想交會</h2>
+
+<div id="convergence"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+PHILOSOPHICAL TENSION
+</div>
+
+<h2>思想張力</h2>
+
+<div id="tension"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+YOUR PHILOSOPHICAL PERSPECTIVE
+</div>
+
+<h2>你的主要思想方向</h2>
+
+<div id="analysis"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+CONCEPTUAL DISTINCTIONS
+</div>
+
+<h2>自由、因果與命運</h2>
+
+<div class="analysis">
+
+<h3>決定論不等於宿命論</h3>
+
+<p>
+決定論認為事物的發生受到先前條件與自然規律決定。
+你的努力本身可以是促成結果的重要原因。
+</p>
+
+<p>
+宿命論則涉及某些結果是否無論採取何種行動，
+都不可避免地發生。
+</p>
+
+<h3>隨機不等於自由</h3>
+
+<p>
+即使某個事件並非完全由先前條件決定，
+也不代表它必然受到個人自主控制。
+不確定性與自由意志是不同的問題。
+</p>
+
+<h3>理解成因不等於免除責任</h3>
+
+<p>
+即使對終極道德責任抱持懷疑，
+社會仍可討論行為控制能力、
+傷害預防、保護措施與法律責任。
+</p>
+
+</div>
+
+<div class="divider"></div>
+
+<div class="english">
+FURTHER READING
+</div>
+
+<h2>延伸閱讀</h2>
+
+<p class="muted">
+測驗不是思想探索的終點。
+以下著作與學術資料，
+將陪伴你深入思考自由與命運。
+</p>
+
+<div id="reading"></div>
+
+<div class="quote">
+即使無法確定自己是否自由，<br>
+我們仍然必須面對選擇。
+</div>
+
+<button class="primary"
+onclick="shareResult()">
+分享我的自由意志圖譜
+</button>
+
+<button class="secondary"
+onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary"
+onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+本測驗為哲學思想探索用途。<br><br>
+
+六個維度並非完全互斥的哲學立場。
+其中實踐自主觀為平台自行設定的探索維度。<br><br>
+
+本測驗所稱自由意志論，
+是形上學的自由意志論，
+並非政治上的自由意志主義。<br><br>
+
+部分題目為假設性思想實驗，
+不代表科學界已經證明或否定自由意志。<br><br>
+
+權重為自訂探索性指標，
+未經學術信度及效度驗證。
+測驗結果不代表人格、法律責任
+或心理健康評估。<br><br>
+
+本站不主動蒐集作答資料。
+</p>
+
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 強硬決定論
+// 1 自由意志論
+// 2 相容論
+// 3 宿命論
+// 4 自由意志懷疑論
+// 5 實踐自主觀
+//
+// 4 高度契合
+// 3 明顯契合
+// 2 部分契合
+// 1 少量共通性
+// 0 未反映該維度
+//
+// 宿命論只在涉及結果不可避免時
+// 給予較高權重。
+// 單純承認因果關係，不等於宿命論。
+
+const bank=[
+
+// 第一章：選擇的幻象
+
+{
+c:"預知未來",
+q:"假如有一台機器能夠百分之百準確地預測你下一秒的行為，而且從未出錯，你會如何理解自己的選擇？",
+a:[
+["我的行為可能早已由先前的因果條件決定。",[4,0,1,0,3,0]],
+["即使行為可以被預測，也不代表我沒有自主選擇。",[0,3,3,0,0,2]],
+["只要行為符合自己的意願，被預測也不影響自由。",[0,1,4,0,0,3]],
+["我會懷疑這台機器是否真的能證明自由意志不存在。",[1,2,2,0,2,2]]
+]
+},
+
+{
+c:"重啟時間",
+q:"假如宇宙可以回到你作出某項決定之前，所有物理條件、記憶及情緒都完全相同，你認為自己可能作出不同選擇嗎？",
+a:[
+["不可能，相同的因果條件應當產生相同的結果。",[4,0,2,0,3,0]],
+["可能，人的選擇不必完全受先前條件決定。",[0,4,0,0,0,1]],
+["即使結果相同，只要是經過自身意願作出的決定，仍然可以是自由的。",[1,0,4,0,0,3]],
+["我們無法真正驗證完全相同的條件，因此不宜下定論。",[1,1,1,0,2,2]]
+]
+},
+
+{
+c:"被安排的相遇",
+q:"如果有人告訴你，人生中所有重要的相遇都是命中注定的，你會？",
+a:[
+["認為這些相遇是無數因果條件共同形成的結果。",[4,0,2,0,2,1]],
+["相信某些人無論如何都會出現在自己的生命中。",[0,0,0,4,0,0]],
+["認為個人的選擇仍然可能創造原本不存在的相遇。",[0,4,2,0,0,3]],
+["不論相遇是否注定，我更重視如何經營這段關係。",[0,1,2,1,1,4]]
+]
+},
+
+{
+c:"一念之間",
+q:"當你突然改變原本已經決定好的計畫，你認為這個改變最可能來自什麼？",
+a:[
+["當下的情緒、記憶與其他因果條件。",[4,0,2,0,2,1]],
+["自己具有主動改變決定的自由能力。",[0,4,2,0,0,2]],
+["我經過新的思考，依照自己的理由改變了行動。",[1,2,4,0,0,4]],
+["我無法確認這個念頭究竟是否真正由自己產生。",[2,0,1,0,4,1]]
+]
+},
+
+// 第二章：自我從何而來
+
+{
+c:"另一個自己",
+q:"如果你出生於完全不同的家庭，擁有不同的教育與生活經驗，你認為自己還會是現在的樣子嗎？",
+a:[
+["很可能不會，個體是先前條件共同塑造的結果。",[4,0,2,0,3,1]],
+["即使受到環境影響，人仍可能自主決定成為怎樣的人。",[0,4,3,0,0,2]],
+["自我本來就是環境影響與個人反思共同形成的。",[2,1,4,0,1,3]],
+["與其追問哪個才是真正的自己，不如重視現在能做的選擇。",[1,1,2,0,1,4]]
+]
+},
+
+{
+c:"欲望的來源",
+q:"如果你發現自己的興趣、喜好與欲望都受到成長環境影響，你會如何看待它們？",
+a:[
+["這說明我們並不是自己欲望的最終創造者。",[3,0,2,0,4,1]],
+["人仍然具有拒絕或超越既有欲望的能力。",[0,4,2,0,0,3]],
+["即使欲望具有成因，經過反思後認同它，仍然可以是自主的。",[0,1,4,0,0,3]],
+["我會把注意力放在如何調整不適合自己的欲望。",[1,1,2,0,1,4]]
+]
+},
+
+{
+c:"大腦先於意識",
+q:"假如未來的神經科學證明，大腦在你意識到作出決定之前，就已經啟動了相關的行動程序，你會？",
+a:[
+["認為自由意志可能只是因果過程所產生的主觀感受。",[4,0,0,0,4,0]],
+["認為大腦的活動未必涵蓋人類全部的自主選擇能力。",[0,4,1,0,0,1]],
+["認為大腦本來就是自己的一部分，這未必否定自由。",[0,1,4,0,0,2]],
+["質疑這類實驗是否足以解釋所有複雜的人類決策。",[1,2,2,0,2,3]]
+]
+},
+
+{
+c:"不受控制的念頭",
+q:"當一個你從未刻意想過的念頭突然出現在腦海裡，你會如何理解？",
+a:[
+["它必然具有尚未被我察覺的成因。",[4,0,2,0,2,1]],
+["念頭的出現不受控制，不代表後續的選擇也不自由。",[0,3,3,0,0,2]],
+["自由不在於控制所有念頭，而在於能否反思並決定如何回應。",[0,1,4,0,0,4]],
+["這讓我懷疑意識是否真的是思想的最終來源。",[3,0,1,0,4,1]]
+]
+},
+
+// 第三章：責任與善惡
+
+{
+c:"無法選擇的性格",
+q:"如果一個人的攻擊性受到先天條件與長期生活環境影響，他傷害別人時，你認為應如何理解他的責任？",
+a:[
+["重視行為成因及預防再次傷害，而非單純追究其應得的懲罰。",[4,0,1,0,3,3]],
+["即使受到環境影響，他仍可能具有自主選擇不傷害他人的能力。",[0,4,2,0,0,2]],
+["只要他具有理解及控制行為的能力，仍可以承擔相應責任。",[0,1,4,0,1,4]],
+["我會質疑一個人是否應為自己從未選擇的性格承擔終極責任。",[3,0,0,0,4,1]]
+]
+},
+
+{
+c:"完美的操控",
+q:"假如某人的價值觀與欲望從小就被他人精密設計，而他完全不知道這件事。他成年後依照自己的意願生活，你認為他是自由的嗎？",
+a:[
+["不自由，他的意願本身就是操控的產物。",[2,2,1,0,3,1]],
+["如果他能真正超越被設計的條件，仍可能獲得自由。",[0,4,2,0,0,3]],
+["必須判斷他是否能獨立反思、修正及認同自己的價值。",[1,1,4,0,1,4]],
+["這使我懷疑一般人的成長過程與被操控究竟有何根本差異。",[3,0,1,0,4,1]]
+]
+},
+
+{
+c:"成功的歸屬",
+q:"如果一個人取得巨大成就，而他的天賦、家庭資源與成長機會都遠優於其他人，你認為他應如何看待自己的成功？",
+a:[
+["成功是眾多先前條件共同作用的結果。",[4,0,2,0,3,1]],
+["即使條件優越，他仍可能自主選擇是否努力。",[0,4,3,0,0,2]],
+["外在條件與個人付出的努力可以同時具有重要性。",[2,1,3,0,1,3]],
+["應重視他如何運用已經獲得的能力及資源。",[1,1,2,0,2,4]]
+]
+},
+
+{
+c:"懲罰的意義",
+q:"假如有一天，人類確定不存在足以支持終極道德責任的自由意志，你認為社會應如何處理傷害他人的行為？",
+a:[
+["將重點放在預防、矯正及保護其他人。",[3,0,1,0,4,3]],
+["重新檢視這項發現是否真的排除了所有形式的自主能力。",[0,2,3,0,1,2]],
+["即使沒有終極自由，仍可依照實際行為控制能力建立責任制度。",[1,0,4,0,3,4]],
+["必須重新思考報復性懲罰是否具有正當性。",[3,0,1,0,4,2]]
+]
+},
+
+// 第四章：命運與預言
+
+{
+c:"無法逃避的預言",
+q:"假如一則預言指出，你將在十年後抵達某座城市，無論採取任何行動，結果都不會改變，你會？",
+a:[
+["嘗試理解哪些因果條件可能促成這個結果。",[4,0,2,0,2,2]],
+["主動採取不同的行動，驗證自己是否能改變未來。",[0,4,1,0,0,3]],
+["如果結果真的無法避免，那麼它或許就是命運。",[0,0,0,4,1,0]],
+["即使終點相同，我仍然可以重視抵達終點的過程。",[1,1,2,2,1,4]]
+]
+},
+
+{
+c:"全知的神",
+q:"如果有一位神明從宇宙誕生之初，就已經知道你一生將作出的所有選擇，你認為？",
+a:[
+["若未來已經確定，人可能無法真正作出其他選擇。",[2,0,0,2,4,0]],
+["神明知道我的選擇，不代表祂造成了我的選擇。",[0,3,3,0,0,1]],
+["即使未來可以被知道，只要行為源於自身意願，仍可能是自由的。",[0,1,4,0,0,3]],
+["如果一切早已注定，那麼個人終將走向既定的命運。",[1,0,0,4,2,0]]
+]
+},
+
+{
+c:"努力與結局",
+q:"假如你知道某次考試的結果在考試之前就已經被決定，你還會努力準備嗎？",
+a:[
+["會，努力本身可能正是造成結果的必要原因。",[4,0,3,0,2,3]],
+["會，我相信自己的行動仍可能突破既有條件。",[0,4,2,0,0,3]],
+["如果無論努力與否，結果都完全相同，我便不必為改變結果而努力。",[0,0,0,4,1,0]],
+["會，只要準備的過程本身仍對我具有價值。",[1,1,2,1,1,4]]
+]
+},
+
+{
+c:"改寫過去",
+q:"假如你可以回到十年前，但無法確認自己能否真正改變歷史，你會？",
+a:[
+["研究自己的介入是否本來就屬於歷史因果的一部分。",[4,0,2,1,2,1]],
+["主動作出與當年不同的選擇，嘗試創造新的未來。",[0,4,2,0,0,3]],
+["認為自己可能最終仍會走向相同的命運。",[1,0,0,4,2,0]],
+["即使歷史無法改變，我仍希望理解自己當年的選擇。",[2,0,2,1,2,4]]
+]
+},
+
+// 第五章：自由的終極考驗
+
+{
+c:"隨機的選擇",
+q:"假如科學家發現，人類的部分決策受到完全隨機的物理事件影響，你認為這能證明自由意志存在嗎？",
+a:[
+["不能，隨機事件不代表個人具有控制能力。",[2,1,2,0,4,1]],
+["這可能提供不完全受決定論限制的空間，但仍需要解釋自主性。",[0,4,1,0,1,2]],
+["自由的關鍵在於能否依照自身理由行動，而非行為是否隨機。",[0,1,4,0,1,3]],
+["無論決策受到必然性還是隨機性影響，終極自由仍值得懷疑。",[2,0,0,0,4,1]]
+]
+},
+
+{
+c:"不知情的囚徒",
+q:"假如你待在一間門已經被鎖上的房間裡，但你原本就想留在房間，而且完全不知道門被鎖了，你認為自己此刻是自由的嗎？",
+a:[
+["不完全自由，因為我實際上沒有離開的可能。",[1,3,1,0,1,2]],
+["自由，因為留下是我自己願意作出的選擇。",[0,1,4,0,0,2]],
+["我的意願是自主的，但行動自由受到限制，兩者應分開判斷。",[0,2,4,0,1,4]],
+["必須先釐清我們所說的自由，究竟是意願、行動還是其他選擇的可能。",[1,1,2,0,2,3]]
+]
+},
+
+{
+c:"看見所有因果",
+q:"假如你能夠完整理解每一次選擇背後的生理、心理及社會成因，你認為自己會因此更加自由嗎？",
+a:[
+["不一定，理解因果不會使自己脫離因果。",[4,0,1,0,4,1]],
+["會，理解限制可能有助於主動超越限制。",[0,3,2,0,0,3]],
+["會，能依據充分理解進行反思與行動，本身就是自由的一種形式。",[1,1,4,0,0,3]],
+["即使無法證明形上學的自由，這也能提高現實中的自主能力。",[2,0,2,0,3,4]]
+]
+},
+
+{
+c:"最後的選擇",
+q:"如果你終其一生都無法證明自己是否擁有自由意志，你會如何生活？",
+a:[
+["將自己理解為因果世界的一部分，承認每個行為都有其形成條件。",[4,0,2,0,3,1]],
+["仍然相信自己具有真正選擇人生的可能。",[0,4,1,0,0,2]],
+["不要求自己脫離一切因果，只希望行動能反映自身的理由與價值。",[0,1,4,0,1,3]],
+["即使自由意志始終是一個未知的問題，我仍然會認真面對當下的選擇。",[1,1,2,0,2,4]]
+]
+}
+
+];
+
+const chapters=[
+"第一章｜選擇的幻象",
+"第二章｜自我從何而來",
+"第三章｜責任與善惡",
+"第四章｜命運與預言",
+"第五章｜自由的終極考驗"
+];
+
+const profiles=[
+
+{
+name:"強硬決定論",
+short:"強硬決定論",
+english:"Hard Determinism",
+title:"因果的觀測者",
+color:"#83b7d5",
+keywords:"因果、必然性、自然規律、行為成因",
+desc:"你可能傾向將人類的行為理解為生理條件、生活經驗、環境及自然因果共同作用的結果。你較不認同人能完全獨立於這些條件之外作出選擇。但承認因果必然性，不表示你認為努力毫無作用。",
+theme:"從先前條件與因果必然性理解人類行為",
+question:"如果反思與努力也屬於因果鏈的一部分，它們是否仍然具有改變未來的作用？",
+books:[
+{
+author:"羅伯特・薩波斯基",
+title:"《Determined: A Science of Life Without Free Will》",
+reason:"從神經科學、生物學與環境影響出發，深入理解作者對自由意志的批判，以及行為成因如何影響責任觀。"
+},
+{
+author:"史賓諾莎",
+title:"《倫理學》",
+reason:"探索自然的因果必然性、情緒與人類行動，並進一步思考因果決定是否排除所有形式的自由。史賓諾莎的自由概念並不等同於現代強硬決定論。"
+}
+],
+link:"https://plato.stanford.edu/entries/determinism-causal/",
+linkName:"因果決定論｜史丹佛哲學百科"
+},
+
+{
+name:"自由意志論",
+short:"自由意志論",
+english:"Libertarian Free Will",
+title:"命運的改寫者",
+color:"#d2bb91",
+keywords:"自主選擇、非決定性、行動者、責任",
+desc:"你可能相信個人具有不完全由先前因果條件決定的自主選擇能力。你重視人在面對限制時仍然可能創造其他選擇，也傾向認為真正的自由不只是順從既有欲望。",
+theme:"探索不完全受先前因果條件決定的自主能力",
+question:"如果選擇不是由先前條件完全決定，又不是單純的隨機事件，那麼它如何真正由你掌握？",
+books:[
+{
+author:"羅伯特・凱恩",
+title:"《The Significance of Free Will》",
+reason:"系統性探討形上學自由意志論，尤其是非決定性、行動者控制與終極責任之間的關係。"
+},
+{
+author:"尚-保羅・沙特",
+title:"《存在與虛無》",
+reason:"從存在主義角度探索自由、處境與選擇責任。沙特的哲學並不等同於當代分析哲學的自由意志論，但可以提供另一種理解自由的方向。"
+}
+],
+link:"https://plato.stanford.edu/entries/incompatibilism-theories/",
+linkName:"不相容論的自由意志理論｜史丹佛哲學百科"
+},
+
+{
+name:"相容論",
+short:"相容論",
+english:"Compatibilism",
+title:"因果的掌舵者",
+color:"#bda1e8",
+keywords:"因果與自由、理由、反思、自主控制",
+desc:"你可能認為自由不必建立在完全脫離因果的基礎上。只要個人能理解自身的理由、反思欲望並在適當條件下自主行動，即使這些過程本身具有成因，也可能構成有意義的自由。",
+theme:"在承認因果的同時理解自由與自主行動",
+question:"如果連反思自身欲望的能力都受到先前條件影響，那麼什麼樣的反思才足以構成自由？",
+books:[
+{
+author:"丹尼爾・丹尼特",
+title:"《Freedom Evolves》",
+reason:"從自然主義與演化觀點理解人類的自由能力，探索自由如何存在於自然因果世界之中。"
+},
+{
+author:"大衛・休謨",
+title:"《人類理解研究》第八節",
+reason:"閱讀自由與必然性的經典討論，理解行動依照自身意願發生，與行為受到因果規律影響之間的關係。"
+}
+],
+link:"https://plato.stanford.edu/entries/compatibilism/",
+linkName:"相容論｜史丹佛哲學百科"
+},
+
+{
+name:"宿命論",
+short:"宿命論",
+english:"Fatalism",
+title:"命運的守望者",
+color:"#a7a9c4",
+keywords:"不可避免、既定結果、命運、預言",
+desc:"你可能對某些人生結果具有不可避免性的觀點較為開放。你願意思考是否存在無論個人如何選擇，都終將發生的事情。這種觀點不必然意味著消極生活，也不等同於認同所有事件都受到命運支配。",
+theme:"探索某些結果是否不受個人選擇而改變",
+question:"如果某個結果無論如何都會發生，抵達結果的不同過程是否仍然具有價值？",
+books:[
+{
+author:"亞里斯多德",
+title:"《解釋篇》第九章",
+reason:"透過著名的未來海戰問題，探索未來事件的真假與必然性之間的關係。這是理解邏輯宿命論的重要起點。"
+},
+{
+author:"理查德・泰勒",
+title:"《Metaphysics》",
+reason:"閱讀其中關於宿命論與自由的討論，進一步理解預定結果、時間及人類行動之間的哲學問題。"
+}
+],
+link:"https://plato.stanford.edu/entries/fatalism/",
+linkName:"宿命論｜史丹佛哲學百科"
+},
+
+{
+name:"自由意志懷疑論",
+short:"自由懷疑論",
+english:"Free Will Skepticism",
+title:"自由的質疑者",
+color:"#d58e91",
+keywords:"終極責任、控制條件、運氣、懲罰正當性",
+desc:"你可能對人是否具有足以支持終極道德責任的自由意志抱持懷疑。即使承認人具有日常選擇及行為控制能力，你仍會追問這些能力的來源，以及人是否真正掌握其形成條件。",
+theme:"質疑人是否具有支持終極道德責任的自由",
+question:"如果沒有人能選擇自身最初的天賦與環境，我們應如何區分責任承擔與報復性懲罰？",
+books:[
+{
+author:"德克・佩里布姆",
+title:"《Living Without Free Will》",
+reason:"探索即使無法確立傳統意義上的自由意志，人類是否仍然能夠建立有意義的倫理生活與人際關係。"
+},
+{
+author:"蓋倫・史卓森",
+title:"〈The Impossibility of Moral Responsibility〉",
+reason:"理解著名的基本論證，思考為什麼要為自己的行為負終極責任，可能需要先為自己成為怎樣的人負責。"
+}
+],
+link:"https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
+linkName:"道德責任懷疑論｜史丹佛哲學百科"
+},
+
+{
+name:"實踐自主觀",
+short:"實踐自主觀",
+english:"Practical Agency",
+title:"當下的行動者",
+color:"#85b8a5",
+keywords:"實際選擇、行動能力、反思、生活實踐",
+desc:"你可能不認為必須先解決自由意志的形上學問題，才能在生活中作出有意義的決定。你更重視實際能夠掌握的條件、反思自身價值，以及如何透過行動改善處境。",
+theme:"將注意力放在現實中的自主能力與行動選擇",
+question:"如果自由意志始終無法被證明，你仍然能透過哪些具體行動增加自己掌握生活的能力？",
+books:[
+{
+author:"愛比克泰德",
+title:"《手冊》",
+reason:"透過斯多噶哲學區分可以掌握與無法掌握的事物，探索人在限制之中如何理解自己的行動與態度。"
+},
+{
+author:"維克多・法蘭克",
+title:"《活出意義來》",
+reason:"從生命經驗與意義治療的觀點探索人在無法完全改變環境時，如何理解自己的態度、行動與生命意義。"
+}
+],
+link:"https://plato.stanford.edu/entries/agency/",
+linkName:"行動者與能動性｜史丹佛哲學百科"
+}
+
+];
+
+// 六種維度，共15種思想配對。
+
+const pairs={
+
+"0-1":{
+common:"兩者都關心人類行為如何形成，以及個人是否具有足以改變結果的控制能力。",
+tension:"強硬決定論否定與決定論不相容的自由，而形上學自由意志論認為某些自由選擇並非完全由先前條件決定。個人自主究竟如何可能超出既有因果條件？"
+},
+
+"0-2":{
+common:"兩者都可以承認人類行為受到先前條件及自然因果的影響。",
+tension:"強硬決定論認為決定論排除了真正的自由意志，相容論則主張某些形式的自由可以與決定論共存。爭議的核心是否在於兩者對自由的定義不同？"
+},
+
+"0-3":{
+common:"兩者都可能對未來是否具有必然性抱持肯定態度。",
+tension:"決定論認為努力可以是造成結果的原因；宿命論則涉及某些結果無論如何行動都不可避免。被決定的未來，是否必然等於無法透過行動影響的未來？"
+},
+
+"0-4":{
+common:"兩者都可以質疑個人是否具有不受先前條件影響的終極自主性。",
+tension:"自由意志懷疑論未必依賴決定論成立。即使宇宙含有非決定性的事件，人是否仍然可能缺乏足以支持終極責任的控制能力？"
+},
+
+"0-5":{
+common:"理解行為成因，可以協助人辨識現實中的限制與可能改變的條件。",
+tension:"即使每個改變都具有先前的因果成因，反思、努力與自我調整是否仍然可以被稱為實踐上的自主？"
+},
+
+"1-2":{
+common:"兩者都重視有意義的人類選擇與行動控制能力。",
+tension:"自由意志論要求某些自由選擇不能完全由先前條件決定；相容論則認為因果決定不必排除自由。真正的自主是否必須包含在完全相同條件下作出不同選擇的可能？"
+},
+
+"1-3":{
+common:"兩者都關心人類能否影響自身未來。",
+tension:"如果某些結果無論怎樣選擇都不可避免，那麼人仍可能擁有改變其他事情的自由嗎？有限的自由與局部的宿命是否能夠並存？"
+},
+
+"1-4":{
+common:"兩者都重視自由選擇是否真正由個人掌握，而非單純受到外在條件或運氣支配。",
+tension:"如果非決定性的選擇受到隨機因素影響，行動者如何對它擁有足夠的控制？真正的自由與偶然事件之間應如何區分？"
+},
+
+"1-5":{
+common:"兩者都可以重視個人在限制中主動選擇、改變與行動的可能。",
+tension:"實踐自主是否需要建立在形上學的自由意志之上？即使無法證明自由意志存在，人是否仍然能夠擁有值得重視的自主能力？"
+},
+
+"2-3":{
+common:"兩者都可以討論既定條件與個人意願之間的關係。",
+tension:"如果最終結果無法改變，但抵達結果的方式仍然取決於自己的意願，這些過程中的選擇是否可以被稱為自由？"
+},
+
+"2-4":{
+common:"兩者都可以承認人具有日常反思、行動控制及回應理由的能力。",
+tension:"相容論可能認為這些能力足以構成自由與道德責任，懷疑論則可能否定它們足以支持終極應得的責任。兩者對責任的要求有何差別？"
+},
+
+"2-5":{
+common:"兩者都可以重視理解理由、反思價值與改善行動能力。",
+tension:"能夠有效掌握自身生活，是否足以回答形上學上的自由問題？還是我們可以將實踐自主與自由意志分開理解？"
+},
+
+"3-4":{
+common:"兩者都可能質疑人是否能對某些結果擁有終極控制。",
+tension:"自由意志懷疑論並不必然意味著未來已經注定。如果結果仍然可能改變，但人無法成為自身行動的終極來源，自由與責任又應如何理解？"
+},
+
+"3-5":{
+common:"即使某些結果超出個人的掌握，生活中的態度及行動仍然值得討論。",
+tension:"如果結果確實不可避免，為過程投入努力的價值究竟來自何處？自主是否也能體現在無法控制結果時如何回應？"
+},
+
+"4-5":{
+common:"即使無法證明終極自由，人仍可重視現實中的控制能力、倫理行動及生活實踐。",
+tension:"我們是否能在不認為任何人具有終極道德責任的情況下，建立合理的責任制度，並維持人際信任與自主生活？"
+}
+
+};
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalRanking=[];
+let finalTitle="";
+
+function shuffle(items){
+
+const arr=[...items];
+
+for(let i=arr.length-1;i>0;i--){
+
+const j=Math.floor(Math.random()*(i+1));
+
+[arr[i],arr[j]]=[arr[j],arr[i]];
+
+}
+
+return arr;
+
+}
+
+function showPage(id){
+
+["home","quiz","result"].forEach(name=>{
+
+$(name).classList.toggle(
+"hidden",name!==id
+);
+
+});
+
+window.scrollTo(0,0);
+
+}
+
+function startQuiz(){
+
+questions=bank.map((item,index)=>({
+
+...item,
+
+chapter:chapters[Math.floor(index/4)],
+
+a:shuffle(item.a)
+
+}));
+
+answers=Array(questions.length).fill(null);
+
+current=0;
+finalScores=[];
+finalRanking=[];
+finalTitle="";
+
+showPage("quiz");
+
+renderQuestion();
+
+}
+
+function renderQuestion(){
+
+const item=questions[current];
+
+const percent=Math.round(
+current/questions.length*100
+);
+
+$("counter").textContent=
+
+"QUESTION "+
+
+String(current+1).padStart(2,"0")+
+
+" / "+questions.length;
+
+$("percent").textContent=percent+"%";
+
+$("progress").style.width=percent+"%";
+
+$("progressBar").setAttribute(
+"aria-valuenow",current
+);
+
+$("chapter").textContent=item.chapter;
+
+$("category").textContent=item.c;
+
+$("question").textContent=item.q;
+
+$("options").innerHTML="";
+
+const questionIndex=current;
+
+item.a.forEach((choice,index)=>{
+
+const button=document.createElement("button");
+
+button.className="option";
+
+if(answers[current]===index){
+
+button.classList.add("selected");
+
+}
+
+const letter=document.createElement("span");
+
+letter.className="letter";
+
+letter.textContent=["A","B","C","D"][index];
+
+const content=document.createElement("span");
+
+content.textContent=choice[0];
+
+button.append(letter,content);
+
+button.onclick=()=>selectAnswer(
+index,questionIndex
+);
+
+$("options").appendChild(button);
+
+});
+
+$("back").style.visibility=
+
+current===0?"hidden":"visible";
+
+$("question").focus({
+preventScroll:true
+});
+
+}
+
+function selectAnswer(index,questionIndex){
+
+if(current!==questionIndex)return;
+
+if(current>=questions.length)return;
+
+answers[current]=index;
+
+current++;
+
+if(current<questions.length){
+
+renderQuestion();
+
+window.scrollTo(0,0);
+
+}else{
+
+showResult();
+
+}
+
+}
+
+function previousQuestion(){
+
+if(current>0){
+
+current--;
+
+renderQuestion();
+
+window.scrollTo(0,0);
+
+}
+
+}
+
+// 六維度獨立標準化。
+// 權重相同的題目不增加該維度的計分範圍。
+
+function calculateScores(items,responses){
+
+if(items.length!==responses.length){
+
+throw new Error("Incomplete answers");
+
+}
+
+const totals=Array(6).fill(0);
+
+const minima=Array(6).fill(0);
+
+const maxima=Array(6).fill(0);
+
+items.forEach((item,index)=>{
+
+const answer=responses[index];
+
+if(!Number.isInteger(answer)||
+answer<0||answer>=item.a.length){
+
+throw new Error("Invalid answer");
+
+}
+
+const weights=item.a[answer][1];
+
+for(let k=0;k<6;k++){
+
+totals[k]+=weights[k];
+
+const values=item.a.map(
+option=>option[1][k]
+);
+
+minima[k]+=Math.min(...values);
+
+maxima[k]+=Math.max(...values);
+
+}
+
+});
+
+return totals.map((total,k)=>{
+
+const range=maxima[k]-minima[k];
+
+if(range===0)return 0;
+
+return Math.max(0,Math.min(100,
+
+Math.round(
+(total-minima[k])/range*100
+)
+
+));
+
+});
+
+}
+
+function radarChart(scores){
+
+const cx=220;
+const cy=210;
+const radius=117;
+
+function point(index,ratio){
+
+const angle=-Math.PI/2+
+index*Math.PI/3;
+
+return [
+
+cx+Math.cos(angle)*radius*ratio,
+
+cy+Math.sin(angle)*radius*ratio
+
+];
+
+}
+
+function polygon(ratio){
+
+return profiles.map((p,i)=>
+
+point(i,ratio).join(",")
+
+).join(" ");
+
+}
+
+let markup="";
+
+for(let level=1;level<=5;level++){
+
+markup+=`<polygon
+points="${polygon(level/5)}"
+fill="none"
+stroke="#665571"
+stroke-width=".8"/>`;
+
+}
+
+profiles.forEach((p,i)=>{
+
+const [x,y]=point(i,1);
+
+markup+=`<line
+x1="${cx}" y1="${cy}"
+x2="${x}" y2="${y}"
+stroke="#665571"
+stroke-width=".8"/>`;
+
+});
+
+for(let level=1;level<=5;level++){
+
+markup+=`<text
+x="${cx+6}"
+y="${cy-radius*level/5+3}"
+font-size="9"
+fill="#a99ab6">${level*20}</text>`;
+
+}
+
+const vertices=scores.map((score,i)=>
+
+point(i,score/100).join(",")
+
+).join(" ");
+
+markup+=`<polygon
+points="${vertices}"
+fill="#c6a5ed"
+fill-opacity=".25"
+stroke="#d2bb91"
+stroke-width="2.4"/>`;
+
+scores.forEach((score,i)=>{
+
+const [x,y]=point(i,score/100);
+
+markup+=`<circle
+cx="${x}" cy="${y}"
+r="4"
+fill="${profiles[i].color}"/>`;
+
+});
+
+profiles.forEach((p,i)=>{
+
+const [x,y]=point(i,1.34);
+
+markup+=`<text
+x="${x}" y="${y-4}"
+text-anchor="middle"
+font-size="12"
+fill="${p.color}">${p.short}</text>`;
+
+markup+=`<text
+x="${x}" y="${y+13}"
+text-anchor="middle"
+font-size="13"
+fill="${p.color}">${scores[i]}%</text>`;
+
+});
+
+$("radar").innerHTML=markup;
+
+$("radar").setAttribute(
+"aria-label",
+profiles.map((p,i)=>
+p.name+" "+scores[i]+"%"
+).join("，")
+);
+
+}
+
+function pairKey(a,b){
+
+return [a,b].sort((x,y)=>x-y).join("-");
+
+}
+
+function highProfiles(ranking){
+
+const threshold=ranking[2].score;
+
+return ranking.filter(p=>
+
+p.score>=50&&p.score>=threshold
+
+);
+
+}
+
+function getComparisons(leading){
+
+const comparisons=[];
+
+for(let i=0;i<leading.length;i++){
+
+for(let j=i+1;j<leading.length;j++){
+
+const a=leading[i];
+
+const b=leading[j];
+
+const pair=pairs[pairKey(a.index,b.index)];
+
+comparisons.push({
+
+a,
+
+b,
+
+score:a.score+b.score,
+
+common:pair.common,
+
+tension:pair.tension
+
+});
+
+}
+
+}
+
+return comparisons.sort(
+(a,b)=>b.score-a.score
+);
+
+}
+
+function renderConvergence(ranking){
+
+const leading=highProfiles(ranking);
+
+if(!leading.length){
+
+$("convergence").innerHTML=`
+
+<div class="analysis">
+
+<h3>自由的獨立探索者</h3>
+
+<p>
+本次作答未呈現明顯突出的思想維度。
+你可能正在探索不同的自由概念，
+也可能具有未被這六種分類充分涵蓋的觀點。
+</p>
+
+</div>`;
+
+return;
+
+}
+
+const themes=leading.map(p=>`
+
+<p>
+<strong>${p.name}：</strong>
+${p.theme}。
+</p>
+
+`).join("");
+
+const comparisons=getComparisons(leading);
+
+$("convergence").innerHTML=`
+
+<div class="analysis">
+
+<h3>${leading.map(p=>p.name).join(" × ")}</h3>
+
+${themes}
+
+${comparisons.slice(0,3).map(p=>`
+
+<h3>${p.a.short} × ${p.b.short}</h3>
+
+<p>${p.common}</p>
+
+`).join("")}
+
+<p>
+不同思想可能反映你對自由、
+因果與責任的不同理解。
+你不必接受任何一個哲學立場的全部主張。
+</p>
+
+</div>`;
+
+}
+
+function renderTension(ranking){
+
+const leading=highProfiles(ranking);
+
+if(leading.length<2){
+
+$("tension").innerHTML=`
+
+<div class="analysis">
+
+<h3>延伸反思</h3>
+
+<p>${ranking[0].question}</p>
+
+<p>
+本次沒有足夠的高分思想配對，
+因此不強行推論你的觀點存在矛盾。
+</p>
+
+</div>`;
+
+return;
+
+}
+
+const comparisons=getComparisons(leading);
+
+$("tension").innerHTML=comparisons.map(p=>`
+
+<div class="analysis">
+
+<h3>${p.a.name} × ${p.b.name}</h3>
+
+<p>${p.tension}</p>
+
+</div>
+
+`).join("")+
+
+`<p class="notice">
+思想張力是哲學比較與反思提示，
+並不代表受測者自相矛盾。
+</p>`;
+
+}
+
+function showResult(){
+
+if(answers.some(a=>a===null))return;
+
+finalScores=calculateScores(
+questions,answers
+);
+
+const ranking=profiles.map((p,index)=>({
+
+...p,
+
+index,
+
+score:finalScores[index]
+
+})).sort((a,b)=>b.score-a.score);
+
+finalRanking=ranking;
+
+const top=ranking[0];
+
+const leading=ranking.filter(p=>
+
+p.score>=50&&top.score-p.score<=8
+
+);
+
+if(top.score<50){
+
+finalTitle="自由的獨立探索者";
+
+$("resultSubtitle").textContent=
+
+"目前未呈現明顯的主要思想傾向。";
+
+}else if(leading.length>1){
+
+finalTitle="命運的多元探索者";
+
+$("resultSubtitle").textContent=
+
+leading.map(p=>p.name).join(" × ");
+
+}else{
+
+finalTitle=top.title;
+
+$("resultSubtitle").textContent=
+
+"主要思想傾向："+top.name;
+
+}
+
+$("resultTitle").textContent=finalTitle;
+
+radarChart(finalScores);
+
+$("scores").innerHTML=ranking.map(p=>{
+
+const rank=ranking.findIndex(
+x=>x.score===p.score
+)+1;
+
+return `
+
+<div class="score-row">
+
+<div class="score-label">
+
+<span>
+${String(rank).padStart(2,"0")} · ${p.name}
+</span>
+
+<strong style="color:${p.color}">
+${p.score}%
+</strong>
+
+</div>
+
+<div class="bar">
+
+<div class="bar-fill"
+style="width:${p.score}%;
+background:${p.color}">
+
+</div>
+
+</div>
+
+<p class="muted">${p.keywords}</p>
+
+</div>`;
+
+}).join("");
+
+renderConvergence(ranking);
+
+renderTension(ranking);
+
+const detailed=ranking.filter(p=>
+
+p.score>=ranking[2].score
+
+);
+
+$("analysis").innerHTML=detailed.map(p=>`
+
+<div class="analysis"
+style="border-left-color:${p.color}">
+
+<div class="english">${p.english}</div>
+
+<h3 style="color:${p.color}">
+
+${p.name} · ${p.score}%
+
+</h3>
+
+<p>${p.score>=50?p.desc:
+
+"這是本次測驗中相對接近的思想方向之一，但契合程度有限，不能直接將其視為你的個人哲學立場。"
+
+}</p>
+
+${p.index===3?
+
+`<p class="muted">
+宿命論分數主要來自涉及不可避免結果的少數情境，
+不代表全面的命運信念，
+其判讀應比其他維度更加審慎。
+</p>`:""}
+
+<h3>核心思想</h3>
+
+<p>${p.keywords}</p>
+
+<h3>留給你的問題</h3>
+
+<p>${p.question}</p>
+
+</div>
+
+`).join("");
+
+$("reading").innerHTML=detailed.map(p=>`
+
+<div class="analysis"
+style="border-left-color:${p.color}">
+
+<div class="english">${p.english}</div>
+
+<h3>${p.name}</h3>
+
+${p.books.map(book=>`
+
+<div class="divider"></div>
+
+<p class="muted">${book.author}</p>
+
+<strong>${book.title}</strong>
+
+<p class="reading-reason">
+
+<strong>推薦理由：</strong>
+${book.reason}
+
+</p>
+
+`).join("")}
+
+<div class="divider"></div>
+
+<a href="${p.link}"
+target="_blank"
+rel="noopener noreferrer">
+
+${p.linkName} ↗
+
+</a>
+
+</div>
+
+`).join("");
+
+showPage("result");
+
+}
+
+async function shareResult(){
+
+const text=
+
+"《命運的囚徒》V1.0\n\n"+
+
+"我的自由意志圖譜："+finalTitle+"\n\n"+
+
+finalRanking.map(p=>
+
+p.name+"："+p.score+"%"
+
+).join("\n")+
+
+"\n\n即使無法確定自己是否自由，我們仍然必須面對選擇。\n\n"+
+
+"探索你的自由意志觀：\n"+
+
+location.origin+location.pathname;
+
+try{
+
+if(navigator.share){
+
+await navigator.share({
+
+title:"命運的囚徒",
+
+text
+
+});
+
+}else if(navigator.clipboard){
+
+await navigator.clipboard.writeText(text);
+
+alert("測驗結果已複製！");
+
+}else{
+
+prompt("複製測驗結果",text);
+
+}
+
+}catch(error){
+
+if(error.name!=="AbortError"){
+
+prompt("複製測驗結果",text);
+
+}
+
+}
+
+}
+
+// 自動驗收：
+// 題數、選項、權重、思想配對、
+// 推薦閱讀、上下限與選項順序。
+// 同時輸出各維度有效題目數。
+
+function selfTest(){
+
+if(bank.length!==20){
+
+throw new Error("Incorrect question count");
+
+}
+
+if(profiles.length!==6){
+
+throw new Error("Incorrect dimension count");
+
+}
+
+bank.forEach(item=>{
+
+if(item.a.length!==4){
+
+throw new Error("Incorrect option count");
+
+}
+
+item.a.forEach(option=>{
+
+if(option[1].length!==6||
+
+option[1].some(v=>
+
+!Number.isInteger(v)||v<0||v>4
+
+)){
+
+throw new Error("Invalid weights");
+
+}
+
+});
+
+});
+
+const audit=[];
+
+for(let k=0;k<6;k++){
+
+const best=bank.map(item=>
+
+item.a.reduce((best,option,i)=>
+
+option[1][k]>item.a[best][1][k]?i:best,0
+
+));
+
+const worst=bank.map(item=>
+
+item.a.reduce((worst,option,i)=>
+
+option[1][k]<item.a[worst][1][k]?i:worst,0
+
+));
+
+if(calculateScores(bank,best)[k]!==100){
+
+throw new Error("Maximum scoring error");
+
+}
+
+if(calculateScores(bank,worst)[k]!==0){
+
+throw new Error("Minimum scoring error");
+
+}
+
+const minimum=bank.reduce((sum,item)=>
+
+sum+Math.min(...item.a.map(a=>a[1][k])),0
+
+);
+
+const maximum=bank.reduce((sum,item)=>
+
+sum+Math.max(...item.a.map(a=>a[1][k])),0
+
+);
+
+const coverage=bank.filter(item=>{
+
+const weights=item.a.map(a=>a[1][k]);
+
+return Math.max(...weights)>
+Math.min(...weights);
+
+}).length;
+
+audit.push({
+
+dimension:profiles[k].name,
+
+minimum,
+
+maximum,
+
+coverage
+
+});
+
+for(let j=k+1;j<6;j++){
+
+const pair=pairs[pairKey(k,j)];
+
+if(!pair||!pair.common||!pair.tension){
+
+throw new Error("Missing philosophy pair");
+
+}
+
+}
+
+if(!profiles[k].books.length||
+
+profiles[k].books.some(book=>
+
+!book.title||!book.author||!book.reason
+
+)){
+
+throw new Error("Missing reading recommendation");
+
+}
+
+}
+
+// 檢查選項排列改變後，
+// 相同答案的計分是否保持一致。
+
+const original=Array(20).fill(0);
+
+const reversed=bank.map(item=>({
+
+...item,
+
+a:[...item.a].reverse()
+
+}));
+
+const first=calculateScores(
+bank,original
+);
+
+const second=calculateScores(
+reversed,Array(20).fill(3)
+);
+
+if(first.some((v,i)=>v!==second[i])){
+
+throw new Error("Option ordering error");
+
+}
+
+// 多組隨機答案及排列測試。
+
+for(let trial=0;trial<200;trial++){
+
+const responses=bank.map(item=>
+
+Math.floor(Math.random()*item.a.length)
+
+);
+
+const shuffled=bank.map(item=>({
+
+...item,
+
+a:shuffle(item.a)
+
+}));
+
+const remapped=responses.map((answer,i)=>
+
+shuffled[i].a.indexOf(bank[i].a[answer])
+
+);
+
+const originalScores=calculateScores(
+bank,responses
+);
+
+const shuffledScores=calculateScores(
+shuffled,remapped
+);
+
+if(originalScores.some((v,i)=>
+
+v!==shuffledScores[i]||
+v<0||v>100||!Number.isFinite(v)
+
+)){
+
+throw new Error("Randomized scoring error");
+
+}
+
+}
+
+console.table(audit);
+
+console.log(
+"Freewill V1.0 self-test passed"
+);
+
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
