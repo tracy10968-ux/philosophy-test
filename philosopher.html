@@ -1,0 +1,868 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#15121d">
+<title>思想家的靈魂｜思想的邊界</title>
+<style>
+*{box-sizing:border-box}
+
+:root{
+  --bg:#15121d;
+  --panel:#231d2e;
+  --gold:#d2bb91;
+  --purple:#c6a5ed;
+  --text:#f2edf8;
+  --muted:#b5a9bf;
+  --border:#50415c;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at top,
+  #3a2947,var(--bg) 60%);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,
+  "Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+
+main{
+  max-width:620px;
+  margin:auto;
+  padding:25px 18px 50px;
+}
+
+.panel{
+  padding:26px 20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:22px;
+  box-shadow:0 20px 60px #0004;
+}
+
+.center{text-align:center}
+.hidden{display:none!important}
+
+.english{
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:3px;
+  line-height:2;
+}
+
+.symbol{
+  width:110px;
+  color:var(--gold);
+  margin:15px auto;
+}
+
+h1{
+  font-size:32px;
+  letter-spacing:4px;
+}
+
+h2{
+  font-size:23px;
+  line-height:1.65;
+}
+
+h3{
+  font-size:17px;
+  color:var(--gold);
+}
+
+p{line-height:1.9}
+
+.muted{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.divider{
+  height:1px;
+  background:var(--border);
+  margin:25px 0;
+}
+
+button{
+  font:inherit;
+  width:100%;
+  padding:15px;
+  border-radius:12px;
+  margin-top:10px;
+  border:1px solid var(--border);
+  cursor:pointer;
+  touch-action:manipulation;
+}
+
+.primary{
+  background:linear-gradient(135deg,
+  #d2bb91,#b19c79);
+  color:#21192a;
+  font-weight:700;
+  border:0;
+}
+
+.secondary{
+  background:transparent;
+  color:var(--muted);
+}
+
+.option{
+  background:#31273d;
+  color:var(--text);
+  text-align:left;
+  line-height:1.7;
+}
+
+.option:hover,.option:focus-visible{
+  border-color:var(--gold);
+  background:#44344e;
+}
+
+.selected{
+  border-color:var(--gold);
+  background:#44344e;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  margin:25px 0;
+}
+
+.stats strong{
+  display:block;
+  font-size:24px;
+  color:var(--gold);
+}
+
+.stats span{
+  font-size:12px;
+  color:var(--muted);
+}
+
+.progress{
+  height:6px;
+  border-radius:8px;
+  background:#42354e;
+  overflow:hidden;
+  margin:14px 0 25px;
+}
+
+.progress-fill{
+  height:100%;
+  background:var(--gold);
+  transition:width .25s;
+}
+
+.question-count{
+  display:flex;
+  justify-content:space-between;
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+.philosopher-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:9px;
+}
+
+.philosopher-card{
+  padding:12px;
+  background:#30263c;
+  border-radius:10px;
+  font-size:14px;
+}
+
+.philosopher-card span{
+  display:block;
+  font-size:11px;
+  color:var(--muted);
+  margin-top:5px;
+}
+
+.result-name{
+  color:var(--gold);
+  font-size:30px;
+  margin:12px 0;
+}
+
+.score-row{
+  margin:17px 0;
+}
+
+.score-label{
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+  margin-bottom:7px;
+}
+
+.bar{
+  height:7px;
+  background:#40344c;
+  border-radius:7px;
+  overflow:hidden;
+}
+
+.bar-fill{
+  height:100%;
+  border-radius:7px;
+}
+
+.analysis{
+  padding:18px;
+  margin:18px 0;
+  background:#30263b;
+  border-left:3px solid var(--gold);
+  border-radius:10px;
+}
+
+.analysis p{
+  font-size:14px;
+}
+
+.radar{
+  width:100%;
+  max-width:450px;
+  display:block;
+  margin:20px auto;
+}
+
+.notice{
+  font-size:11px;
+  line-height:1.9;
+  color:var(--muted);
+  text-align:center;
+}
+
+a{
+  color:var(--gold);
+}
+
+.home-link{
+  display:inline-block;
+  font-size:13px;
+  margin-bottom:20px;
+  text-decoration:none;
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 120 120"
+fill="none" stroke="currentColor">
+<circle cx="60" cy="60" r="56" opacity=".3"/>
+<circle cx="60" cy="60" r="46"/>
+<ellipse cx="60" cy="60" rx="24" ry="46"
+transform="rotate(45 60 60)"/>
+<ellipse cx="60" cy="60" rx="24" ry="46"
+transform="rotate(-45 60 60)"/>
+<circle cx="60" cy="60" r="12"/>
+<circle cx="60" cy="60" r="3"
+fill="currentColor"/>
+</svg>
+
+<div class="english">
+THE SOUL OF PHILOSOPHERS
+</div>
+
+<h1>思想家的靈魂</h1>
+
+<p>
+跨越時空，<br>
+探索你與不同哲學思想之間的共鳴。
+</p>
+
+<div class="stats">
+<div><strong>25</strong><span>探索題目</span></div>
+<div><strong>8</strong><span>思想維度</span></div>
+<div><strong>5 min</strong><span>預估時間</span></div>
+</div>
+
+<div class="divider"></div>
+
+<div id="introProfiles" class="philosopher-grid"></div>
+
+<div class="divider"></div>
+
+<button class="primary" onclick="startQuiz()">
+開始探索 →
+</button>
+
+<p class="notice">
+沒有標準答案，也沒有高低之分。<br>
+請根據自己的真實想法作答。
+</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="questionType">
+PHILOSOPHICAL EXPLORATION
+</div>
+
+<h2 id="question"></h2>
+
+<p id="instruction" class="muted"></p>
+
+<div id="options"></div>
+
+<button class="secondary" id="back"
+onclick="previousQuestion()">← 上一題</button>
+
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+
+<div class="english">
+YOUR PHILOSOPHICAL RESONANCE
+</div>
+
+<h2>你的思想共鳴</h2>
+
+<div id="resultTitle" class="result-name"></div>
+
+<p id="resultSubtitle" class="muted"></p>
+
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 360 360"
+role="img" aria-label="八種哲學思想共鳴雷達圖">
+</svg>
+
+<div id="scores"></div>
+
+<div class="divider"></div>
+
+<div id="analysis"></div>
+
+<div id="reflection" class="analysis"></div>
+
+<div class="divider"></div>
+
+<button class="primary" onclick="shareResult()">
+分享我的思想共鳴
+</button>
+
+<button class="secondary" onclick="restart()">
+重新測驗
+</button>
+
+<button class="secondary"
+onclick="location.href='index.html'">
+返回探索首頁
+</button>
+
+<p class="notice">
+本測驗是教育性思想探索工具。<br>
+24道計分題平均分配至八種思想維度，
+最後一題為不計分的自我反思。<br>
+百分比代表對本測驗所選觀點的認同程度，
+並非人格相似機率、宗教身分或心理診斷。<br>
+思想家介紹為簡化摘要，不代表其完整哲學體系。
+本站不主動蒐集作答資料。
+</p>
+
+</section>
+
+</main>
+
+<script>
+
+const profiles=[
+
+{
+name:"尼采",
+english:"Friedrich Nietzsche",
+theme:"自我超越與價值創造",
+color:"#d5ad79",
+desc:"你可能認同自我超越與重新檢視既有價值的精神。你不願只因傳統如此規定，就放棄自己創造價值的可能性。",
+concept:"價值重估、超人、永恆輪迴、愛命運。",
+blind:"自我超越是否也可能變成過度要求自己？否定舊價值之後，又如何建立新的價值？",
+book:"《查拉圖斯特拉如是說》",
+source:"https://plato.stanford.edu/entries/nietzsche/"
+},
+
+{
+name:"沙特",
+english:"Jean-Paul Sartre",
+theme:"自由與責任",
+color:"#c5a1ed",
+desc:"你可能認同人並非只能接受既定身分，而能透過選擇與行動形塑自己。自由並不意味著沒有責任。",
+concept:"存在先於本質、自由、責任、自欺。",
+blind:"強調個人選擇時，是否充分考慮了社會制度、物質條件及其他現實限制？",
+book:"《存在主義是一種人道主義》",
+source:"https://plato.stanford.edu/entries/sartre/"
+},
+
+{
+name:"卡繆",
+english:"Albert Camus",
+theme:"荒謬與反抗",
+color:"#dd9291",
+desc:"你可能認同即使世界沒有提供終極答案，人仍可以清醒地生活、反抗不公，並與其他生命建立連結。",
+concept:"荒謬、反抗、限度與團結。",
+blind:"面對無法改變的處境時，如何區分有意義的反抗與不必要的自我消耗？",
+book:"《薛西弗斯的神話》",
+source:"https://plato.stanford.edu/entries/camus/"
+},
+
+{
+name:"史賓諾莎",
+english:"Baruch Spinoza",
+theme:"自然、因果與理性",
+color:"#91b8d7",
+desc:"你可能傾向從自然與因果關係理解世界，而不是將事件直接歸因於神聖賞罰。理解情緒的成因，也可能增加行動的自主性。",
+concept:"神即自然、必然性、情感與理性。",
+blind:"理解一切行為的成因，是否可能讓你忽略現實中仍然需要作出的倫理判斷？",
+book:"《倫理學》",
+source:"https://plato.stanford.edu/entries/spinoza/"
+},
+
+{
+name:"叔本華",
+english:"Arthur Schopenhauer",
+theme:"欲望、苦難與慈悲",
+color:"#a8a5c7",
+desc:"你可能對無止境的欲望抱持懷疑，並重視理解其他生命所承受的苦難。減少欲望與欣賞藝術也是值得探索的方向。",
+concept:"生命意志、苦難、藝術與同情。",
+blind:"敏銳地看見苦難時，是否仍能保留對生命中正面經驗與改變可能性的理解？",
+book:"《作為意志和表象的世界》",
+source:"https://plato.stanford.edu/entries/schopenhauer/"
+},
+
+{
+name:"老子",
+english:"Laozi",
+theme:"自然與無為",
+color:"#95c9ae",
+desc:"你可能重視順應事物的自然發展，避免過度干預、控制與爭奪。無為不是完全不行動，而是不妄為。",
+concept:"道、自然、無為、不爭。",
+blind:"減少干預有其智慧，但當他人面臨不公時，何時應當主動介入？",
+book:"《道德經》",
+source:"https://plato.stanford.edu/entries/laozi/"
+},
+
+{
+name:"康德",
+english:"Immanuel Kant",
+theme:"理性與道德義務",
+color:"#b8b5e2",
+desc:"你可能重視行為背後的原則，認為人不應只被當作達成目的的工具。道德也不應完全取決於個人的利益或情緒。",
+concept:"定言令式、道德自律、人格尊嚴。",
+blind:"當多項道德義務發生衝突時，普遍原則是否足以處理所有具體情境？",
+book:"《道德形上學基礎》",
+source:"https://plato.stanford.edu/entries/kant-moral/"
+},
+
+{
+name:"伊比鳩魯",
+english:"Epicurus",
+theme:"節制與心靈安寧",
+color:"#e1c18b",
+desc:"你可能認同簡單而穩定的幸福，重視友誼、減少恐懼與辨別真正必要的欲望，而非無止境追求刺激。",
+concept:"心靈安寧、自然欲望、友誼與節制。",
+blind:"追求安寧時，是否可能避開了雖然令人不安、卻具有價值的挑戰？",
+book:"《致美諾伊克斯書》",
+source:"https://plato.stanford.edu/entries/epicurus/"
+}
+
+];
+
+// 每個思想維度各有三題。
+// id 對應 profiles 的排列順序。
+
+const bank=[
+
+{id:0,q:"當傳統價值限制個人的成長時，我認為人有必要重新創造自己的價值標準。"},
+{id:1,q:"即使我無法選擇出生背景，仍應為自己能夠作出的選擇負責。"},
+{id:2,q:"即使世界沒有提供終極意義，我也願意繼續生活與行動。"},
+{id:3,q:"面對自然災害，我傾向理解其自然成因，而不是將它視為道德上的賞罰。"},
+{id:4,q:"滿足一個欲望後，新的欲望往往又會出現，因此持續追求未必能帶來幸福。"},
+{id:5,q:"有些問題越是強行控制，反而越難解決；適度不干預可能更有智慧。"},
+{id:6,q:"即使能獲得很大的利益，我也不應把另一個人純粹當成達成目的的工具。"},
+{id:7,q:"簡單的生活、穩定的友誼與內心安寧，比昂貴而刺激的享受更吸引我。"},
+
+{id:0,q:"即使某種觀念受到大多數人肯定，我仍願意質疑它是否阻礙了生命的發展。"},
+{id:1,q:"我不願用自己的身分、角色或他人的期待，作為逃避選擇責任的理由。"},
+{id:2,q:"我認為即使某些努力無法獲得最終勝利，反抗不公仍具有意義。"},
+{id:3,q:"理解自己的憤怒與恐懼是如何產生的，比單純壓抑它們更有價值。"},
+{id:4,q:"欣賞藝術或音樂時，暫時脫離日常欲望與競爭，是一種值得珍惜的經驗。"},
+{id:5,q:"與其不斷追求支配與勝利，我更認同柔軟、適時退讓與不爭的智慧。"},
+{id:6,q:"當我考慮一項行為是否正當時，我會思考自己是否也願意讓所有人在相同情境下如此行動。"},
+{id:7,q:"我會區分必要的欲望與無止境的追求，避免為了短暫享受製造長期困擾。"},
+
+{id:0,q:"我希望自己能夠肯定整段人生，而不是只有在成功或幸福時才肯定自身存在。"},
+{id:1,q:"我認為人並沒有一個生來就必須遵循的固定人生劇本，而是透過行動形塑自己。"},
+{id:2,q:"我寧願承認世界有無法解答的問題，也不願為了安心而接受缺乏根據的終極答案。"},
+{id:3,q:"我認為自由不一定是擺脫所有因果限制，而可能是更充分地理解影響自己行為的原因。"},
+{id:4,q:"理解其他生命也會感到痛苦，是我認為慈悲具有倫理價值的重要理由。"},
+{id:5,q:"我認為理想的領導者不必控制所有事情，而應讓事物與人有自主發展的空間。"},
+{id:6,q:"即使某件事沒有任何獎勵，只要它符合我經理性反思所認同的道德義務，我仍願意去做。"},
+{id:7,q:"與其害怕尚未發生的死亡，我更願意把注意力放在自己仍然能夠體驗的生活上。"}
+
+];
+
+const scale=[
+["非常不同意",0],
+["不太同意",1],
+["中立／視情況而定",2],
+["大致同意",3],
+["非常同意",4]
+];
+
+const finalQuestion={
+id:-1,
+q:"如果人生沒有唯一正確的答案，你此刻最想探索什麼？",
+options:[
+"我究竟能成為怎樣的人？",
+"自由與道德是否能夠共存？",
+"生命與宇宙是否具有意義？",
+"如何減少痛苦並理解其他生命？",
+"我願意保留問題，不急著尋找答案。"
+]
+};
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalTitle="";
+
+const $=id=>document.getElementById(id);
+
+function shuffle(items){
+  const a=[...items];
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+
+$("introProfiles").innerHTML=profiles.map(p=>
+  `<div class="philosopher-card">
+  ${p.name}
+  <span>${p.theme}</span>
+  </div>`
+).join("");
+
+function showPage(id){
+  ["home","quiz","result"].forEach(name=>{
+    $(name).classList.toggle("hidden",name!==id);
+  });
+  window.scrollTo(0,0);
+}
+
+function startQuiz(){
+  questions=[...shuffle(bank),finalQuestion];
+  answers=[];
+  current=0;
+  showPage("quiz");
+  renderQuestion();
+}
+
+function renderQuestion(){
+  const item=questions[current];
+  const progress=Math.round(
+    current/questions.length*100
+  );
+
+  $("counter").textContent=
+    String(current+1).padStart(2,"0")+
+    " / "+questions.length;
+
+  $("percent").textContent=progress+"%";
+  $("progress").style.width=progress+"%";
+  $("question").textContent=item.q;
+
+  $("questionType").textContent=
+    item.id===-1?
+    "FINAL REFLECTION":
+    "PHILOSOPHICAL EXPLORATION";
+
+  $("instruction").textContent=
+    item.id===-1?
+    "最後一題為自我反思，不影響計分。":
+    "請選擇你對這個觀點的認同程度。";
+
+  $("options").innerHTML="";
+
+  const choices=item.id===-1?
+    item.options.map((v,i)=>[v,i]):scale;
+
+  choices.forEach(([label,value])=>{
+    const button=document.createElement("button");
+
+    button.className="option";
+
+    if(answers[current]===value){
+      button.classList.add("selected");
+    }
+
+    button.textContent=label;
+    button.onclick=()=>selectAnswer(value);
+
+    $("options").appendChild(button);
+  });
+
+  $("back").style.visibility=
+    current===0?"hidden":"visible";
+}
+
+function selectAnswer(value){
+  answers[current]=value;
+  current++;
+
+  if(current<questions.length){
+    renderQuestion();
+  }else{
+    showResult();
+  }
+}
+
+function previousQuestion(){
+  if(current>0){
+    current--;
+    renderQuestion();
+  }
+}
+
+function radarChart(scores){
+
+  const cx=180,cy=180,radius=117;
+  const n=profiles.length;
+
+  function point(index,ratio){
+    const angle=-Math.PI/2+
+      index*Math.PI*2/n;
+
+    return [
+      cx+Math.cos(angle)*radius*ratio,
+      cy+Math.sin(angle)*radius*ratio
+    ];
+  }
+
+  function polygon(ratio){
+    return profiles.map((p,i)=>
+      point(i,ratio).join(",")
+    ).join(" ");
+  }
+
+  let markup="";
+
+  for(let level=1;level<=4;level++){
+    markup+=`<polygon
+      points="${polygon(level/4)}"
+      fill="none" stroke="#665571"
+      stroke-width="0.8"/>`;
+  }
+
+  profiles.forEach((p,i)=>{
+    const [x,y]=point(i,1);
+    const [lx,ly]=point(i,1.31);
+
+    markup+=`<line
+      x1="${cx}" y1="${cy}"
+      x2="${x}" y2="${y}"
+      stroke="#665571" stroke-width="0.8"/>`;
+
+    markup+=`<text
+      x="${lx}" y="${ly}"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      font-size="11"
+      fill="${p.color}">${p.name}</text>`;
+  });
+
+  const vertices=scores.map((score,i)=>
+    point(i,score/100).join(",")
+  ).join(" ");
+
+  markup+=`<polygon
+    points="${vertices}"
+    fill="#c6a5ed" fill-opacity=".24"
+    stroke="#d2bb91" stroke-width="2"/>`;
+
+  scores.forEach((score,i)=>{
+    const [x,y]=point(i,score/100);
+
+    markup+=`<circle cx="${x}" cy="${y}"
+    r="3" fill="${profiles[i].color}"/>`;
+  });
+
+  $("radar").innerHTML=markup;
+}
+
+function showResult(){
+
+  const totals=Array(8).fill(0);
+
+  questions.forEach((item,index)=>{
+    if(item.id>=0){
+      totals[item.id]+=answers[index];
+    }
+  });
+
+  finalScores=totals.map(total=>
+    Math.round(total/12*100)
+  );
+
+  const ranking=profiles.map((p,i)=>({
+    ...p,
+    index:i,
+    score:finalScores[i]
+  })).sort((a,b)=>b.score-a.score);
+
+  const top=ranking[0];
+
+  const leading=ranking.filter(p=>
+    top.score-p.score<=8
+  );
+
+  if(top.score<50){
+    finalTitle="開放式思想探索者";
+    $("resultSubtitle").textContent=
+      "目前沒有明顯高度認同的思想維度。";
+  }else if(leading.length>1){
+    finalTitle="多元思想探索者";
+    $("resultSubtitle").textContent=
+      "較接近："+leading.map(p=>p.name).join("、");
+  }else{
+    finalTitle=top.name+"思想傾向";
+    $("resultSubtitle").textContent=top.theme;
+  }
+
+  $("resultTitle").textContent=finalTitle;
+
+  radarChart(finalScores);
+
+  $("scores").innerHTML=ranking.map(p=>`
+    <div class="score-row">
+      <div class="score-label">
+        <span>${p.name} · ${p.theme}</span>
+        <strong>${p.score}%</strong>
+      </div>
+      <div class="bar">
+        <div class="bar-fill"
+          style="width:${p.score}%;
+          background:${p.color}">
+        </div>
+      </div>
+    </div>
+  `).join("");
+
+  const featured=top.score<50?
+    ranking.slice(0,2):
+    leading;
+
+  $("analysis").innerHTML=featured.map(p=>`
+    <div class="analysis">
+      <div class="english">${p.english}</div>
+      <h2>${p.name}</h2>
+      <p>${p.desc}</p>
+
+      <h3>核心哲學</h3>
+      <p>${p.concept}</p>
+
+      <h3>值得反思的問題</h3>
+      <p>${p.blind}</p>
+
+      <h3>推薦閱讀</h3>
+      <p>${p.book}</p>
+
+      <a href="${p.source}" target="_blank"
+      rel="noopener noreferrer">
+      延伸閱讀：史丹佛哲學百科 ↗
+      </a>
+    </div>
+  `).join("");
+
+  const selected=answers[questions.length-1];
+
+  $("reflection").innerHTML=`
+    <h3>留給自己的問題</h3>
+    <p>${finalQuestion.options[selected]}</p>
+    <p class="muted">
+    這個問題沒有標準答案，也不需要今天就回答。
+    思想可以改變，而探索不必抵達終點。
+    </p>
+  `;
+
+  showPage("result");
+}
+
+async function shareResult(){
+
+  const ranking=profiles.map((p,i)=>({
+    name:p.name,
+    score:finalScores[i]
+  })).sort((a,b)=>b.score-a.score);
+
+  const text=
+    "《思想家的靈魂》\n"+
+    "我的結果："+finalTitle+"\n\n"+
+    ranking.map(p=>p.name+"："+p.score+"%").join("\n")+
+    "\n\n探索你的思想共鳴：\n"+
+    location.href;
+
+  try{
+    if(navigator.share){
+      await navigator.share({
+        title:"思想家的靈魂",
+        text:text
+      });
+    }else if(navigator.clipboard){
+      await navigator.clipboard.writeText(text);
+      alert("測驗結果已複製！");
+    }else{
+      prompt("複製測驗結果",text);
+    }
+  }catch(e){
+    if(e.name!=="AbortError"){
+      prompt("複製測驗結果",text);
+    }
+  }
+}
+
+function restart(){
+  answers=[];
+  current=0;
+  showPage("home");
+}
+
+</script>
+</body>
+</html>
