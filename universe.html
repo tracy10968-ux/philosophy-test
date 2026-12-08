@@ -1,0 +1,1099 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15121d">
+<title>宇宙的凝視｜思想的邊界</title>
+<style>
+*{box-sizing:border-box}
+:root{
+--bg:#15121d;
+--panel:#231d2e;
+--gold:#d2bb91;
+--purple:#c6a5ed;
+--text:#f2edf8;
+--muted:#b5a9bf;
+--border:#50415c
+}
+body{
+margin:0;
+min-height:100vh;
+background:radial-gradient(ellipse at top,#332c50,var(--bg) 65%);
+color:var(--text);
+font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif
+}
+main{max-width:620px;margin:auto;padding:24px 15px 50px}
+.panel{
+padding:28px 20px;
+background:var(--panel);
+border:1px solid var(--border);
+border-radius:24px;
+box-shadow:0 20px 60px #0005
+}
+.center{text-align:center}
+.hidden{display:none!important}
+.english{color:var(--purple);letter-spacing:3px;font-size:11px;line-height:2}
+h1{color:var(--gold);font-size:32px;letter-spacing:4px}
+h2{font-size:23px;line-height:1.7}
+h3{color:var(--gold);font-size:17px;line-height:1.6}
+p{line-height:1.9}
+.muted{color:var(--muted);font-size:13px}
+.divider{height:1px;background:var(--border);margin:26px 0}
+.home-link{display:inline-block;margin-bottom:20px;color:var(--gold);font-size:13px;text-decoration:none}
+.symbol{width:155px;margin:10px auto 20px}
+button{
+display:block;width:100%;padding:16px;margin-top:12px;
+border:1px solid var(--border);border-radius:13px;
+font:inherit;line-height:1.7;cursor:pointer;
+touch-action:manipulation
+}
+.primary{background:linear-gradient(135deg,#d2bb91,#ab8e64);color:#221b23;font-weight:700;border:0}
+.secondary{color:var(--muted);background:transparent}
+.option{display:flex;align-items:center;gap:13px;background:#30263b;color:var(--text);text-align:left}
+.option:hover,.option:focus-visible,.option.selected{background:#47354f;border-color:var(--gold)}
+.letter{color:var(--gold);font-size:19px;flex-shrink:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0;gap:5px}
+.stats strong{color:var(--gold);display:block;font-size:25px}
+.stats span{font-size:12px;color:var(--muted)}
+.tags{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tag{border:1px solid var(--border);border-radius:10px;padding:12px 6px;color:var(--muted);font-size:13px}
+.progress{height:6px;background:#44364e;border-radius:9px;overflow:hidden;margin:15px 0 25px}
+.progress-fill{background:var(--gold);height:100%;transition:width .25s}
+.question-count{display:flex;justify-content:space-between;color:var(--purple);font-size:12px;letter-spacing:2px}
+.radar{width:100%;max-width:460px;display:block;margin:15px auto}
+.result-title{color:var(--gold);font-size:28px;line-height:1.6;margin:14px 0}
+.score-row{margin:18px 0}
+.score-label{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:8px}
+.bar{height:7px;border-radius:9px;background:#42354e;overflow:hidden}
+.bar-fill{height:100%;border-radius:9px}
+.analysis{margin:18px 0;padding:18px;background:#30263c;border-radius:12px;border-left:3px solid var(--gold)}
+.analysis p{font-size:14px}
+.notice{color:var(--muted);font-size:11px;text-align:center;line-height:1.9}
+a{color:var(--purple)}
+@media(prefers-reduced-motion:reduce){
+*{transition:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+<a class="home-link" href="index.html">← 返回思想的邊界</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 160 160" fill="none" stroke="#d2bb91">
+<circle cx="80" cy="80" r="74" opacity=".25"/>
+<circle cx="80" cy="80" r="45" opacity=".7"/>
+<circle cx="80" cy="80" r="30" opacity=".4"/>
+<ellipse cx="80" cy="80" rx="70" ry="19" transform="rotate(30 80 80)" opacity=".65"/>
+<ellipse cx="80" cy="80" rx="70" ry="19" transform="rotate(-30 80 80)" opacity=".65"/>
+<circle cx="80" cy="80" r="10" fill="#d2bb91"/>
+<circle cx="116" cy="53" r="4" fill="#d2bb91"/>
+<circle cx="32" cy="37" r="2"/>
+<circle cx="125" cy="121" r="2"/>
+<circle cx="35" cy="129" r="2"/>
+</svg>
+
+<div class="english">THE GAZE OF THE UNIVERSE</div>
+<h1>宇宙的凝視</h1>
+<p>
+究竟是人類在凝視宇宙，<br>
+還是宇宙透過人類凝視自己？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>20</strong><span>思想情境題</span></div>
+<div><strong>6</strong><span>宇宙觀維度</span></div>
+<div><strong>5–7</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+<div class="tag">自然主義</div>
+<div class="tag">泛神論</div>
+<div class="tag">有神論</div>
+<div class="tag">唯心論</div>
+<div class="tag">宇宙無目的論</div>
+<div class="tag">不可知論</div>
+</div>
+
+<p class="muted">
+關於宇宙，或許沒有你必須接受的答案。<br>
+請選擇最接近自己真實想法的選項。
+</p>
+
+<button class="primary" onclick="startQuiz()">開始宇宙探索 →</button>
+
+<p class="notice">VERSION 1.0<br>情境選擇・六維度宇宙觀分析</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+<h3 id="category"></h3>
+<h2 id="question"></h2>
+<p class="muted">請選擇最符合你想法的選項。</p>
+<div id="options"></div>
+<button class="secondary" id="back" onclick="previousQuestion()">← 上一題</button>
+</section>
+
+<section id="result" class="panel hidden">
+<div class="center">
+<div class="english">YOUR COSMIC WORLDVIEW</div>
+<h2>你的宇宙觀測圖譜</h2>
+<div id="resultTitle" class="result-title"></div>
+<p id="resultSubtitle" class="muted"></p>
+</div>
+
+<svg id="radar" class="radar" viewBox="0 0 400 400"
+role="img" aria-label="六維度宇宙觀雷達圖"></svg>
+
+<p class="notice">六個思想維度獨立計分，百分比總和不必等於100%。</p>
+
+<div class="divider"></div>
+<div class="english">COSMIC WORLDVIEW RANKING</div>
+<h2>宇宙觀契合度排名</h2>
+<div id="scores"></div>
+
+<div class="divider"></div>
+<div class="english">CONVERGENCE OF THOUGHT</div>
+<h2>宇宙觀交會</h2>
+<div id="convergence"></div>
+
+<div class="divider"></div>
+<div class="english">PHILOSOPHICAL TENSION</div>
+<h2>思想張力</h2>
+<div id="tension"></div>
+
+<div class="divider"></div>
+<div class="english">YOUR COSMIC PERSPECTIVE</div>
+<h2>你的主要思想方向</h2>
+<div id="analysis"></div>
+
+<div class="divider"></div>
+<div class="english">FURTHER READING</div>
+<h2>延伸閱讀</h2>
+<div id="reading"></div>
+
+<div class="divider"></div>
+
+<button class="primary" onclick="shareResult()">分享我的宇宙觀圖譜</button>
+<button class="secondary" onclick="startQuiz()">重新探索</button>
+<button class="secondary" onclick="location.href='index.html'">返回思想的邊界</button>
+
+<p class="notice">
+本測驗為哲學思想探索用途。<br><br>
+六種維度涉及不同的哲學問題，
+彼此不一定互斥，也不能完整涵蓋所有宇宙觀。<br><br>
+假設性情境並非已證實的科學事實。
+權重為自訂探索性指標，
+未經學術信度與效度驗證。
+百分比並非思想正確性的機率。<br><br>
+本站不主動蒐集作答資料。
+</p>
+</section>
+
+</main>
+
+<script>
+
+// 權重順序：
+// 0 自然主義
+// 1 泛神論
+// 2 有神論
+// 3 唯心論
+// 4 宇宙無目的論
+// 5 不可知論
+//
+// 4 高度契合
+// 3 明顯契合
+// 2 部分契合
+// 1 少量共通性
+// 0 未反映該維度
+
+const bank=[
+
+// 第一章：宇宙的起源
+
+{
+c:"萬物之初",
+q:"假如有一天，人類成功解釋宇宙誕生的物理過程，你認為接下來最值得探索的是什麼？",
+a:[
+["這些物理規律本身是如何形成的。",[4,1,0,0,1,1]],
+["宇宙誕生的背後是否存在某種意志。",[0,1,4,2,0,1]],
+["為什麼人類認為宇宙必須具有一個最初的原因。",[2,2,0,1,3,3]],
+["人類的認知是否足以理解真正的宇宙起源。",[1,1,1,1,1,4]]
+]
+},
+
+{
+c:"創造者",
+q:"如果宇宙確實存在一位創造者，你認為祂最可能是怎樣的存在？",
+a:[
+["具有自身意志，能夠創造與干預世界。",[0,0,4,1,0,0]],
+["並非獨立的個體，而是宇宙萬物本身。",[2,4,1,1,2,0]],
+["建立自然規律後，不再主動干預世界。",[2,0,3,0,1,0]],
+["可能是人類目前無法理解的存在形式。",[0,1,2,1,0,4]]
+]
+},
+
+{
+c:"宇宙之外",
+q:"假如科學家發現我們的宇宙只是無數宇宙中的其中一個，你會如何看待？",
+a:[
+["這代表自然界可能比我們想像得更加龐大。",[4,2,0,0,3,1]],
+["我會更加好奇這些宇宙是否具有共同的根源。",[3,3,1,1,1,2]],
+["我會思考所有宇宙是否都源於某種更高層次的存在。",[0,1,4,2,0,1]],
+["人類或許永遠只能理解整體實在的一小部分。",[1,1,1,1,2,4]]
+]
+},
+
+{
+c:"完美的巧合",
+q:"宇宙中的某些物理條件恰好允許生命形成，你認為這最可能意味著什麼？",
+a:[
+["生命是在適合生存的自然條件下逐漸演化而來。",[4,1,0,0,3,1]],
+["宇宙可能具有促使生命出現的某種目的。",[0,2,4,1,0,1]],
+["生命與宇宙原本就是不可分割的整體。",[2,4,1,2,1,0]],
+["現有資訊不足以判斷這究竟是巧合還是必然。",[2,0,0,0,1,4]]
+]
+},
+
+// 第二章：神性與自然
+
+{
+c:"神的形象",
+q:"如果神明確實存在，你認為人類為神明塑造具體形象的行為意味著什麼？",
+a:[
+["人類透過熟悉的形象理解超越自身的存在。",[1,1,4,1,0,2]],
+["人類將自己的情感與價值觀投射到未知事物上。",[4,0,0,1,3,2]],
+["神性本身可能沒有固定形象，因為萬物都是其展現。",[1,4,1,2,1,1]],
+["我們無法確定任何形象是否接近神明的真實樣貌。",[1,1,1,0,1,4]]
+]
+},
+
+{
+c:"自然災害",
+q:"當一場自然災害同時奪走善良與邪惡之人的生命，你會如何理解？",
+a:[
+["自然規律本身並不具有人類的道德判斷。",[4,2,0,0,4,1]],
+["宇宙本身可能包含創造與毀滅兩種力量。",[2,4,1,1,2,1]],
+["如果存在更高意志，其目的未必能被人類理解。",[0,1,4,1,0,3]],
+["這可能反映世界根本沒有預設的道德秩序。",[3,1,0,0,4,2]]
+]
+},
+
+{
+c:"祈禱",
+q:"如果某人在祈禱後奇蹟般地渡過難關，你會如何看待？",
+a:[
+["優先尋找能夠解釋事件的自然因素。",[4,1,0,0,2,2]],
+["神明可能以某種方式回應了他的祈禱。",[0,1,4,1,0,1]],
+["祈禱改變了他的精神狀態，進而影響現實中的行動。",[4,1,1,1,2,1]],
+["我願意承認事件的特殊性，但不急著判定原因。",[2,1,1,0,1,4]]
+]
+},
+
+{
+c:"神聖之物",
+q:"以下哪一種事物最容易讓你產生神聖感？",
+a:[
+["宇宙精密而複雜的自然規律。",[4,3,1,0,1,1]],
+["山川、星辰與所有生命共同構成的世界。",[2,4,1,1,1,0]],
+["超越個人存在的神聖意志。",[0,1,4,2,0,0]],
+["人類意識竟然能夠感知自身存在這件事。",[2,1,0,2,1,3]]
+]
+},
+
+// 第三章：意識與實在
+
+{
+c:"意識的來源",
+q:"你認為人類的意識最可能是什麼？",
+a:[
+["大腦與神經系統運作所產生的現象。",[4,0,0,0,2,1]],
+["一種比物質更根本的存在形式。",[0,1,1,4,0,0]],
+["宇宙整體透過個別生命所展現的自我感知。",[0,3,1,3,0,1]],
+["目前的知識仍不足以解釋意識的真正本質。",[2,1,1,1,1,4]]
+]
+},
+
+{
+c:"虛擬世界",
+q:"假如你發現自己生活的世界其實是一個極為精密的模擬宇宙，你會？",
+a:[
+["嘗試研究這個世界的底層運行規則。",[4,1,0,1,2,1]],
+["探索創造這個世界的存在及其目的。",[1,0,3,1,0,2]],
+["重新思考意識與真實之間的關係。",[1,1,0,3,1,3]],
+["即使世界是模擬的，我的生命經驗依然存在。",[1,1,0,2,3,2]]
+]
+},
+
+{
+c:"人工意識",
+q:"如果人工智慧有一天能夠真實地感受痛苦與快樂，這會使你如何重新理解意識？",
+a:[
+["意識可能是特定資訊處理與物質結構的結果。",[4,0,0,0,2,1]],
+["意識不一定依賴生物肉體才能存在。",[3,1,1,2,1,2]],
+["意識可能是宇宙中比我們想像得更普遍的現象。",[1,2,0,3,1,2]],
+["我們仍需要先釐清何謂真正的主觀感受。",[2,0,0,1,1,4]]
+]
+},
+
+{
+c:"無人觀察的世界",
+q:"如果宇宙中從未出現任何具有意識的生命，你認為宇宙依然會存在嗎？",
+a:[
+["會，物質世界不需要觀察者才能存在。",[4,2,1,0,3,0]],
+["未必，意識可能是實在成立的根本條件。",[0,1,1,4,0,1]],
+["宇宙本身或許就具有某種不依賴生命的意識。",[0,3,1,3,0,1]],
+["這是一個我們可能永遠無法從經驗上確認的問題。",[1,1,1,1,1,4]]
+]
+},
+
+// 第四章：人類在宇宙中的位置
+
+{
+c:"地外文明",
+q:"如果人類發現一個遠比我們先進的外星文明，你最先想到的是什麼？",
+a:[
+["研究不同環境如何演化出不同形式的智慧生命。",[4,1,0,0,2,1]],
+["探索不同文明是否具有共同的精神或信仰根源。",[1,3,3,2,0,1]],
+["人類可能從來就不是宇宙中特別重要的存在。",[3,1,0,0,4,1]],
+["我們對智慧、生命與文明的定義可能過於狹隘。",[3,1,0,1,2,4]]
+]
+},
+
+{
+c:"人類的消失",
+q:"假如人類文明有一天完全消失，你認為宇宙會因此失去什麼？",
+a:[
+["一種在特定自然條件下演化出的生命形式。",[4,1,0,0,3,0]],
+["一種宇宙得以認識自身的方式。",[2,3,1,3,1,0]],
+["一個可能具有神聖意義或使命的文明。",[0,1,4,1,0,1]],
+["對人類而言失去了一切，但宇宙本身未必有所改變。",[3,1,0,0,4,2]]
+]
+},
+
+{
+c:"生命的使命",
+q:"你認為人類是否肩負某種宇宙性的使命？",
+a:[
+["生命的出現不必然代表存在特定使命。",[4,1,0,0,4,2]],
+["人類可能具有尚未理解的神聖使命。",[0,1,4,1,0,2]],
+["人類的存在可能是宇宙自我認識的一部分。",[1,3,1,3,0,1]],
+["即使沒有宇宙賦予的使命，人類也可以創造自己的目的。",[2,1,0,1,4,2]]
+]
+},
+
+{
+c:"宇宙的終結",
+q:"假如宇宙最終走向徹底的沉寂，你會如何看待曾經存在的文明？",
+a:[
+["它們是宇宙自然演化過程中的一部分。",[4,2,0,0,3,0]],
+["物質形態的終結未必代表精神存在的終結。",[0,1,2,4,0,2]],
+["如果宇宙具有某種目的，終結可能也是其中的一環。",[0,2,4,1,0,2]],
+["即使一切終將消失，曾經發生的事情依然具有當時的價值。",[2,1,0,1,4,1]]
+]
+},
+
+// 第五章：真理與未知
+
+{
+c:"全知的代價",
+q:"如果你能獲得宇宙的一切真相，但從此失去探索未知的樂趣，你會？",
+a:[
+["接受，理解真相本身就是極具價值的事情。",[3,1,1,1,1,0]],
+["接受，我想知道存在背後是否具有終極目的。",[1,1,3,1,0,2]],
+["我更想理解自己的意識與存在，而非掌握所有客觀知識。",[1,1,0,2,1,1]],
+["拒絕，未知未必是必須消除的缺陷。",[1,1,1,1,1,2]]
+]
+},
+
+{
+c:"無法證明的存在",
+q:"如果某種存在永遠無法被人類直接觀察或驗證，你會如何看待？",
+a:[
+["在缺乏證據之前，不將它當作既定事實。",[4,1,0,0,2,3]],
+["無法觀察不代表不存在，我願意保留信仰的可能。",[1,1,3,1,0,3]],
+["人類的感官與理性未必是認識實在的唯一途徑。",[0,2,2,3,0,2]],
+["暫時不肯定也不否定，保留未知的狀態。",[2,1,1,1,1,4]]
+]
+},
+
+{
+c:"終極答案",
+q:"如果有一天，人類發現宇宙不存在任何終極目的，你會？",
+a:[
+["繼續研究宇宙如何運行，目的並不是科學的必要條件。",[4,1,0,0,4,1]],
+["重新思考神性是否必須建立在目的之上。",[1,4,2,1,2,2]],
+["接受宇宙的無目的性，並繼續創造自己的生命意義。",[3,1,0,1,4,1]],
+["質疑人類是否真的有能力證明終極目的不存在。",[2,1,1,1,0,4]]
+]
+},
+
+{
+c:"最後的凝視",
+q:"假如你獨自站在一片無邊無際的星空下，以下哪一個念頭最接近你的感受？",
+a:[
+["我是自然規律經過漫長演化所形成的一部分。",[4,2,0,0,3,0]],
+["我與眼前的星辰或許從來就不是彼此分離的存在。",[2,4,0,2,1,1]],
+["在這片宇宙背後，或許有某種超越我理解的意志。",[0,1,4,1,0,2]],
+["我如此渺小，卻能意識到這片宇宙的存在，這本身就已經足夠令人驚奇。",[2,1,0,1,3,3]]
+]
+}
+
+];
+
+const chapters=[
+"第一章｜宇宙的起源",
+"第二章｜神性與自然",
+"第三章｜意識與實在",
+"第四章｜人類在宇宙中的位置",
+"第五章｜真理與未知"
+];
+
+const profiles=[
+{
+name:"自然主義",
+short:"自然主義",
+english:"Naturalism",
+title:"星辰的求知者",
+color:"#83b7d5",
+keywords:"自然規律、證據、理性、因果",
+desc:"你可能傾向透過自然規律與可檢驗的證據理解宇宙。你重視事物如何發生，以及我們能否建立可靠的解釋，而不是直接訴諸超自然力量。",
+theme:"透過自然規律與證據理解實在",
+question:"自然科學能夠解釋世界如何運作，但是否也能回答世界為何存在？",
+reading:"卡爾・薩根《宇宙》",
+link:"https://plato.stanford.edu/entries/naturalism/"
+},
+{
+name:"泛神論",
+short:"泛神論",
+english:"Pantheism",
+title:"萬物的共鳴者",
+color:"#85b8a5",
+keywords:"神性、自然、整體、萬物一體",
+desc:"你可能傾向在自然與宇宙整體之中理解神性。對你而言，神聖未必來自世界之外的人格神，也可能存在於萬物構成的整體之中。",
+theme:"從宇宙與自然的整體性理解神性",
+question:"如果神性就是萬物本身，那麼創造與毀滅是否具有同等的神聖性？",
+reading:"史賓諾莎《倫理學》",
+link:"https://plato.stanford.edu/entries/pantheism/"
+},
+{
+name:"有神論",
+short:"有神論",
+english:"Theism",
+title:"神聖的尋訪者",
+color:"#d2bb91",
+keywords:"超越性存在、創造、意志、目的",
+desc:"你可能對宇宙背後存在神聖根源或超越性意志的可能性較為開放。你傾向探索世界是否具有超越物理描述的存在基礎或目的。",
+theme:"探索具有意志或超越性的神聖根源",
+question:"如果神明建立了自然規律，祂是否必須干預世界，才能稱為神明？",
+reading:"托馬斯・阿奎那《神學大全》選讀",
+link:"https://plato.stanford.edu/entries/concepts-god/"
+},
+{
+name:"唯心論",
+short:"唯心論",
+english:"Idealism",
+title:"意識的觀測者",
+color:"#bda1e8",
+keywords:"心靈、意識、經驗、實在",
+desc:"你可能對意識是否構成實在根本抱有興趣，並願意質疑物質是否足以完整解釋世界。這種思想不等於單純重視情緒或精神生活。",
+theme:"探索心靈或意識與實在根本的關係",
+question:"如果意識是實在的根本，那麼不同意識如何共同經驗同一個世界？",
+reading:"喬治・貝克萊《人類知識原理》",
+link:"https://plato.stanford.edu/entries/idealism/"
+},
+{
+name:"宇宙無目的論",
+short:"無目的論",
+english:"Non-teleological Worldview",
+title:"無垠的漫遊者",
+color:"#d58e91",
+keywords:"無預設目的、非中心性、自主意義",
+desc:"你可能不認為宇宙必須為人類預設使命，也不必將宇宙的存在解釋成某種計畫。宇宙沒有預設目的，並不表示個人的生活沒有價值。",
+theme:"接受宇宙可能沒有預設目的並探索自身意義",
+question:"如果宇宙沒有賦予生命意義，人類創造的意義是否同樣真實？",
+reading:"阿爾貝・卡繆《薛西弗斯的神話》",
+link:"https://plato.stanford.edu/entries/life-meaning/"
+},
+{
+name:"不可知論",
+short:"不可知論",
+english:"Agnosticism",
+title:"未知的守望者",
+color:"#a7a9c4",
+keywords:"認知界線、懸置判斷、不確定性",
+desc:"你可能較重視人類知識的限制，不急著對缺乏充分依據的終極問題作出肯定或否定。保留判斷並不代表拒絕探索。",
+theme:"承認認知界線並對終極問題保留判斷",
+question:"當一個問題可能永遠無法獲得確定答案時，繼續追尋它是否仍有價值？",
+reading:"伯特蘭・羅素《哲學問題》",
+link:"https://plato.stanford.edu/entries/atheism-agnosticism/"
+}
+];
+
+// 六個維度，共15種思想配對。
+
+const pairs={
+"0-1":{
+common:"兩者都可以重視自然本身，而非將自然視為與世界根本完全分離的事物。",
+tension:"自然主義與泛神論可以相容，但自然規律是否還具有神聖意義，是兩者需要進一步區分的問題。"
+},
+"0-2":{
+common:"兩者都可以承認世界具有可理解的秩序。",
+tension:"當自然因果已經足以解釋事件時，是否仍需要引入超自然意志作為解釋？"
+},
+"0-3":{
+common:"兩者都試圖解釋意識、經驗與世界的關係。",
+tension:"自然主義不必然等同物質主義，但若你認為意識完全源於物質，又認為意識是物質的根本，便需要釐清這兩個方向如何相容。"
+},
+"0-4":{
+common:"兩者都可以在不假設宇宙具有預設目的的情況下理解世界。",
+tension:"描述自然規律的科學知識，是否足以證明宇宙沒有終極目的？還是這屬於另一個哲學問題？"
+},
+"0-5":{
+common:"兩者都可以重視證據與知識界線。",
+tension:"對於目前無法解釋的現象，你會相信未來能建立自然解釋，還是保留它可能無法被理解的可能？"
+},
+"1-2":{
+common:"兩者都可以承認神性具有根本的重要性。",
+tension:"神性是宇宙本身，還是獨立於宇宙之外的創造者？如果神性既內在又超越宇宙，也可能接近萬有在神論。"
+},
+"1-3":{
+common:"兩者都可能質疑將實在簡化為彼此分離的物質個體。",
+tension:"萬物具有整體性，是否就代表這個整體具有意識？泛神論並不必然主張宇宙有心靈。"
+},
+"1-4":{
+common:"神性可以被理解為自然本身，而不必具有預先設計的計畫。",
+tension:"如果宇宙本身具有神性，但沒有意志與終極目的，你仍會將其稱為神明嗎？"
+},
+"1-5":{
+common:"兩者都可以拒絕將神性限制在人類熟悉的形象中。",
+tension:"將自然與神性視為同一存在，是一個哲學判斷。你如何區分這個判斷與對未知的保留態度？"
+},
+"2-3":{
+common:"兩者都可以承認精神性或非物質性的存在具有重要地位。",
+tension:"如果神的心靈構成世界的根本，個體意識與物質世界又具有怎樣的獨立性？"
+},
+"2-4":{
+common:"神明的存在不必然意味著人類具有特殊的宇宙使命。",
+tension:"如果創造者具有意志，是否代表創造必然具有某種目的？有意志的創造者與完全無目的的宇宙能否共存？"
+},
+"2-5":{
+common:"信仰與承認知識有限並不必然互斥。",
+tension:"你可以相信神明存在，同時承認自己無法確知。這時信仰的根據是經驗、理性，還是自主選擇？"
+},
+"3-4":{
+common:"意識具有根本地位，並不必然代表世界存在預設目的。",
+tension:"如果意識是實在的根本，意識本身是否也需要目的，還是可以單純存在？"
+},
+"3-5":{
+common:"兩者都可以質疑人類對實在的理解是否完整。",
+tension:"當意識的根本性無法確定時，你會暫時接受唯心論作為解釋，還是繼續保留判斷？"
+},
+"4-5":{
+common:"兩者都可以拒絕輕率地肯定宇宙具有預設目的。",
+tension:"認為宇宙沒有目的，與認為我們不知道宇宙是否有目的，是兩個不同的立場。你會如何區分它們？"
+}
+};
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalRanking=[];
+let finalTitle="";
+
+function shuffle(items){
+const arr=[...items];
+for(let i=arr.length-1;i>0;i--){
+const j=Math.floor(Math.random()*(i+1));
+[arr[i],arr[j]]=[arr[j],arr[i]];
+}
+return arr;
+}
+
+function showPage(id){
+["home","quiz","result"].forEach(name=>{
+$(name).classList.toggle("hidden",name!==id);
+});
+window.scrollTo(0,0);
+}
+
+function startQuiz(){
+questions=bank.map((item,index)=>({
+...item,
+chapter:chapters[Math.floor(index/4)],
+a:shuffle(item.a)
+}));
+answers=Array(questions.length).fill(null);
+current=0;
+finalScores=[];
+finalRanking=[];
+finalTitle="";
+showPage("quiz");
+renderQuestion();
+}
+
+function renderQuestion(){
+const item=questions[current];
+const percent=Math.round(current/questions.length*100);
+$("counter").textContent="QUESTION "+
+String(current+1).padStart(2,"0")+" / "+questions.length;
+$("percent").textContent=percent+"%";
+$("progress").style.width=percent+"%";
+$("chapter").textContent=item.chapter;
+$("category").textContent=item.c;
+$("question").textContent=item.q;
+$("options").innerHTML="";
+
+const questionIndex=current;
+
+item.a.forEach((choice,index)=>{
+const button=document.createElement("button");
+button.className="option";
+if(answers[current]===index){
+button.classList.add("selected");
+}
+const letter=document.createElement("span");
+letter.className="letter";
+letter.textContent=["A","B","C","D"][index];
+const content=document.createElement("span");
+content.textContent=choice[0];
+button.append(letter,content);
+button.onclick=()=>selectAnswer(index,questionIndex);
+$("options").appendChild(button);
+});
+$("back").style.visibility=current===0?"hidden":"visible";
+}
+
+function selectAnswer(index,questionIndex){
+if(current!==questionIndex)return;
+if(current>=questions.length)return;
+answers[current]=index;
+current++;
+if(current<questions.length){
+renderQuestion();
+window.scrollTo(0,0);
+}else{
+showResult();
+}
+}
+
+function previousQuestion(){
+if(current>0){
+current--;
+renderQuestion();
+window.scrollTo(0,0);
+}
+}
+
+// 六維度獨立標準化。
+// 無分辨能力的題目不影響該維度的計分範圍。
+
+function calculateScores(items,responses){
+if(items.length!==responses.length){
+throw new Error("Incomplete answers");
+}
+const totals=Array(6).fill(0);
+const minima=Array(6).fill(0);
+const maxima=Array(6).fill(0);
+
+items.forEach((item,index)=>{
+const answer=responses[index];
+if(!Number.isInteger(answer)||answer<0||answer>=item.a.length){
+throw new Error("Invalid answer");
+}
+const weights=item.a[answer][1];
+for(let k=0;k<6;k++){
+totals[k]+=weights[k];
+const values=item.a.map(option=>option[1][k]);
+minima[k]+=Math.min(...values);
+maxima[k]+=Math.max(...values);
+}
+});
+
+return totals.map((total,k)=>{
+const range=maxima[k]-minima[k];
+if(range===0)return 0;
+return Math.max(0,Math.min(100,
+Math.round((total-minima[k])/range*100)));
+});
+}
+
+function radarChart(scores){
+const cx=200,cy=200,radius=118;
+
+function point(index,ratio){
+const angle=-Math.PI/2+index*Math.PI/3;
+return [
+cx+Math.cos(angle)*radius*ratio,
+cy+Math.sin(angle)*radius*ratio
+];
+}
+
+function polygon(ratio){
+return profiles.map((p,i)=>point(i,ratio).join(",")).join(" ");
+}
+
+let markup="";
+
+// 星空背景
+
+for(let i=0;i<65;i++){
+const x=(i*73.37)%400;
+const y=(i*41.3)%400;
+markup+=`<circle cx="${x}" cy="${y}" r="${i%7===0?1.2:.55}"
+fill="#d2bb91" opacity=".25"/>`;
+}
+
+// 五層六角形網格
+
+for(let level=1;level<=5;level++){
+markup+=`<polygon points="${polygon(level/5)}"
+fill="none" stroke="#665571" stroke-width=".8"/>`;
+}
+
+profiles.forEach((p,i)=>{
+const [x,y]=point(i,1);
+markup+=`<line x1="${cx}" y1="${cy}"
+x2="${x}" y2="${y}" stroke="#665571" stroke-width=".8"/>`;
+});
+
+for(let level=1;level<=5;level++){
+markup+=`<text x="${cx+6}" y="${cy-radius*level/5+3}"
+font-size="9" fill="#a99ab6">${level*20}</text>`;
+}
+
+const vertices=scores.map((score,i)=>
+point(i,score/100).join(",")).join(" ");
+
+markup+=`<polygon points="${vertices}"
+fill="#c6a5ed" fill-opacity=".27"
+stroke="#d2bb91" stroke-width="2.4"/>`;
+
+scores.forEach((score,i)=>{
+const [x,y]=point(i,score/100);
+markup+=`<circle cx="${x}" cy="${y}" r="4"
+fill="${profiles[i].color}"/>`;
+});
+
+profiles.forEach((p,i)=>{
+const [x,y]=point(i,1.32);
+markup+=`<text x="${x}" y="${y-4}"
+text-anchor="middle" font-size="12"
+fill="${p.color}">${p.short}</text>`;
+markup+=`<text x="${x}" y="${y+13}"
+text-anchor="middle" font-size="13"
+fill="${p.color}">${scores[i]}%</text>`;
+});
+
+$("radar").innerHTML=markup;
+}
+
+function pairKey(a,b){
+return [a,b].sort((x,y)=>x-y).join("-");
+}
+
+function highProfiles(ranking){
+const threshold=ranking[2].score;
+return ranking.filter(p=>p.score>=50&&p.score>=threshold);
+}
+
+function renderConvergence(ranking){
+const leading=highProfiles(ranking);
+
+if(!leading.length){
+$("convergence").innerHTML=`
+<div class="analysis">
+<h3>尚未定型的宇宙觀</h3>
+<p>本次作答沒有呈現特別突出的宇宙觀。
+你的想法可能超出這六個維度的涵蓋範圍，
+也可能仍在探索之中。</p>
+</div>`;
+return;
+}
+
+const themes=leading.map(p=>
+`<p><strong>${p.name}：</strong>${p.theme}。</p>`
+).join("");
+
+const common=[];
+
+for(let i=0;i<leading.length;i++){
+for(let j=i+1;j<leading.length;j++){
+const a=leading[i],b=leading[j];
+common.push({
+a,b,
+score:a.score+b.score,
+text:pairs[pairKey(a.index,b.index)].common
+});
+}
+}
+
+common.sort((a,b)=>b.score-a.score);
+
+$("convergence").innerHTML=`
+<div class="analysis">
+<h3>${leading.map(p=>p.name).join(" × ")}</h3>
+${themes}
+${common.slice(0,3).map(p=>`
+<h3>${p.a.short} × ${p.b.short}</h3>
+<p>${p.text}</p>`).join("")}
+<p>這些結果代表你在本測驗中的相對思想傾向，
+不代表你必須接受每一種哲學的全部主張。</p>
+</div>`;
+}
+
+function renderTension(ranking){
+const leading=highProfiles(ranking);
+
+if(leading.length<2){
+$("tension").innerHTML=`
+<div class="analysis">
+<h3>延伸反思</h3>
+<p>${ranking[0].question}</p>
+<p>本次沒有足夠的高分思想配對，
+因此不強行推論你的宇宙觀存在矛盾。</p>
+</div>`;
+return;
+}
+
+const comparisons=[];
+
+for(let i=0;i<leading.length;i++){
+for(let j=i+1;j<leading.length;j++){
+const a=leading[i],b=leading[j];
+comparisons.push({
+a,b,
+score:a.score+b.score,
+text:pairs[pairKey(a.index,b.index)].tension
+});
+}
+}
+
+comparisons.sort((a,b)=>b.score-a.score);
+
+$("tension").innerHTML=comparisons.map(p=>`
+<div class="analysis">
+<h3>${p.a.name} × ${p.b.name}</h3>
+<p>${p.text}</p>
+</div>`).join("")+
+`<p class="notice">
+思想張力是哲學比較與反思提示，
+並不代表你的觀點必然自相矛盾。
+</p>`;
+}
+
+function showResult(){
+if(answers.some(a=>a===null))return;
+
+finalScores=calculateScores(questions,answers);
+
+const ranking=profiles.map((p,index)=>({
+...p,index,score:finalScores[index]
+})).sort((a,b)=>b.score-a.score);
+
+finalRanking=ranking;
+
+const top=ranking[0];
+
+const leading=ranking.filter(p=>
+p.score>=50&&top.score-p.score<=8);
+
+if(top.score<50){
+finalTitle="宇宙的獨立探索者";
+$("resultSubtitle").textContent="目前沒有明顯的主要宇宙觀傾向。";
+}else if(leading.length>1){
+finalTitle="多元宇宙的凝視者";
+$("resultSubtitle").textContent=leading.map(p=>p.name).join(" × ");
+}else{
+finalTitle=top.title;
+$("resultSubtitle").textContent="主要宇宙觀："+top.name;
+}
+
+$("resultTitle").textContent=finalTitle;
+radarChart(finalScores);
+
+$("scores").innerHTML=ranking.map(p=>{
+const rank=ranking.findIndex(x=>x.score===p.score)+1;
+return `
+<div class="score-row">
+<div class="score-label">
+<span>${String(rank).padStart(2,"0")} · ${p.name}</span>
+<strong style="color:${p.color}">${p.score}%</strong>
+</div>
+<div class="bar">
+<div class="bar-fill" style="width:${p.score}%;background:${p.color}"></div>
+</div>
+<p class="muted">${p.keywords}</p>
+</div>`;
+}).join("");
+
+renderConvergence(ranking);
+renderTension(ranking);
+
+const detailed=ranking.filter(p=>p.score>=ranking[2].score);
+
+$("analysis").innerHTML=detailed.map(p=>`
+<div class="analysis" style="border-left-color:${p.color}">
+<div class="english">${p.english}</div>
+<h3 style="color:${p.color}">${p.name} · ${p.score}%</h3>
+<p>${p.score>=50?p.desc:
+"這是本次測驗中相對接近的思想方向之一，但契合程度有限，不能直接視為你的個人信念。"}</p>
+<h3>核心思想</h3>
+<p>${p.keywords}</p>
+<h3>留給你的問題</h3>
+<p>${p.question}</p>
+</div>`).join("");
+
+$("reading").innerHTML=detailed.map(p=>`
+<div class="analysis">
+<h3>${p.name}</h3>
+<p>${p.reading}</p>
+<a href="${p.link}" target="_blank" rel="noopener noreferrer">
+史丹佛哲學百科・延伸閱讀 ↗
+</a>
+</div>`).join("");
+
+showPage("result");
+}
+
+async function shareResult(){
+
+const text=
+"《宇宙的凝視》V1.0\n\n"+
+"我的宇宙觀："+finalTitle+"\n\n"+
+finalRanking.map(p=>p.name+"："+p.score+"%").join("\n")+
+"\n\n探索你的宇宙觀：\n"+
+location.origin+location.pathname;
+
+try{
+if(navigator.share){
+await navigator.share({
+title:"宇宙的凝視",
+text
+});
+}else if(navigator.clipboard){
+await navigator.clipboard.writeText(text);
+alert("測驗結果已複製！");
+}else{
+prompt("複製測驗結果",text);
+}
+}catch(error){
+if(error.name!=="AbortError"){
+prompt("複製測驗結果",text);
+}
+}
+}
+
+// 內建自動檢查：
+// 題數、選項、權重、配對完整性、
+// 各維度上下限與選項順序不變性。
+
+function selfTest(){
+
+if(bank.length!==20){
+throw new Error("Incorrect question count");
+}
+
+if(profiles.length!==6){
+throw new Error("Incorrect dimension count");
+}
+
+bank.forEach(item=>{
+if(item.a.length!==4){
+throw new Error("Incorrect option count");
+}
+item.a.forEach(option=>{
+if(option[1].length!==6||
+option[1].some(v=>!Number.isInteger(v)||v<0||v>4)){
+throw new Error("Invalid weights");
+}
+});
+});
+
+const audit=[];
+
+for(let k=0;k<6;k++){
+
+const best=bank.map(item=>
+item.a.reduce((best,option,i)=>
+option[1][k]>item.a[best][1][k]?i:best,0));
+
+const worst=bank.map(item=>
+item.a.reduce((worst,option,i)=>
+option[1][k]<item.a[worst][1][k]?i:worst,0));
+
+if(calculateScores(bank,best)[k]!==100){
+throw new Error("Maximum scoring error");
+}
+
+if(calculateScores(bank,worst)[k]!==0){
+throw new Error("Minimum scoring error");
+}
+
+const minimum=bank.reduce((sum,item)=>
+sum+Math.min(...item.a.map(a=>a[1][k])),0);
+
+const maximum=bank.reduce((sum,item)=>
+sum+Math.max(...item.a.map(a=>a[1][k])),0);
+
+const coverage=bank.filter(item=>{
+const values=item.a.map(a=>a[1][k]);
+return Math.max(...values)>Math.min(...values);
+}).length;
+
+audit.push({
+dimension:profiles[k].name,
+minimum,
+maximum,
+coverage
+});
+
+for(let j=k+1;j<6;j++){
+const pair=pairs[pairKey(k,j)];
+if(!pair||!pair.common||!pair.tension){
+throw new Error("Missing worldview pair");
+}
+}
+}
+
+const original=Array(20).fill(0);
+const reversed=bank.map(item=>({
+...item,a:[...item.a].reverse()
+}));
+
+const first=calculateScores(bank,original);
+const second=calculateScores(reversed,Array(20).fill(3));
+
+if(first.some((v,i)=>v!==second[i])){
+throw new Error("Option ordering error");
+}
+
+console.table(audit);
+console.log("Universe V1.0 self-test passed");
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
