@@ -1,0 +1,1312 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151c20">
+<title>慈悲的代價｜思想的邊界</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#151c20;
+  --panel:#1d2b2d;
+  --accent:#a3d0c5;
+  --gold:#d2bb91;
+  --text:#edf4f2;
+  --muted:#a5b9b7;
+  --border:#405856;
+}
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at top,#304b48,var(--bg) 65%);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+main{
+  max-width:620px;
+  margin:auto;
+  padding:24px 16px 50px;
+}
+.panel{
+  padding:28px 20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:24px;
+  box-shadow:0 20px 60px #0004;
+}
+.hidden{display:none!important}
+.center{text-align:center}
+.english{
+  color:var(--accent);
+  font-size:11px;
+  letter-spacing:3px;
+  line-height:2;
+}
+h1{
+  font-size:34px;
+  letter-spacing:4px;
+  color:var(--gold);
+}
+h2{font-size:23px;line-height:1.7}
+h3{font-size:17px;color:var(--accent);line-height:1.6}
+p{line-height:1.9}
+.muted{color:var(--muted);font-size:13px}
+.home-link{
+  display:inline-block;
+  margin-bottom:20px;
+  color:var(--gold);
+  text-decoration:none;
+  font-size:13px;
+}
+.symbol{
+  width:140px;
+  display:block;
+  margin:15px auto 25px;
+}
+.divider{
+  height:1px;
+  background:var(--border);
+  margin:25px 0;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  margin:26px 0;
+}
+.stats strong{
+  display:block;
+  font-size:25px;
+  color:var(--gold);
+}
+.stats span{color:var(--muted);font-size:12px}
+button{
+  display:block;
+  width:100%;
+  padding:16px;
+  margin-top:12px;
+  border-radius:13px;
+  border:1px solid var(--border);
+  font:inherit;
+  line-height:1.7;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+.primary{
+  background:linear-gradient(135deg,#d2bb91,#aa9875);
+  color:#192825;
+  border:0;
+  font-weight:bold;
+}
+.secondary{background:transparent;color:var(--muted)}
+.option{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  color:var(--text);
+  background:#283c3d;
+  text-align:left;
+}
+.option:hover,.option:focus-visible,.option.selected{
+  background:#36504f;
+  border-color:var(--gold);
+}
+.letter{color:var(--gold);font-size:19px;flex-shrink:0}
+.question-count{
+  display:flex;
+  justify-content:space-between;
+  color:var(--accent);
+  letter-spacing:2px;
+  font-size:12px;
+}
+.progress{
+  height:6px;
+  border-radius:9px;
+  overflow:hidden;
+  background:#344947;
+  margin:15px 0 25px;
+}
+.progress-fill{
+  height:100%;
+  background:var(--gold);
+  transition:width .25s;
+}
+.radar{
+  display:block;
+  width:100%;
+  max-width:460px;
+  margin:20px auto;
+}
+.result-title{
+  color:var(--gold);
+  font-size:27px;
+  line-height:1.6;
+  margin:15px 0;
+}
+.score-row{margin:22px 0}
+.score-label{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  font-size:14px;
+  margin-bottom:8px;
+}
+.bar{
+  height:8px;
+  background:#344947;
+  border-radius:9px;
+  overflow:hidden;
+}
+.bar-fill{height:100%;border-radius:9px}
+.analysis{
+  background:#263a3b;
+  padding:18px;
+  border-radius:12px;
+  border-left:3px solid var(--gold);
+  margin:18px 0;
+}
+.analysis p{font-size:14px}
+.notice{
+  color:var(--muted);
+  text-align:center;
+  font-size:11px;
+  line-height:1.9;
+}
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin:20px 0;
+}
+.tag{
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:8px 12px;
+  color:var(--accent);
+  font-size:12px;
+}
+details{
+  padding:15px;
+  margin:10px 0;
+  background:#263a3b;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+summary{color:var(--accent);cursor:pointer;line-height:1.7}
+details p{font-size:14px}
+.quote{
+  color:var(--gold);
+  text-align:center;
+  line-height:2;
+  padding:25px 0;
+  font-size:16px;
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 160 160"
+fill="none" stroke="#d2bb91">
+<circle cx="80" cy="80" r="73" opacity=".25"/>
+<circle cx="80" cy="80" r="59"/>
+<polygon points="80,15 136,47 136,113 80,145 24,113 24,47" opacity=".55"/>
+<path d="M80 115 C25 78 44 43 65 52 Q76 55 80 67 Q84 55 95 52 C116 43 135 78 80 115Z"/>
+<path d="M80 28 V132" stroke-dasharray="3 6" opacity=".4"/>
+<circle cx="80" cy="80" r="5" fill="#d2bb91"/>
+</svg>
+
+<div class="english">THE COST OF COMPASSION</div>
+<h1>慈悲的代價</h1>
+
+<p>
+當善意可能造成傷害，<br>
+當慈悲需要他人承擔代價，<br>
+你又該如何定義善良？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>16</strong><span>倫理情境題</span></div>
+<div><strong>6</strong><span>思想維度</span></div>
+<div><strong>4–6</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+<span class="tag">情感慈悲</span>
+<span class="tag">理性利他</span>
+<span class="tag">生命倫理</span>
+<span class="tag">責任承擔</span>
+<span class="tag">選擇性善意</span>
+<span class="tag">自我保存</span>
+</div>
+
+<p class="muted">
+這不是一場善良程度的競賽。<br>
+請選擇最接近自己真實想法的答案。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+開始思想探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+慈悲倫理・生命與責任
+</p>
+</section>
+
+<section id="quiz" class="panel hidden">
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+<div class="english" id="chapter"></div>
+<h3 id="category"></h3>
+<h2 id="question"></h2>
+<p class="muted">請選擇最接近你真實想法的選項。</p>
+<div id="options"></div>
+<button class="secondary" id="back" onclick="previousQuestion()">
+← 上一題
+</button>
+</section>
+
+<section id="result" class="panel hidden">
+<div class="center">
+<div class="english">YOUR COMPASSION PROFILE</div>
+<h2>你的慈悲圖譜</h2>
+<div id="resultTitle" class="result-title"></div>
+<p id="resultSubtitle" class="muted"></p>
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 400 400"
+role="img"
+aria-label="六維度慈悲倫理雷達圖">
+</svg>
+
+<p class="notice">
+六項思想維度獨立計分。<br>
+圖形面積與分數高低不代表善良程度。
+</p>
+
+<div class="divider"></div>
+<h2>六維度慈悲分析</h2>
+<div id="scores"></div>
+
+<div class="divider"></div>
+<div class="english">THE NATURE OF COMPASSION</div>
+<h2>你的慈悲觀</h2>
+<div id="pattern" class="analysis"></div>
+
+<div class="divider"></div>
+<div class="english">THE PARADOX OF COMPASSION</div>
+<h2>你的慈悲悖論</h2>
+<div id="paradox"></div>
+
+<div class="divider"></div>
+<h2>深入理解你的慈悲觀</h2>
+<div id="analysis"></div>
+
+<div class="divider"></div>
+<h2>回顧你的選擇</h2>
+<p class="muted">重新思考每一道題目所涉及的倫理價值。</p>
+<div id="review"></div>
+
+<div class="quote">
+慈悲值得尊重，<br>
+但慈悲所產生的代價，<br>
+不應理所當然地由他人承擔。
+</div>
+
+<button class="primary" onclick="shareResult()">
+分享我的慈悲圖譜
+</button>
+
+<button class="secondary" onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary" onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+本測驗為教育性倫理思想探索。<br><br>
+六項維度、選項權重與結果稱號均為自訂設計，
+未經學術信度與效度驗證。<br><br>
+分數僅呈現本次作答與設定價值的契合程度，
+不代表善良程度、道德高低、
+人格診斷或實際行為能力。<br><br>
+不同倫理價值可以同時存在，
+也可能因情境而改變。<br><br>
+本站不主動蒐集作答資料。
+</p>
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 情感慈悲
+// 1 理性利他
+// 2 生命倫理
+// 3 責任承擔
+// 4 選擇性善意
+// 5 自我保存
+//
+// 4 高度反映
+// 3 明顯反映
+// 2 部分反映
+// 1 少量反映
+// 0 未明顯反映
+//
+// 權重不代表道德優劣。
+
+const bank=[
+
+// 第一章：善意的本質
+
+{
+c:"善良的動機",
+q:"一個人經常幫助弱勢群體，但主要目的是獲得社會讚賞。你如何看待他的行為？",
+a:[
+["即使動機不純粹，實際上仍然幫助了他人。",[2,4,1,2,1,0]],
+["真正的慈悲不應以獲得讚賞為主要目的。",[4,1,1,2,1,0]],
+["只要沒有利用受助者造成傷害，動機不必受到過度批判。",[1,3,1,4,2,0]],
+["我更在意他是否會在沒有回報時繼續行善。",[3,1,1,3,4,0]]
+],
+note:"行善的動機與實際結果可以分別評估。受到讚賞不會自動消除善行的價值，但受助者也不應被當作獲得名聲的工具。"
+},
+
+{
+c:"被拒絕的慈悲",
+q:"你想幫助一個生活困難的人，但對方明確拒絕接受協助，你會？",
+a:[
+["尊重他的選擇，即使我認為他需要幫助。",[2,2,1,4,3,2]],
+["嘗試理解他拒絕的原因，尋找其他協助方式。",[4,3,1,2,1,1]],
+["在確認沒有迫切危險後，將資源留給其他需要的人。",[1,4,1,3,4,3]],
+["如果困境可能繼續惡化，我仍會試著提供他能接受的支持。",[4,2,1,3,1,0]]
+],
+note:"提供協助並不等於擁有替對方決定的權利。尊重自主、辨識迫切危險，以及提供對方願意接受的支持，需要分別考量。"
+},
+
+{
+c:"無效的善意",
+q:"你長期提供物資給一個人，卻發現這種協助並沒有改善他的生活，你會？",
+a:[
+["改變協助方式，尋找能真正改善處境的方法。",[2,4,0,3,2,1]],
+["即使無法改變他的生活，暫時減輕痛苦仍有價值。",[4,2,0,2,1,0]],
+["重新評估對方是否願意共同改善現況。",[2,2,0,4,4,2]],
+["將有限的資源轉移至更可能受益的人身上。",[1,4,0,2,4,3]]
+],
+note:"短期減輕痛苦與長期改善處境都是可能的援助目標。應先確認協助的目的，再討論其效果與資源配置。"
+},
+
+{
+c:"慈悲的偏心",
+q:"兩個人面臨程度相近的困境，其中一人是你的朋友，另一人是陌生人，而你只能幫助一人，你會？",
+a:[
+["優先幫助朋友，因為情感關係具有特殊意義。",[4,1,0,2,4,1]],
+["依照兩人實際獲得幫助後的效益決定。",[1,4,0,2,2,1]],
+["優先幫助自己曾經承諾照顧的人；若無承諾，再考慮其他條件。",[2,2,0,4,3,1]],
+["如果沒有其他合理的區別，就以公平的隨機方式決定。",[2,2,0,3,0,1]]
+],
+note:"公平不一定要求忽略所有私人關係。特殊義務、情感連結、預期效益與機會平等，可能構成不同的倫理理由。"
+},
+
+// 第二章：生命的重量
+
+{
+c:"不殺生",
+q:"家人基於不殺生的信念，反對消滅可能傳播疾病的蚊蟲，你如何看待？",
+a:[
+["優先採取隔離、驅離等減少傷害的防護方式。",[4,2,4,2,1,2]],
+["根據疾病傳播風險，採取有效且必要的防治措施。",[1,4,3,3,2,4]],
+["個人可以選擇遵守戒律，但不能要求他人承擔額外風險。",[1,2,2,4,3,4]],
+["人類生命與健康受到威脅時，應優先保障人類安全。",[1,3,4,2,3,4]]
+],
+note:"生命倫理不只有避免傷害，也涉及公共健康與風險分配。個人信念的實踐若影響他人，就需要考慮他人的權益。"
+},
+
+{
+c:"生命的取捨",
+q:"某個地區的外來動物大量繁殖，嚴重威脅當地原生物種的生存，你支持哪種處理方式？",
+a:[
+["優先採取非致死性的控制措施，即使成本較高。",[4,1,4,2,1,0]],
+["依據生態研究，選擇整體傷害較低的有效方案。",[2,4,4,3,2,0]],
+["優先保護受到威脅的原生物種，必要時進行人道移除。",[2,3,4,3,4,0]],
+["優先追究人類引入外來物種的責任，要求相關單位承擔治理成本。",[1,2,3,4,2,0]]
+],
+note:"個體動物的福祉、生態系統的完整性與人類造成的環境問題，可能需要不同的治理方法。實際處置仍應依據專業評估。"
+},
+
+{
+c:"有限的資源",
+q:"一個動物救援機構只剩下有限的經費，可以救治一隻病情嚴重的動物，或救治五隻病情較輕的動物，你會？",
+a:[
+["優先救助病情最嚴重、當下最痛苦的生命。",[4,1,4,2,2,0]],
+["優先選擇能讓更多生命獲得有效救治的方案。",[2,4,4,2,2,0]],
+["根據各自的康復機率與未來生活品質決定。",[2,4,4,3,4,0]],
+["優先履行機構先前已經作出的照護承諾。",[2,2,3,4,3,0]]
+],
+note:"資源分配可以依照急迫程度、受益數量、康復前景或既有承諾進行。不同分配原則不一定會得出相同答案。"
+},
+
+{
+c:"自然的殘酷",
+q:"你在自然環境中看見掠食者正在捕食另一隻動物，而這並非人類活動造成的，你會如何理解？",
+a:[
+["即使理解自然規律，仍然對被捕食的生命感到不忍。",[4,1,4,1,1,0]],
+["掠食是生態系統的一部分，不應單純以人類善惡判斷。",[1,2,4,1,1,0]],
+["除非存在特殊的生態保育理由，否則不主動干預。",[1,4,4,2,3,0]],
+["人類應優先改善自己所造成的生命苦難，而不是試圖消除自然界所有痛苦。",[2,3,4,4,3,0]]
+],
+note:"感受到自然界的苦難，並不必然產生干預的義務。生態影響、因果責任與實際干預能力都值得納入考量。"
+},
+
+// 第三章：善意與責任
+
+{
+c:"好心辦壞事",
+q:"某人出於善意提供未經證實的資訊，卻因此造成他人受到傷害，你認為？",
+a:[
+["應理解他的善意，但仍要求他承擔相應責任。",[3,2,0,4,2,0]],
+["首先應該停止傷害並更正錯誤資訊。",[2,4,0,3,1,0]],
+["如果他確實無法預見後果，應適度減輕對他的責難。",[4,1,0,3,3,0]],
+["應檢視他是否有能力事先確認資訊，以及是否忽略了明顯風險。",[1,3,0,4,4,0]]
+],
+note:"良好動機不能自動免除責任，但責任程度也應考慮行為人能否預見風險，以及是否有能力採取合理的預防措施。"
+},
+
+{
+c:"寬恕的義務",
+q:"一個曾經傷害他人的人已經真誠悔過，旁人認為受害者應當展現慈悲並原諒他，你如何看待？",
+a:[
+["悔過值得肯定，但原諒不是受害者的義務。",[2,1,0,3,4,4]],
+["如果受害者願意，修復關係可能有助於雙方走出傷害。",[4,3,0,2,1,2]],
+["應先確認加害者是否已承擔責任並作出實際補償。",[1,2,0,4,4,3]],
+["社會可以給予改過的機會，但不應要求受害者參與這個過程。",[3,3,0,4,3,4]]
+],
+note:"原諒、關係修復、法律或倫理責任，以及重新獲得社會接納，是不同的事情。受害者不應被迫參與寬恕。"
+},
+
+{
+c:"由誰承擔代價",
+q:"一個人為了實現自己的慈悲理念，要求身邊的人共同付出金錢與時間，你認為？",
+a:[
+["如果其他人認同理念，自願參與是有價值的。",[3,1,0,2,1,2]],
+["提出理念的人應優先承擔實踐理念的成本。",[1,2,0,4,3,3]],
+["應評估這項行動能帶來多少實際效益，再決定如何分配資源。",[1,4,0,3,3,2]],
+["即使理念值得支持，其他人仍有拒絕參與的權利。",[1,1,0,3,3,4]]
+],
+note:"慈悲理念具有價值，不代表實踐者可以直接支配他人的資源。共同參與應建立在知情、自願及合理分配責任的基礎上。"
+},
+
+{
+c:"慈悲與公平",
+q:"某個人因生活困難，多次違反團體共同制定的規則，你會支持什麼做法？",
+a:[
+["考量他的特殊處境，給予一定程度的通融。",[4,2,0,1,3,1]],
+["維持規則的基本公平，同時提供其他形式的協助。",[2,4,0,4,2,3]],
+["檢視規則本身是否忽略了部分人的真實困境。",[3,3,0,4,2,1]],
+["如果反覆通融已經傷害其他成員的權益，就應停止特殊待遇。",[1,2,0,4,4,4]]
+],
+note:"公平有時要求一致的規則，有時也需要考慮不同人的處境。但通融所產生的成本與對其他成員的影響同樣重要。"
+},
+
+// 第四章：慈悲的極限
+
+{
+c:"無止境的付出",
+q:"你有能力持續幫助一群生活困難的人，但長期下來將使自己的生活品質明顯下降，你會？",
+a:[
+["只要仍能承受，就願意繼續提供一定程度的幫助。",[4,1,0,2,1,1]],
+["設定固定的資源上限，讓善意可以長期持續。",[2,4,0,3,2,4]],
+["尋找能讓更多人共同分擔責任的方式。",[3,3,0,4,2,3]],
+["當付出開始影響自己的重要生活目標時，就會減少協助。",[1,2,0,2,4,4]]
+],
+note:"持續付出可能帶來重要價值，但資源耗竭也可能使未來的協助難以維持。保護自己的生活與關心他人並不必然互斥。"
+},
+
+{
+c:"不值得同情的人",
+q:"一個曾經嚴重傷害他人的人，如今也陷入了痛苦與困境，你如何看待？",
+a:[
+["即使不認同他的行為，仍然承認他的痛苦是真實的。",[4,1,2,2,0,1]],
+["是否提供協助，應視他的行為、態度與實際處境而定。",[2,2,1,3,4,2]],
+["可以提供基本的人道協助，但不因此免除他的責任。",[3,3,3,4,2,1]],
+["當資源有限時，我會優先幫助曾受到傷害的人。",[3,3,2,3,4,1]]
+],
+note:"承認一個人的痛苦，不代表認同他的行為。基本人道待遇、責任追究與資源優先順序可以採用不同原則。"
+},
+
+{
+c:"幸福的代價",
+q:"假如存在一個能讓所有人免於痛苦的世界，但人們必須放棄部分自主選擇的權利，你會如何看待？",
+a:[
+["減少大量痛苦具有重要價值，值得考慮有限的限制。",[4,3,3,2,1,0]],
+["沒有自主選擇的幸福，未必是真正值得追求的幸福。",[1,1,2,2,2,4]],
+["應先確認誰有權決定這些限制，以及代價由誰承擔。",[1,2,2,4,3,4]],
+["我更傾向尋找不必犧牲基本自由，也能減少痛苦的方法。",[3,4,3,3,2,3]]
+],
+note:"減少痛苦與尊重自主都是重要價值。即使目標值得追求，也需要檢視實現目標的手段及權力是否具有正當性。"
+},
+
+{
+c:"慈悲的定義",
+q:"以下哪一種觀點最接近你對慈悲的理解？",
+a:[
+["慈悲是願意感受其他生命的苦難，而不對其保持冷漠。",[4,1,4,1,0,0]],
+["慈悲是運用理性與行動，實際減少世界中的痛苦。",[2,4,2,3,1,1]],
+["慈悲是尊重生命，同時願意承擔善意帶來的責任。",[3,2,4,4,1,1]],
+["慈悲是一種自主的選擇，而不是任何人都有權要求的義務。",[1,1,1,2,4,4]]
+],
+note:"慈悲可以被理解為情感、行動、倫理責任或自主選擇。這些觀點具有交集，但在具體困境中可能指向不同的取捨。"
+}
+
+];
+
+const chapters=[
+"第一章｜善意的本質",
+"第二章｜生命的重量",
+"第三章｜善意與責任",
+"第四章｜慈悲的極限"
+];
+
+const dimensions=[
+
+{
+name:"情感慈悲",
+color:"#d4a6ad",
+title:"苦難的感受者",
+value:"同情、關懷、感受他人的苦難。",
+high:"你的選擇較常重視其他生命的痛苦與情感需求。即使無法立即解決問題，你仍可能認為理解與陪伴本身具有價值。",
+low:"本次選擇較少以情感共鳴作為主要判斷依據。這不代表缺乏同情心，也可能反映你更重視實際效果或其他倫理原則。",
+question:"當情感最強烈的苦難並不是最迫切的苦難時，你會如何決定優先順序？"
+},
+
+{
+name:"理性利他",
+color:"#a3d0c5",
+title:"理性的援助者",
+value:"實際效益、資源配置、有效協助。",
+high:"你的選擇較常考量援助是否真正減少痛苦，以及有限資源能產生多少實際效益。",
+low:"本次選擇較少以援助效益作為主要考量。你可能更重視特殊關係、情感需求、生命價值或既有承諾。",
+question:"當效益最大的方案可能犧牲少數人的權益時，你會如何選擇？"
+},
+
+{
+name:"生命倫理",
+color:"#8db8d0",
+title:"生命的思索者",
+value:"生命價值、痛苦、生態與生命取捨。",
+high:"你的選擇較常將生命價值、不同生命的處境及其相互影響納入倫理判斷。",
+low:"本次選擇較少凸顯生命價值本身的考量，而可能優先重視治理責任、行動效果或其他條件。",
+question:"當保護某些生命必須對其他生命造成傷害時，你會如何決定取捨？"
+},
+
+{
+name:"責任承擔",
+color:"#d2bb91",
+title:"善意的責任守護者",
+value:"行為後果、義務、公平與責任歸屬。",
+high:"你的選擇較常關注善意造成的後果，以及行善者是否願意承擔相應的責任與代價。",
+low:"本次選擇較少以責任歸屬作為首要考量。你可能更關注當下的苦難、援助效率或個人的自主選擇。",
+question:"如果一項善行造成無法合理預見的傷害，行善者應承擔多少責任？"
+},
+
+{
+name:"選擇性善意",
+color:"#b5b4d6",
+title:"有原則的施予者",
+value:"情境差異、互惠、援助條件與優先順序。",
+high:"你的選擇較常依據對象、關係、承諾、行為及實際處境，決定善意應如何分配。",
+low:"本次選擇較少依據對象或關係區分善意。你可能更重視普遍性的關懷或其他不以對象身分為基礎的原則。",
+question:"如果一個人不符合你平時的援助條件，卻面臨極大的苦難，你會重新考慮嗎？"
+},
+
+{
+name:"自我保存",
+color:"#d49c93",
+title:"自主的慈悲實踐者",
+value:"個人自主、資源限度與基本權益。",
+high:"你的選擇較常重視善意的自主性，以及付出是否超出個人能合理承擔的範圍。",
+low:"本次選擇較少優先考慮自己的資源與權益。這不代表缺乏界線，也可能反映你願意在特定情境中承擔較多代價。",
+question:"當他人的迫切需求與自己的長期生活目標衝突時，你如何決定付出的限度？"
+}
+
+];
+
+// 六維度的全部15種雙維度組合。
+
+const combinations={
+
+"0-1":{
+title:"理性的慈悲者",
+desc:"你可能同時重視生命的痛苦與援助的實際效果，希望善意不只停留在情感層面。",
+paradox:"當最令人同情的對象並非最可能從援助中受益的人，你會優先回應情感，還是選擇效益較高的方案？"
+},
+
+"0-2":{
+title:"生命的守望者",
+desc:"你可能對不同生命的苦難保持敏感，並重視生命本身在倫理判斷中的價值。",
+paradox:"如果保護一個正在受苦的生命，反而會破壞更多生命賴以生存的環境，慈悲應該指向個體還是整體？"
+},
+
+"0-3":{
+title:"慈悲的責任實踐者",
+desc:"你可能願意理解他人的苦難，同時認為同情與責任追究並不互相排斥。",
+paradox:"當一個人的處境值得同情，但他的行為確實造成傷害，你會如何區分理解、寬恕與責任？"
+},
+
+"0-4":{
+title:"有原則的關懷者",
+desc:"你可能重視情感連結與具體處境，並依照不同對象的需求及關係決定如何付出。",
+paradox:"慈悲若依賴情感與關係，那些不容易引起同情的人，是否仍能獲得公平的援助？"
+},
+
+"0-5":{
+title:"溫柔而清醒的同行者",
+desc:"你可能願意感受他人的苦難，但也希望自己的生活與基本權益受到尊重。",
+paradox:"當停止付出會使他人繼續受苦，而持續付出又會使自己陷入困境，你認為慈悲的合理限度在哪裡？"
+},
+
+"1-2":{
+title:"生命的理性守護者",
+desc:"你可能重視不同生命的福祉，並傾向透過理性評估選擇能減少整體傷害的方式。",
+paradox:"如果可以拯救更多生命，但必須犧牲少數個體，生命是否可以單純透過數量進行比較？"
+},
+
+"1-3":{
+title:"善意的實踐者",
+desc:"你可能重視善意是否真正改善他人的處境，以及行善者是否願意承擔行為造成的後果。",
+paradox:"如果一項善行能減少多數人的痛苦，卻必須由一位無辜的人承擔代價，這項善行是否仍具有正當性？"
+},
+
+"1-4":{
+title:"資源的審慎分配者",
+desc:"你可能依照具體情境、援助效果與對象需求，決定有限資源應如何使用。",
+paradox:"如果持續幫助最困難的人並不能帶來明顯改善，是否應將資源轉移給更容易獲得成果的人？"
+},
+
+"1-5":{
+title:"永續的善意實踐者",
+desc:"你可能希望援助能夠產生實際效果，同時保有長期行善所需要的個人資源。",
+paradox:"當持續行善需要保留一部分資源，而眼前的苦難又十分迫切，你會如何衡量當下與未來？"
+},
+
+"2-3":{
+title:"生命倫理的守護者",
+desc:"你可能關注生命受到的傷害，以及人類對自身行為和生態影響所具有的責任。",
+paradox:"當一場苦難並非由人類造成，但人類確實有能力減輕它，我們是否因此產生介入的道德義務？"
+},
+
+"2-4":{
+title:"生命價值的衡量者",
+desc:"你可能重視不同生命的處境，同時認為倫理選擇需要考量具體情境與優先順序。",
+paradox:"如果不同生命具有同等的基本價值，我們又應根據什麼理由決定優先保護哪一個？"
+},
+
+"2-5":{
+title:"共存的探索者",
+desc:"你可能重視其他生命的福祉，也認為人類的健康、自主與安全不應被忽略。",
+paradox:"人類為了保護自身安全而對其他生命造成傷害時，應以什麼原則限制傷害的程度？"
+},
+
+"3-4":{
+title:"善意的責任審視者",
+desc:"你可能重視行善者的義務、受助情境及責任分配，不認為善意能自動免除行為後果。",
+paradox:"當一個人需要幫助，但他也對自己的困境具有部分責任時，援助是否應該附帶條件？"
+},
+
+"3-5":{
+title:"自主的責任守護者",
+desc:"你可能認為善意需要與責任相互配合，但不能以慈悲為名強制他人承擔不合理的代價。",
+paradox:"如果所有人都只願意承擔自己認同的責任，那些無法由個人獨自解決的共同苦難，應由誰負責？"
+},
+
+"4-5":{
+title:"有底線的施予者",
+desc:"你可能根據情境及自身能力決定付出的程度，並重視善意必須建立在自主選擇的基礎上。",
+paradox:"如果每個人都依照自己的條件選擇幫助對象，那些始終不符合任何人援助條件的人，又該如何獲得協助？"
+}
+
+};
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalTitle="";
+
+function shuffle(items){
+  const arr=[...items];
+  for(let i=arr.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+  return arr;
+}
+
+function showPage(id){
+  ["home","quiz","result"].forEach(name=>{
+    $(name).classList.toggle("hidden",name!==id);
+  });
+  window.scrollTo(0,0);
+}
+
+function startQuiz(){
+  questions=bank.map((item,index)=>({
+    ...item,
+    chapter:chapters[Math.floor(index/4)],
+    a:shuffle(item.a)
+  }));
+  answers=Array(questions.length).fill(null);
+  current=0;
+  finalScores=[];
+  finalTitle="";
+  showPage("quiz");
+  renderQuestion();
+}
+
+function renderQuestion(){
+  const item=questions[current];
+  const progress=Math.round(current/questions.length*100);
+
+  $("counter").textContent=
+    "QUESTION "+
+    String(current+1).padStart(2,"0")+
+    " / "+questions.length;
+
+  $("percent").textContent=progress+"%";
+  $("progress").style.width=progress+"%";
+  $("chapter").textContent=item.chapter;
+  $("category").textContent=item.c;
+  $("question").textContent=item.q;
+  $("options").innerHTML="";
+
+  const questionIndex=current;
+
+  item.a.forEach((choice,index)=>{
+    const button=document.createElement("button");
+    button.className="option";
+
+    if(answers[current]===index){
+      button.classList.add("selected");
+    }
+
+    const letter=document.createElement("span");
+    letter.className="letter";
+    letter.textContent=["A","B","C","D"][index];
+
+    const content=document.createElement("span");
+    content.textContent=choice[0];
+
+    button.append(letter,content);
+    button.onclick=()=>selectAnswer(index,questionIndex);
+    $("options").appendChild(button);
+  });
+
+  $("back").style.visibility=
+    current===0?"hidden":"visible";
+}
+
+function selectAnswer(index,questionIndex){
+  if(current!==questionIndex)return;
+  if(current>=questions.length)return;
+
+  answers[current]=index;
+  current++;
+
+  if(current<questions.length){
+    renderQuestion();
+    window.scrollTo(0,0);
+  }else{
+    showResult();
+  }
+}
+
+function previousQuestion(){
+  if(current>0){
+    current--;
+    renderQuestion();
+    window.scrollTo(0,0);
+  }
+}
+
+// 六維度獨立標準化。
+// 固定權重不影響該維度的分數差異。
+
+function calculateScores(items,responses){
+  if(items.length!==responses.length){
+    throw new Error("Incomplete answers");
+  }
+
+  const totals=Array(6).fill(0);
+  const minima=Array(6).fill(0);
+  const maxima=Array(6).fill(0);
+
+  items.forEach((item,index)=>{
+    const answer=responses[index];
+
+    if(!Number.isInteger(answer)||
+       answer<0||answer>=item.a.length){
+      throw new Error("Invalid answer");
+    }
+
+    for(let k=0;k<6;k++){
+      totals[k]+=item.a[answer][1][k];
+
+      const values=item.a.map(a=>a[1][k]);
+
+      minima[k]+=Math.min(...values);
+      maxima[k]+=Math.max(...values);
+    }
+  });
+
+  return totals.map((total,k)=>{
+    const range=maxima[k]-minima[k];
+
+    if(range===0){
+      throw new Error("Empty dimension");
+    }
+
+    return Math.max(0,Math.min(100,
+      Math.round((total-minima[k])/range*100)
+    ));
+  });
+}
+
+function radarChart(scores){
+  const cx=200;
+  const cy=200;
+  const radius=112;
+
+  function point(index,ratio){
+    const angle=-Math.PI/2+index*Math.PI/3;
+
+    return [
+      cx+Math.cos(angle)*radius*ratio,
+      cy+Math.sin(angle)*radius*ratio
+    ];
+  }
+
+  function polygon(ratio){
+    return dimensions.map((d,i)=>
+      point(i,ratio).join(",")
+    ).join(" ");
+  }
+
+  let markup="";
+
+  for(let level=1;level<=5;level++){
+    markup+=`<polygon
+      points="${polygon(level/5)}"
+      fill="none"
+      stroke="#52706e"
+      stroke-width=".8"/>`;
+  }
+
+  dimensions.forEach((d,i)=>{
+    const [x,y]=point(i,1);
+
+    markup+=`<line
+      x1="${cx}" y1="${cy}"
+      x2="${x}" y2="${y}"
+      stroke="#52706e"
+      stroke-width=".8"/>`;
+  });
+
+  for(let level=1;level<=5;level++){
+    markup+=`<text
+      x="${cx+5}"
+      y="${cy-radius*level/5+3}"
+      font-size="9"
+      fill="#a5b9b7">${level*20}</text>`;
+  }
+
+  const vertices=scores.map((score,i)=>
+    point(i,score/100).join(",")
+  ).join(" ");
+
+  markup+=`<polygon
+    points="${vertices}"
+    fill="#a3d0c5"
+    fill-opacity=".24"
+    stroke="#d2bb91"
+    stroke-width="2.4"/>`;
+
+  scores.forEach((score,i)=>{
+    const [x,y]=point(i,score/100);
+
+    markup+=`<circle
+      cx="${x}" cy="${y}" r="4"
+      fill="${dimensions[i].color}"/>`;
+  });
+
+  dimensions.forEach((d,i)=>{
+    const [x,y]=point(i,1.35);
+
+    markup+=`<text
+      x="${x}" y="${y-4}"
+      text-anchor="middle"
+      font-size="12"
+      fill="${d.color}">${d.name}</text>`;
+
+    markup+=`<text
+      x="${x}" y="${y+14}"
+      text-anchor="middle"
+      font-size="14"
+      fill="${d.color}">${scores[i]}%</text>`;
+  });
+
+  $("radar").innerHTML=markup;
+}
+
+function pairKey(a,b){
+  return [a,b].sort((x,y)=>x-y).join("-");
+}
+
+function renderPattern(ranking){
+  const first=ranking[0];
+  const second=ranking[1];
+  const spread=first.score-ranking[5].score;
+
+  let subtitle="";
+  let description="";
+
+  if(first.score<50){
+    finalTitle="開放的慈悲探索者";
+
+    subtitle="目前未呈現明顯的高分維度";
+
+    description="本次選擇與六項設定價值的契合程度相對有限。這可能反映其他未被測驗充分涵蓋的倫理觀點，不代表你缺乏慈悲。";
+
+  }else if(spread<=12){
+    finalTitle="多元的慈悲探索者";
+
+    subtitle="六項倫理價值分布相近";
+
+    description="你的選擇未呈現特別集中的價值方向，可能反映你依照不同情境調整倫理判斷，也可能是測驗未能充分區分你的立場。";
+
+  }else if(second.score>=50&&first.score-second.score<=15){
+
+    const leading=ranking.filter(d=>
+      d.score>=50&&first.score-d.score<=15
+    );
+
+    if(leading.length>2){
+      finalTitle="多元的慈悲探索者";
+
+      subtitle=leading.map(d=>d.name).join(" × ");
+
+      description="你的選擇同時反映數個較突出的倫理價值。這些價值可能彼此支持，也可能在有限資源或利益衝突時產生不同的判斷。";
+
+    }else{
+      const pair=combinations[
+        pairKey(first.index,second.index)
+      ];
+
+      finalTitle=pair.title;
+
+      subtitle=first.name+" × "+second.name;
+
+      description=pair.desc;
+    }
+
+  }else{
+    finalTitle=first.title;
+    subtitle="主要思想維度："+first.name;
+    description=first.high;
+  }
+
+  $("resultTitle").textContent=finalTitle;
+  $("resultSubtitle").textContent=subtitle;
+
+  $("pattern").innerHTML=`
+    <h3>${subtitle}</h3>
+    <p>${description}</p>
+    <p>這些結果是本次倫理情境選擇的描述，
+    並非固定的人格或道德身分。</p>
+  `;
+}
+
+function renderParadox(ranking){
+  const threshold=ranking[2].score;
+
+  const leading=ranking.filter(d=>
+    d.score>=50&&d.score>=threshold
+  );
+
+  const pairs=[];
+
+  for(let i=0;i<leading.length;i++){
+    for(let j=i+1;j<leading.length;j++){
+      const a=leading[i];
+      const b=leading[j];
+
+      const pair=combinations[
+        pairKey(a.index,b.index)
+      ];
+
+      pairs.push({
+        name:a.name+" × "+b.name,
+        text:pair.paradox,
+        total:a.score+b.score
+      });
+    }
+  }
+
+  pairs.sort((a,b)=>b.total-a.total);
+
+  if(pairs.length){
+    $("paradox").innerHTML=pairs.map(pair=>`
+      <div class="analysis">
+        <h3>${pair.name}</h3>
+        <p>${pair.text}</p>
+      </div>
+    `).join("")+
+    `<p class="notice">
+      慈悲悖論是倫理反思提示，
+      並非判定你具有內在矛盾。
+    </p>`;
+
+  }else{
+    $("paradox").innerHTML=`
+      <div class="analysis">
+        <h3>延伸反思</h3>
+        <p>${ranking[0].question}</p>
+        <p>目前沒有足夠的高分維度，
+        因此不強行推論價值之間的衝突。</p>
+      </div>
+    `;
+  }
+}
+
+function showResult(){
+  if(answers.some(a=>a===null))return;
+
+  finalScores=calculateScores(questions,answers);
+
+  const ranking=dimensions.map((d,index)=>({
+    ...d,
+    index:index,
+    score:finalScores[index]
+  })).sort((a,b)=>b.score-a.score);
+
+  renderPattern(ranking);
+  renderParadox(ranking);
+  radarChart(finalScores);
+
+  $("scores").innerHTML=dimensions.map((d,i)=>`
+    <div class="score-row">
+      <div class="score-label">
+        <span style="color:${d.color}">${d.name}</span>
+        <strong style="color:${d.color}">
+          ${finalScores[i]}%
+        </strong>
+      </div>
+      <div class="bar">
+        <div class="bar-fill"
+          style="width:${finalScores[i]}%;
+          background:${d.color}">
+        </div>
+      </div>
+      <p class="muted">${d.value}</p>
+    </div>
+  `).join("");
+
+  $("analysis").innerHTML=ranking.map(d=>{
+    const explanation=d.score>=65?
+      d.high:d.score<=35?
+      d.low:
+      "本次選擇對此價值呈現中間程度的契合，可能依照具體倫理情境採用不同的判斷原則。";
+
+    return `
+      <div class="analysis"
+        style="border-left-color:${d.color}">
+        <h3 style="color:${d.color}">
+          ${d.name} · ${d.score}%
+        </h3>
+        <p>${explanation}</p>
+        <h3>核心價值</h3>
+        <p>${d.value}</p>
+        <h3>留給你的問題</h3>
+        <p>${d.question}</p>
+      </div>
+    `;
+  }).join("");
+
+  $("review").innerHTML=questions.map((q,i)=>`
+    <details>
+      <summary>
+        ${String(i+1).padStart(2,"0")}
+        ｜${q.c}
+      </summary>
+      <p>${q.q}</p>
+      <h3>你的選擇</h3>
+      <p>${q.a[answers[i]][0]}</p>
+      <h3>倫理反思</h3>
+      <p>${q.note}</p>
+    </details>
+  `).join("");
+
+  showPage("result");
+}
+
+async function shareResult(){
+  const text=
+    "《慈悲的代價》V1.0\n\n"+
+    "我的慈悲圖譜："+finalTitle+"\n\n"+
+    dimensions.map((d,i)=>
+      d.name+"："+finalScores[i]+"%"
+    ).join("\n")+
+    "\n\n慈悲值得尊重，但慈悲所產生的代價，不應理所當然地由他人承擔。"+
+    "\n\n以上為倫理思想探索結果，並非道德評級。"+
+    "\n\n探索你的慈悲觀：\n"+
+    location.origin+location.pathname;
+
+  try{
+    if(navigator.share){
+      await navigator.share({
+        title:"慈悲的代價",
+        text:text
+      });
+    }else if(navigator.clipboard){
+      await navigator.clipboard.writeText(text);
+      alert("測驗結果已複製！");
+    }else{
+      prompt("複製測驗結果",text);
+    }
+  }catch(error){
+    if(error.name!=="AbortError"){
+      prompt("複製測驗結果",text);
+    }
+  }
+}
+
+// 自動檢查題數、權重、配對資料、
+// 計分上下限、覆蓋率與選項排列。
+
+function selfTest(){
+  if(bank.length!==16){
+    throw new Error("Incorrect question count");
+  }
+
+  if(dimensions.length!==6){
+    throw new Error("Incorrect dimension count");
+  }
+
+  if(Object.keys(combinations).length!==15){
+    throw new Error("Incorrect combination count");
+  }
+
+  bank.forEach(item=>{
+    if(item.a.length!==4||!item.note){
+      throw new Error("Invalid question");
+    }
+
+    item.a.forEach(option=>{
+      if(option[1].length!==6||
+        option[1].some(v=>
+          !Number.isInteger(v)||v<0||v>4
+        )){
+        throw new Error("Invalid weights");
+      }
+    });
+  });
+
+  const audit=[];
+
+  for(let k=0;k<6;k++){
+    const best=bank.map(item=>
+      item.a.reduce((best,a,i)=>
+        a[1][k]>item.a[best][1][k]?i:best,0
+      )
+    );
+
+    const worst=bank.map(item=>
+      item.a.reduce((worst,a,i)=>
+        a[1][k]<item.a[worst][1][k]?i:worst,0
+      )
+    );
+
+    if(calculateScores(bank,best)[k]!==100){
+      throw new Error("Maximum scoring error");
+    }
+
+    if(calculateScores(bank,worst)[k]!==0){
+      throw new Error("Minimum scoring error");
+    }
+
+    const minimum=bank.reduce((sum,item)=>
+      sum+Math.min(...item.a.map(a=>a[1][k])),0
+    );
+
+    const maximum=bank.reduce((sum,item)=>
+      sum+Math.max(...item.a.map(a=>a[1][k])),0
+    );
+
+    const coverage=bank.filter(item=>{
+      const w=item.a.map(a=>a[1][k]);
+      return Math.max(...w)>Math.min(...w);
+    }).length;
+
+    audit.push({
+      dimension:dimensions[k].name,
+      minimum:minimum,
+      maximum:maximum,
+      coverage:coverage
+    });
+
+    for(let j=k+1;j<6;j++){
+      if(!combinations[pairKey(k,j)]){
+        throw new Error("Missing combination");
+      }
+    }
+  }
+
+  const reversed=bank.map(item=>({
+    ...item,
+    a:[...item.a].reverse()
+  }));
+
+  const original=calculateScores(
+    bank,Array(16).fill(0)
+  );
+
+  const reordered=calculateScores(
+    reversed,Array(16).fill(3)
+  );
+
+  if(original.some((v,i)=>v!==reordered[i])){
+    throw new Error("Option ordering error");
+  }
+
+  console.table(audit);
+  console.log("Compassion V1.0 self-test passed");
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
