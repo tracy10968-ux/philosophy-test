@@ -1,0 +1,1465 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#21171c">
+<title>善惡的兩端｜思想的邊界</title>
+<style>
+*{box-sizing:border-box}
+:root{
+ --bg:#21171c;
+ --panel:#301e25;
+ --accent:#c9909c;
+ --gold:#d2bb91;
+ --text:#f4edf0;
+ --muted:#c1a6af;
+ --border:#69444f;
+}
+body{
+ margin:0;
+ min-height:100vh;
+ background:radial-gradient(ellipse at top,#563039,var(--bg) 65%);
+ color:var(--text);
+ font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+main{max-width:620px;margin:auto;padding:24px 16px 50px}
+.panel{
+ padding:28px 20px;
+ background:var(--panel);
+ border:1px solid var(--border);
+ border-radius:24px;
+ box-shadow:0 20px 60px #0005;
+}
+.hidden{display:none!important}
+.center{text-align:center}
+.english{
+ color:var(--accent);
+ font-size:11px;
+ letter-spacing:3px;
+ line-height:2;
+}
+h1{font-size:34px;letter-spacing:4px;color:var(--gold)}
+h2{font-size:23px;line-height:1.7}
+h3{font-size:17px;color:var(--gold);line-height:1.6}
+p{line-height:1.9}
+.muted{color:var(--muted);font-size:13px}
+.home-link{
+ display:inline-block;
+ margin-bottom:20px;
+ color:var(--gold);
+ text-decoration:none;
+ font-size:13px;
+}
+.symbol{width:140px;display:block;margin:15px auto 25px}
+.divider{height:1px;background:var(--border);margin:25px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0}
+.stats strong{display:block;font-size:25px;color:var(--gold)}
+.stats span{color:var(--muted);font-size:12px}
+button{
+ display:block;
+ width:100%;
+ padding:16px;
+ margin-top:12px;
+ border-radius:13px;
+ border:1px solid var(--border);
+ font:inherit;
+ line-height:1.7;
+ cursor:pointer;
+ touch-action:manipulation;
+}
+.primary{
+ background:linear-gradient(135deg,#d2bb91,#ab8c61);
+ color:#2b1d22;
+ border:0;
+ font-weight:bold;
+}
+.secondary{background:transparent;color:var(--muted)}
+.option{
+ display:flex;
+ align-items:center;
+ gap:13px;
+ color:var(--text);
+ background:#402831;
+ text-align:left;
+}
+.option:hover,.option:focus-visible,.option.selected{
+ background:#54343e;
+ border-color:var(--gold);
+}
+.letter{color:var(--gold);font-size:19px;flex-shrink:0}
+.question-count{
+ display:flex;
+ justify-content:space-between;
+ color:var(--accent);
+ letter-spacing:2px;
+ font-size:12px;
+}
+.progress{
+ height:6px;
+ background:#56343f;
+ border-radius:9px;
+ overflow:hidden;
+ margin:15px 0 25px;
+}
+.progress-fill{
+ height:100%;
+ background:var(--gold);
+ transition:width .25s;
+}
+.radar{display:block;width:100%;max-width:460px;margin:20px auto}
+.result-title{color:var(--gold);font-size:27px;line-height:1.6;margin:15px 0}
+.score-row{margin:22px 0}
+.score-label{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ font-size:14px;
+ margin-bottom:8px;
+}
+.bar{height:8px;background:#56343f;border-radius:9px;overflow:hidden}
+.bar-fill{height:100%;border-radius:9px}
+.analysis{
+ background:#402831;
+ padding:18px;
+ border-radius:12px;
+ border-left:3px solid var(--gold);
+ margin:18px 0;
+}
+.analysis p{font-size:14px}
+.notice{color:var(--muted);text-align:center;font-size:11px;line-height:1.9}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}
+.tag{
+ border:1px solid var(--border);
+ border-radius:20px;
+ padding:8px 12px;
+ color:var(--accent);
+ font-size:12px;
+}
+details{
+ padding:15px;
+ margin:10px 0;
+ background:#402831;
+ border:1px solid var(--border);
+ border-radius:12px;
+}
+summary{color:var(--gold);cursor:pointer;line-height:1.7}
+details p{font-size:14px}
+a{color:var(--gold)}
+.court{
+ padding:22px 18px;
+ border:1px solid #977c59;
+ border-radius:16px;
+ background:linear-gradient(145deg,#432932,#301e25);
+}
+.quote{
+ color:var(--gold);
+ text-align:center;
+ line-height:2;
+ padding:25px 0;
+ font-size:16px;
+}
+@media(prefers-reduced-motion:reduce){
+ *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 160 160"
+fill="none" stroke="#d2bb91">
+<circle cx="80" cy="80" r="73" opacity=".25"/>
+<circle cx="80" cy="80" r="59"/>
+<polygon points="80,15 136,47 136,113 80,145 24,113 24,47" opacity=".55"/>
+<path d="M80 30 V128 M52 128 H108 M36 58 H124"/>
+<path d="M43 58 L25 92 H61 Z"/>
+<path d="M117 58 L99 92 H135 Z"/>
+<circle cx="80" cy="30" r="5" fill="#d2bb91"/>
+<path d="M80 12 V148" stroke-dasharray="3 7" opacity=".3"/>
+</svg>
+
+<div class="english">THE TWO ENDS OF MORALITY</div>
+<h1>善惡的兩端</h1>
+
+<p>
+如果善良的行為造成了惡果，<br>
+而殘酷的行為帶來了善果，<br>
+究竟什麼才是真正的善惡？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>20</strong><span>道德困境</span></div>
+<div><strong>6</strong><span>倫理維度</span></div>
+<div><strong>5–8</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+<span class="tag">義務倫理</span>
+<span class="tag">結果主義</span>
+<span class="tag">美德倫理</span>
+<span class="tag">情境倫理</span>
+<span class="tag">正義倫理</span>
+<span class="tag">關懷倫理</span>
+</div>
+
+<p class="muted">
+這不是一場道德高低的競賽。<br>
+請選擇最接近自己真實判斷的答案。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+進入道德探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+道德哲學・正義與倫理困境
+</p>
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+<h2 id="question"></h2>
+
+<p class="muted">
+請選擇最符合你真實想法的選項。
+</p>
+
+<div id="options"></div>
+
+<button class="secondary" id="back"
+onclick="previousQuestion()">
+← 上一題
+</button>
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+<div class="english">YOUR MORAL COMPASS</div>
+<h2>你的道德圖譜</h2>
+<div id="resultTitle" class="result-title"></div>
+<p id="resultSubtitle" class="muted"></p>
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 400 400"
+role="img"
+aria-label="六維度道德倫理雷達圖">
+</svg>
+
+<p class="notice">
+六項倫理維度獨立計分。<br>
+圖形面積及分數不代表道德高低。
+</p>
+
+<div class="divider"></div>
+<h2>六維度倫理分析</h2>
+<div id="scores"></div>
+
+<div class="divider"></div>
+<div class="english">YOUR MORAL POSITION</div>
+<h2>你的道德立場</h2>
+<div id="pattern" class="analysis"></div>
+
+<div class="divider"></div>
+<div class="english">THE COURT OF MORALITY</div>
+<h2>道德審判庭</h2>
+
+<div class="court">
+<p class="muted">
+這裡不審判你是否善良，
+而是對你的道德原則提出問題。
+</p>
+<div id="court"></div>
+</div>
+
+<div class="divider"></div>
+<h2>深入理解你的倫理觀</h2>
+<div id="analysis"></div>
+
+<div class="divider"></div>
+<h2>道德哲學知識庫</h2>
+<p class="muted">點擊各項理論，展開哲學介紹。</p>
+<div id="knowledge"></div>
+
+<div class="divider"></div>
+<h2>回顧你的選擇</h2>
+<div id="review"></div>
+
+<div class="quote">
+惡與善的衝突或許容易辨認，<br>
+真正困難的，<br>
+是當兩種善彼此為敵。
+</div>
+
+<button class="primary" onclick="shareResult()">
+分享我的道德圖譜
+</button>
+
+<button class="secondary" onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary" onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+本測驗為教育性哲學思想探索。<br><br>
+六項倫理維度、選項權重與結果稱號均為自訂設計，
+未經學術信度與效度驗證。<br><br>
+結果不代表受測者的善惡、品格、
+人格診斷或實際道德行為能力。<br><br>
+不同倫理理論具有交集與內部差異，
+本測驗不完整代表任何哲學家的思想。<br><br>
+道德審判庭提供反思問題，
+而非對受測者作出道德裁決。<br><br>
+本站不主動蒐集作答資料。
+</p>
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 義務倫理
+// 1 結果主義
+// 2 美德倫理
+// 3 情境倫理
+// 4 正義倫理
+// 5 關懷倫理
+//
+// 0 至 4 為自訂價值權重。
+// 分數高低不代表善惡。
+
+const bank=[
+
+// 第一章：善惡的判準
+
+{
+c:"善意的謊言",
+q:"一位朋友即將參加對他十分重要的比賽，但你認為他的能力遠不足以獲勝。他向你詢問意見，你會？",
+a:[
+["如實說出自己的判斷，即使可能打擊他的信心。",[4,1,3,1,1,1]],
+["給予鼓勵，因為自信可能改善他的表現。",[1,4,2,2,0,3]],
+["坦誠指出不足，同時展現一位朋友應有的支持。",[3,2,4,2,1,4]],
+["根據他目前的心理狀態，決定應該告知多少真相。",[1,3,2,4,0,4]]
+],
+note:"誠實、關懷與實際效果可能指向不同的選擇。鼓勵也不必然等於說謊，坦誠也不必然等於冷漠。"
+},
+
+{
+c:"不純粹的善人",
+q:"一位富商為了改善自己的社會形象，捐出大量財產，確實改善了許多人的生活。你如何評價他？",
+a:[
+["捐款具有正面價值，但不能因此認定他的品格高尚。",[2,2,4,2,1,1]],
+["實際改善了他人的生活，就是值得肯定的結果。",[1,4,1,1,1,2]],
+["應檢視他的財富來源及取得財富的過程是否公平。",[3,2,2,3,4,1]],
+["善行的價值在於行為本身，不必要求所有動機都純粹。",[3,2,1,2,1,1]]
+],
+note:"對行為結果的肯定、對行為人品格的評價，以及對財富來源的正義檢驗，可以是三個不同的道德問題。"
+},
+
+{
+c:"沒有造成傷害的惡意",
+q:"某人刻意散布一則想要傷害他人的謠言，但沒有人相信，因此沒有造成實際損害。你認為？",
+a:[
+["即使沒有成功，散布謠言的行為本身仍然不正當。",[4,1,2,1,3,1]],
+["應承擔責任，但程度應與實際造成的傷害有所區別。",[2,4,1,3,4,1]],
+["惡意反映了他的品格問題，值得重視。",[2,1,4,1,1,2]],
+["應優先考量這項行為是否破壞了彼此的信任與關係。",[1,3,2,3,1,4]]
+],
+note:"行為的正當性、意圖、品格與實際損害並非同一件事。即使結果未如行為人所願，仍可能存在道德責任。"
+},
+
+{
+c:"無心之惡",
+q:"一個人在無法合理預見後果的情況下，作出了一個造成嚴重傷害的決定，你認為？",
+a:[
+["即使沒有惡意，仍應盡可能修復造成的傷害。",[3,4,2,1,3,3]],
+["不應將無法預見的後果全部歸咎於行為人。",[2,1,2,4,4,2]],
+["應優先保障受害者的權益，再討論責任歸屬。",[3,3,1,2,4,4]],
+["應觀察他得知傷害後，是否展現誠實、勇氣與悔意。",[2,1,4,3,2,2]]
+],
+note:"責難一個人與要求修復傷害不必採用相同標準。可預見性、責任範圍及受害者需求都值得分別考量。"
+},
+
+// 第二章：少數與多數
+
+{
+c:"無辜者的代價",
+q:"某項公共建設能讓數萬人的生活獲得改善，但必須拆除少數居民世代居住的家園，而居民明確反對。你支持？",
+a:[
+["不應僅以多數人的利益侵犯少數人的基本權利。",[4,1,2,1,4,2]],
+["如果整體效益足夠大，可以在充分補償後推動。",[1,4,1,2,3,1]],
+["應由居民與受益群體共同參與協商，不能由單方決定。",[3,2,2,3,4,3]],
+["如果建設確有必要，應盡可能降低對居民生活與情感的傷害。",[1,3,2,4,2,4]]
+],
+note:"公共利益具有價值，但仍須檢視權利保障、程序正義、補償與不可替代的生活損失。"
+},
+
+{
+c:"唯一的救援機會",
+q:"救援團隊只能前往兩個受災地區中的一處。甲地有十名生還者，乙地有三名生還者，但乙地的求救者已經等待更久。你會？",
+a:[
+["優先前往能夠救出更多人的甲地。",[1,4,1,1,1,2]],
+["優先救援等待更久的乙地，避免求救順序失去意義。",[4,1,2,1,3,2]],
+["依照生還機率、危急程度與現場條件作出判斷。",[1,4,3,4,2,3]],
+["若兩地的危急程度與救援可行性相同，就採取公平的隨機分配。",[3,1,1,2,4,1]]
+],
+note:"救援分配可能涉及人數、急迫性、可行性與平等原則。這是簡化的思想實驗，實際救援應依專業程序決定。"
+},
+
+{
+c:"平等與公平",
+q:"政府有一筆有限的補助經費，必須決定如何分配給生活困難的民眾。你較認同？",
+a:[
+["所有人獲得相同金額，避免差別待遇。",[3,1,1,0,4,1]],
+["依照各人的困難程度與實際需求分配。",[1,2,2,3,3,4]],
+["優先分配給最可能藉此改善長期生活的人。",[1,4,1,3,2,1]],
+["優先補償因制度性不公平而陷入困境的人。",[3,2,2,3,4,2]]
+],
+note:"平等分配、需求分配、效益分配與補償性正義，代表不同的公平觀。"
+},
+
+{
+c:"幸福的社會",
+q:"某個社會透過嚴格限制個人選擇，成功降低犯罪、貧窮與人際衝突，但人民也失去了部分自由。你如何評價？",
+a:[
+["基本自由具有不可被集體幸福任意取代的價值。",[4,1,2,1,4,1]],
+["若限制確實減少大量傷害，部分自由的犧牲可以被接受。",[1,4,1,2,1,2]],
+["關鍵在於限制是否公平，以及人民能否參與制定與修正。",[3,2,2,3,4,2]],
+["應考量該社會的歷史、文化及人民的實際生活處境。",[1,2,1,4,2,3]]
+],
+note:"幸福的總量不能自動解答限制自由的正當性。權力來源、同意、基本權利與制度可修正性都是重要問題。"
+},
+
+// 第三章：正義與懲罰
+
+{
+c:"遲來的正義",
+q:"一個人年輕時曾犯下嚴重罪行，數十年後才被發現，而他早已改過自新。你認為？",
+a:[
+["時間與改變不能消除對過去行為應負的責任。",[4,1,2,1,4,1]],
+["懲罰程度應考量他目前的危險性及懲罰的實際效果。",[1,4,1,3,2,1]],
+["應優先考量受害者及其家屬尚未獲得的正義。",[3,2,2,2,4,4]],
+["應將他後來展現的品格改變納入道德判斷。",[1,2,4,4,2,2]]
+],
+note:"報應、預防、復歸社會與受害者的正義需求，構成不同的懲罰理由。道德責任與法律責任也不能直接畫上等號。"
+},
+
+{
+c:"法律之外的正義",
+q:"某項法律依照合法程序制定，卻明顯使一部分人遭受不公平待遇。你如何看待違反這項法律的人？",
+a:[
+["如果法律違反更根本的道德原則，違抗可能具有正當性。",[4,1,3,2,3,1]],
+["應根據違抗行為所帶來的社會影響進行評估。",[1,4,1,3,2,1]],
+["即使出於正義，也必須檢視其手段是否侵犯無辜者的權利。",[4,2,2,1,4,2]],
+["應理解行動者所處的時代與制度背景，再進行判斷。",[1,2,2,4,2,3]]
+],
+note:"合法性不等於道德正當性。但即使出於反抗不公的目的，行動手段及其對他人的影響仍然需要檢驗。"
+},
+
+{
+c:"相同的罪行",
+q:"兩個人犯下相同的罪行，造成程度相近的傷害。一人因生活困難而犯罪，另一人純粹為了追求更多利益。你認為？",
+a:[
+["相同行為原則上應承擔相同的責任。",[4,1,1,0,4,0]],
+["犯罪動機反映不同的道德品格，應有所區別。",[2,1,4,2,2,1]],
+["應考量兩人的生活處境與犯罪形成的原因。",[1,2,2,4,2,4]],
+["懲罰應以預防再次犯罪及減少未來傷害為主要考量。",[1,4,1,3,2,2]]
+],
+note:"相同的行為可能具有不同的動機及責任條件。公平不必然意味著完全相同的處置，但差異待遇需要合理理由。"
+},
+
+{
+c:"不公正的受益者",
+q:"你透過合法方式獲得了一項利益，後來卻發現這項利益建立在對另一群人的不公平待遇之上，你會？",
+a:[
+["放棄利益，因為不應從不正當的制度中獲益。",[4,1,4,1,3,1]],
+["保留利益，但將部分資源用於改善受害群體的處境。",[1,4,2,3,2,3]],
+["推動制度改革，並討論受害者應獲得的補償。",[3,3,3,2,4,3]],
+["先評估自己的參與程度及實際影響，再決定應承擔多少責任。",[2,3,2,4,3,1]]
+],
+note:"個人是否造成不公、是否從不公中受益，以及是否有能力改變制度，可能形成不同程度的倫理責任。"
+},
+
+// 第四章：道德與世界
+
+{
+c:"文化的差異",
+q:"某個文化長期保有一項傳統習俗，部分當地居民認為這是重要的身分象徵，另一些居民卻認為自己因此受到傷害。你如何看待？",
+a:[
+["任何傳統都不應凌駕於個人的基本權利之上。",[4,1,2,0,4,2]],
+["應理解文化背景，避免直接套用外部社會的價值標準。",[1,1,2,4,1,2]],
+["應以這項習俗造成的實際利益與傷害作為判斷依據。",[1,4,1,3,2,2]],
+["應優先聆聽直接受到影響的人，理解其處境與關係。",[2,2,2,3,3,4]]
+],
+note:"理解文化背景不必然等於接受其中所有習俗。尊重文化差異與保障個人權利之間仍需進行倫理討論。"
+},
+
+{
+c:"歷史中的善惡",
+q:"一位歷史人物在當時被視為具有高尚品格的人，但他的一些行為以現代道德標準來看並不正當。你會？",
+a:[
+["即使時代不同，某些侵犯人格尊嚴的行為仍然不正當。",[4,1,2,0,4,1]],
+["應以當時可取得的知識與社會環境理解他的選擇。",[1,2,2,4,2,2]],
+["應考量他的行為對後世造成的長期影響。",[1,4,1,3,2,1]],
+["可以肯定他展現的某些美德，同時批判其他行為。",[2,1,4,3,2,1]]
+],
+note:"歷史理解與道德評價可以並存。解釋一個行為形成的原因，並不等於證明該行為正當。"
+},
+
+{
+c:"人工的善良",
+q:"假如有一個人工智慧從不說謊、不傷害任何人，並且持續幫助人類，但它並沒有可確認的情感體驗，你認為它是善良的嗎？",
+a:[
+["如果它能理解並自主遵循道德原則，就可能具有道德價值。",[4,1,2,2,2,1]],
+["即使沒有情感，只要行為確實帶來善果，就具有善的價值。",[1,4,1,1,1,2]],
+["善良不只是行為結果，也涉及品格、動機與自主意識。",[2,1,4,2,1,2]],
+["關鍵在於它是否真正理解並回應與其互動者的需求。",[1,2,2,3,1,4]]
+],
+note:"一項行為具有正面價值，不必然代表執行者具有道德主體性。人工智慧是否具有意識與道德能動性仍是開放的哲學問題。"
+},
+
+{
+c:"沒有神的道德",
+q:"假如有一天，人類確定宇宙中不存在任何負責賞善罰惡的神明，你認為道德應建立在什麼基礎上？",
+a:[
+["理性可以建立不依賴神明的道德原則。",[4,1,2,1,3,1]],
+["行為對其他生命造成的利益與傷害。",[1,4,1,2,2,3]],
+["人類所培養的品格、美德與生活理想。",[2,1,4,2,1,2]],
+["人類在不同社會中形成的共同規範與協議。",[2,2,1,4,3,2]]
+],
+note:"道德哲學存在多種不依賴神明賞罰的理論基礎。不同理論對道德的來源與正當性仍然有不同解釋。"
+},
+
+// 第五章：當善與善發生衝突
+
+{
+c:"忠誠的代價",
+q:"你發現一位曾經在困難時期幫助過你的朋友，正在做一件損害他人權益的事情，你會？",
+a:[
+["即使對方曾經幫助自己，仍應阻止不正當的行為。",[4,2,3,1,3,1]],
+["先私下勸阻，盡可能讓他在不破壞關係的情況下改正。",[2,2,3,3,1,4]],
+["根據事情的嚴重程度，選擇能減少整體傷害的處理方式。",[1,4,2,4,2,2]],
+["優先考慮受到侵害的人是否能獲得公平的對待。",[3,2,2,2,4,3]]
+],
+note:"忠誠是一種可能具有道德價值的關係義務，但它與公平、誠信及第三方權益發生衝突時，仍需要取捨。"
+},
+
+{
+c:"勇敢與魯莽",
+q:"你看見有人遭受不公平待遇，如果公開聲援他，可能會讓自己失去重要的工作機會，但也無法保證事情得到改善。你會？",
+a:[
+["即使無法保證結果，仍然不願違背自己的道德原則。",[4,1,3,1,3,2]],
+["尋找更有效、風險更低的方式提供協助。",[1,4,3,3,2,2]],
+["將挺身而出視為自己希望具備的品格，願意承擔代價。",[3,1,4,1,2,2]],
+["先了解當事人的需求，以及公開聲援是否符合他的意願。",[2,2,2,4,3,4]]
+],
+note:"勇氣不必然意味著承擔最大的風險。行動效果、道德原則、實踐智慧與當事人的自主性都具有重要價值。"
+},
+
+{
+c:"無法避免的錯誤",
+q:"假如你必須作出一個決定，而所有可行選項都會造成某種道德上的傷害，你會？",
+a:[
+["避免跨越自己認為不可違反的道德底線。",[4,1,3,1,3,1]],
+["選擇預期造成整體傷害最少的方案。",[1,4,1,2,2,2]],
+["優先保障最缺乏權力、最難保護自身利益的人。",[3,2,2,2,4,4]],
+["根據具體處境及自己對相關人士的責任作出決定。",[2,2,3,4,2,4]]
+],
+note:"某些倫理困境可能沒有完全無害的選項。即使作出合理選擇，也仍然可能需要面對未被滿足的道德要求。"
+},
+
+{
+c:"善惡的終極定義",
+q:"如果只能選擇一句話作為你人生的道德準則，你會選擇？",
+a:[
+["即使無人監督，也不違背自己認為正當的原則。",[4,1,3,1,2,1]],
+["盡可能讓自己的行為減少世界中的傷害。",[1,4,2,2,2,3]],
+["努力成為一個值得自己尊敬的人。",[2,1,4,1,1,1]],
+["不讓任何人僅僅因為缺乏權力，就失去應有的尊嚴。",[3,2,3,2,4,4]]
+],
+note:"道德可以從原則、結果、品格、正義與關係等不同面向理解。沒有任何單一題目足以完整概括一個人的倫理思想。"
+}
+
+];
+
+const chapters=[
+"第一章｜善惡的判準",
+"第二章｜少數與多數",
+"第三章｜正義與懲罰",
+"第四章｜道德與世界",
+"第五章｜當善與善發生衝突"
+];
+
+const dimensions=[
+
+{
+name:"義務倫理",
+color:"#d2bb91",
+title:"道德原則的守護者",
+value:"原則、義務、權利與道德底線。",
+high:"你的選擇較常重視行為本身是否正當，不認為良好的結果必然能夠證明所有手段合理。",
+low:"本次選擇較少將固定的道德原則作為首要依據，可能更重視實際結果、具體情境或關係責任。",
+question:"如果遵循一項道德原則反而會造成嚴重傷害，你是否願意承認例外？"
+},
+
+{
+name:"結果主義",
+color:"#c9909c",
+title:"道德後果的衡量者",
+value:"利益、傷害、實際效果與整體福祉。",
+high:"你的選擇較常考量行為所帶來的實際效果，並重視不同方案可能造成的利益與傷害。",
+low:"本次選擇較少將整體效果作為首要依據，可能更重視不可侵犯的權利、品格或特殊義務。",
+question:"如果能增加多數人的幸福，是否就足以證明少數人的犧牲具有正當性？"
+},
+
+{
+name:"美德倫理",
+color:"#c8a1cb",
+title:"道德品格的實踐者",
+value:"品格、勇氣、誠信與實踐智慧。",
+high:"你的選擇較常關注行為反映的品格，以及一個人如何透過長期實踐成為自己所認同的人。",
+low:"本次選擇較少以品格作為主要判準，可能更關注行為規範、制度公平及實際後果。",
+question:"如果具有善良品格的人作出了錯誤決定，應如何評價他的行為？"
+},
+
+{
+name:"情境倫理",
+color:"#aeb4ce",
+title:"處境的辨識者",
+value:"具體條件、歷史背景與脈絡判斷。",
+high:"你的選擇較常考量行為所處的具體背景，並認為不同情境可能需要不同的倫理判斷。",
+low:"本次選擇較少以情境差異作為主要考量，可能更重視跨情境的一致原則或其他價值。",
+question:"如果每種情境都具有特殊性，我們還能建立共同遵守的道德底線嗎？"
+},
+
+{
+name:"正義倫理",
+color:"#d9a37e",
+title:"公平與尊嚴的守護者",
+value:"公平、權利、制度與責任分配。",
+high:"你的選擇較常關注個人是否受到公平對待、權力是否受到約束，以及利益與代價如何分配。",
+low:"本次選擇較少將公平分配或制度正義作為首要依據，可能更重視具體需求、行動效果或品格。",
+question:"當平等對待與照顧特殊需求產生衝突時，你會如何定義公平？"
+},
+
+{
+name:"關懷倫理",
+color:"#9abfb0",
+title:"人性關係的守望者",
+value:"關係、相互依存、照顧與具體需求。",
+high:"你的選擇較常重視人與人之間的關係，並關注個別處境及當事人的實際需求。",
+low:"本次選擇較少以特殊關係或照顧需求作為主要依據，這不代表缺乏同情，而可能反映其他倫理原則。",
+question:"當對親近者的特殊責任與對陌生人的公平義務衝突時，你會如何取捨？"
+}
+
+];
+
+// 六種維度的全部15種配對。
+
+const combinations={
+
+"0-1":{
+title:"原則與結果的辯證者",
+desc:"你可能同時重視道德底線與實際後果，不認為倫理判斷可以只考慮其中一項。",
+challenge:"如果違反一項道德原則能避免極大的傷害，你會允許一次例外，還是堅持原則的不可侵犯性？"
+},
+
+"0-2":{
+title:"道德的踐行者",
+desc:"你可能重視正當的行為原則，也希望自己的行為反映值得培養的品格。",
+challenge:"當一個誠實而善良的人基於同情違反了道德義務，你會肯定他的品格，還是批判他的選擇？"
+},
+
+"0-3":{
+title:"原則的反思者",
+desc:"你可能認為道德底線具有重要價值，但仍需理解每個行為所處的具體條件。",
+challenge:"如果某項原則在不同文化與處境中產生截然不同的效果，它仍然具有普遍效力嗎？"
+},
+
+"0-4":{
+title:"不可逾越的守律者",
+desc:"你可能認為個人權利與道德原則不應輕易被集體利益所取代，即使違反原則可能帶來更好的結果。",
+challenge:"如果堅持一項公平的原則，反而使原本可以避免的苦難持續發生，那麼堅持原則是否仍然正當？"
+},
+
+"0-5":{
+title:"有原則的關懷者",
+desc:"你可能願意照顧他人的具體需求，同時認為關懷不能成為違反基本義務的理由。",
+challenge:"如果履行普遍的道德義務會使一位依賴你的人受到傷害，你應優先遵循哪一種責任？"
+},
+
+"1-2":{
+title:"善行的實踐智慧者",
+desc:"你可能重視行為造成的結果，也認為良好的道德品格有助於形成可靠的判斷。",
+challenge:"如果某人的善行完全出於自私動機，卻持續產生比善良者更好的結果，誰更值得道德肯定？"
+},
+
+"1-3":{
+title:"現實的裁決者",
+desc:"你可能傾向透過具體情境與可能後果作出道德判斷，而非單靠固定規則。",
+challenge:"如果每次都依照當下的結果與處境調整判斷，其他人還能合理預期你會遵循什麼原則嗎？"
+},
+
+"1-4":{
+title:"公平的衡量者",
+desc:"你可能希望制度能改善整體福祉，同時重視利益與代價是否受到公平分配。",
+challenge:"如果一個方案能使所有人受益，卻進一步擴大原有的不平等，它是否比現狀更正義？"
+},
+
+"1-5":{
+title:"人道的實踐者",
+desc:"你可能重視實際減少痛苦，也關注不同的人在具體關係中需要什麼樣的協助。",
+challenge:"當有限資源可以幫助更多陌生人，卻無法照顧長期依賴你的人，你會如何選擇？"
+},
+
+"2-3":{
+title:"實踐智慧的探索者",
+desc:"你可能認為良好的品格不是機械地遵守規則，而是能在不同處境中作出適當判斷。",
+challenge:"如果不同文化所讚賞的美德彼此矛盾，你會依照什麼標準判斷哪一種品格值得培養？"
+},
+
+"2-4":{
+title:"正直的公義實踐者",
+desc:"你可能重視個人的正直品格，也認為公正的制度與權利保障具有重要價值。",
+challenge:"一個人為了保護弱勢而採取不誠實的手段，他是在實踐正義，還是破壞自己所應具有的美德？"
+},
+
+"2-5":{
+title:"人性的守望者",
+desc:"你可能認為善良需要透過品格培養，以及在人際關係中的實際關懷加以實踐。",
+challenge:"當忠誠與關懷使你偏袒親近的人時，你是否仍然是一個公正而有德性的人？"
+},
+
+"3-4":{
+title:"處境正義的辨識者",
+desc:"你可能重視公平與權利，也認為理解社會背景有助於辨認不公的形成原因。",
+challenge:"如果對不同處境的人採用不同標準，應如何避免合理的差異待遇變成另一種不公平？"
+},
+
+"3-5":{
+title:"處境的理解者",
+desc:"你可能傾向理解個人的經歷、關係與生活條件，再作出道德判斷。",
+challenge:"理解一個人為何傷害他人，是否會使我們降低對他的責任要求？理解與免責之間的界線在哪裡？"
+},
+
+"4-5":{
+title:"尊嚴的守護者",
+desc:"你可能重視公平與人格尊嚴，同時關注制度能否真正回應個別人的需要。",
+challenge:"當照顧某個人的特殊需求需要其他人承擔額外成本時，關懷應如何與公平分配取得平衡？"
+}
+
+};
+
+const knowledge=[
+
+{
+name:"義務論",
+english:"Deontological Ethics",
+thinker:"伊曼努爾・康德",
+desc:"義務論重視某些行為本身的道德要求或限制，而不是單純依照結果判斷。康德的倫理學強調理性、自律，以及不得僅將他人視為工具。",
+reading:"《道德形上學基礎》",
+link:"https://plato.stanford.edu/entries/ethics-deontological/"
+},
+
+{
+name:"結果主義",
+english:"Consequentialism",
+thinker:"傑里米・邊沁、約翰・史都華・彌爾",
+desc:"結果主義以行為或相關規則所造成的後果作為道德評價的重要基礎。效益主義是其中一種代表性理論，但不是所有結果主義都以快樂為唯一價值。",
+reading:"《效益主義》",
+link:"https://plato.stanford.edu/entries/consequentialism/"
+},
+
+{
+name:"美德倫理",
+english:"Virtue Ethics",
+thinker:"亞里斯多德",
+desc:"美德倫理重視成為怎樣的人，以及如何培養良好的品格與實踐智慧。它並非只要求遵循固定規則，也關注一個人如何在具體生活中實踐美德。",
+reading:"《尼各馬科倫理學》",
+link:"https://plato.stanford.edu/entries/ethics-virtue/"
+},
+
+{
+name:"情境與道德相對性",
+english:"Context and Moral Relativity",
+thinker:"延伸方向：道德特殊主義、道德相對主義",
+desc:"本測驗將重視情境脈絡的思想放在同一分析維度，但道德特殊主義與道德相對主義並不相同。重視具體處境，也不必然否認普遍道德原則。",
+reading:"延伸探索道德判斷的情境性與普遍性。",
+link:"https://plato.stanford.edu/entries/moral-particularism/"
+},
+
+{
+name:"正義理論",
+english:"Theories of Justice",
+thinker:"約翰・羅爾斯",
+desc:"正義理論討論權利、自由、機會、利益與負擔的合理分配。羅爾斯透過原初位置與無知之幕的思想實驗，探索公平的社會制度原則。",
+reading:"《正義論》",
+link:"https://plato.stanford.edu/entries/rawls/"
+},
+
+{
+name:"關懷倫理",
+english:"Ethics of Care",
+thinker:"卡蘿・吉利根、內爾・諾丁斯",
+desc:"關懷倫理重視人際關係、相互依存、照顧責任及具體需求。它提醒我們，道德判斷不應忽略真實生活中的關係與脆弱處境。",
+reading:"《不同的聲音》及關懷倫理相關著作。",
+link:"https://plato.stanford.edu/entries/feminism-ethics/"
+}
+
+];
+
+const $=id=>document.getElementById(id);
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalTitle="";
+
+function shuffle(items){
+ const arr=[...items];
+ for(let i=arr.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [arr[i],arr[j]]=[arr[j],arr[i]];
+ }
+ return arr;
+}
+
+function showPage(id){
+ ["home","quiz","result"].forEach(name=>{
+  $(name).classList.toggle("hidden",name!==id);
+ });
+ window.scrollTo(0,0);
+}
+
+function startQuiz(){
+ questions=bank.map((item,index)=>({
+  ...item,
+  chapter:chapters[Math.floor(index/4)],
+  a:shuffle(item.a)
+ }));
+ answers=Array(questions.length).fill(null);
+ current=0;
+ finalScores=[];
+ finalTitle="";
+ showPage("quiz");
+ renderQuestion();
+}
+
+function renderQuestion(){
+ const item=questions[current];
+ const progress=Math.round(current/questions.length*100);
+
+ $("counter").textContent=
+  "QUESTION "+
+  String(current+1).padStart(2,"0")+
+  " / "+questions.length;
+
+ $("percent").textContent=progress+"%";
+ $("progress").style.width=progress+"%";
+ $("chapter").textContent=item.chapter;
+ $("question").textContent=item.q;
+ $("options").innerHTML="";
+
+ const questionIndex=current;
+
+ item.a.forEach((choice,index)=>{
+  const button=document.createElement("button");
+  button.className="option";
+
+  if(answers[current]===index){
+   button.classList.add("selected");
+  }
+
+  const letter=document.createElement("span");
+  letter.className="letter";
+  letter.textContent=["A","B","C","D"][index];
+
+  const content=document.createElement("span");
+  content.textContent=choice[0];
+
+  button.append(letter,content);
+  button.onclick=()=>selectAnswer(index,questionIndex);
+  $("options").appendChild(button);
+ });
+
+ $("back").style.visibility=
+  current===0?"hidden":"visible";
+}
+
+function selectAnswer(index,questionIndex){
+ if(current!==questionIndex)return;
+ if(current>=questions.length)return;
+
+ answers[current]=index;
+ current++;
+
+ if(current<questions.length){
+  renderQuestion();
+  window.scrollTo(0,0);
+ }else{
+  showResult();
+ }
+}
+
+function previousQuestion(){
+ if(current>0){
+  current--;
+  renderQuestion();
+  window.scrollTo(0,0);
+ }
+}
+
+// 六維度分別依照各自的可得分範圍標準化。
+
+function calculateScores(items,responses){
+
+ if(items.length!==responses.length){
+  throw new Error("Incomplete answers");
+ }
+
+ const totals=Array(6).fill(0);
+ const minima=Array(6).fill(0);
+ const maxima=Array(6).fill(0);
+
+ items.forEach((item,index)=>{
+
+  const answer=responses[index];
+
+  if(!Number.isInteger(answer)||
+   answer<0||answer>=item.a.length){
+   throw new Error("Invalid answer");
+  }
+
+  for(let k=0;k<6;k++){
+   totals[k]+=item.a[answer][1][k];
+
+   const values=item.a.map(a=>a[1][k]);
+
+   minima[k]+=Math.min(...values);
+   maxima[k]+=Math.max(...values);
+  }
+ });
+
+ return totals.map((total,k)=>{
+  const range=maxima[k]-minima[k];
+
+  if(range===0){
+   throw new Error("Empty dimension");
+  }
+
+  return Math.max(0,Math.min(100,
+   Math.round((total-minima[k])/range*100)
+  ));
+ });
+}
+
+function radarChart(scores){
+ const cx=200;
+ const cy=200;
+ const radius=112;
+
+ function point(index,ratio){
+  const angle=-Math.PI/2+index*Math.PI/3;
+  return [
+   cx+Math.cos(angle)*radius*ratio,
+   cy+Math.sin(angle)*radius*ratio
+  ];
+ }
+
+ function polygon(ratio){
+  return dimensions.map((d,i)=>
+   point(i,ratio).join(",")
+  ).join(" ");
+ }
+
+ let markup="";
+
+ for(let level=1;level<=5;level++){
+  markup+=`<polygon
+   points="${polygon(level/5)}"
+   fill="none"
+   stroke="#79515c"
+   stroke-width=".8"/>`;
+ }
+
+ dimensions.forEach((d,i)=>{
+  const [x,y]=point(i,1);
+
+  markup+=`<line
+   x1="${cx}" y1="${cy}"
+   x2="${x}" y2="${y}"
+   stroke="#79515c"
+   stroke-width=".8"/>`;
+ });
+
+ for(let level=1;level<=5;level++){
+  markup+=`<text
+   x="${cx+6}"
+   y="${cy-radius*level/5+3}"
+   font-size="9"
+   fill="#c1a6af">${level*20}</text>`;
+ }
+
+ const vertices=scores.map((score,i)=>
+  point(i,score/100).join(",")
+ ).join(" ");
+
+ markup+=`<polygon
+  points="${vertices}"
+  fill="#b97482"
+  fill-opacity=".3"
+  stroke="#d2bb91"
+  stroke-width="2.4"/>`;
+
+ scores.forEach((score,i)=>{
+  const [x,y]=point(i,score/100);
+
+  markup+=`<circle
+   cx="${x}" cy="${y}"
+   r="4"
+   fill="${dimensions[i].color}"/>`;
+ });
+
+ dimensions.forEach((d,i)=>{
+  const [x,y]=point(i,1.35);
+
+  markup+=`<text
+   x="${x}" y="${y-4}"
+   text-anchor="middle"
+   font-size="12"
+   fill="${d.color}">${d.name}</text>`;
+
+  markup+=`<text
+   x="${x}" y="${y+14}"
+   text-anchor="middle"
+   font-size="14"
+   fill="${d.color}">${scores[i]}%</text>`;
+ });
+
+ $("radar").innerHTML=markup;
+}
+
+function pairKey(a,b){
+ return [a,b].sort((x,y)=>x-y).join("-");
+}
+
+function renderPattern(ranking){
+
+ const first=ranking[0];
+ const second=ranking[1];
+ const spread=first.score-ranking[5].score;
+
+ let subtitle="";
+ let description="";
+
+ if(first.score<50){
+
+  finalTitle="開放的倫理探索者";
+  subtitle="目前未呈現明顯的主要倫理傾向";
+
+  description="本次選擇與設定的倫理維度契合程度相對有限，可能反映其他未被測驗涵蓋的道德觀點，不代表缺乏道德原則。";
+
+ }else if(spread<=12){
+
+  finalTitle="道德的辯證者";
+  subtitle="六項倫理價值分布相近";
+
+  description="你的選擇未呈現特別集中的單一倫理立場，可能反映不同情境中的價值取捨，也可能反映測驗本身的辨識限制。";
+
+ }else if(second.score>=50&&
+ first.score-second.score<=15){
+
+  const leading=ranking.filter(d=>
+   d.score>=50&&first.score-d.score<=15
+  );
+
+  if(leading.length>2){
+
+   finalTitle="多元的倫理探索者";
+   subtitle=leading.map(d=>d.name).join(" × ");
+
+   description="你的選擇同時反映多種較突出的倫理原則。它們可能彼此支持，也可能在道德困境中產生不同的判斷。";
+
+  }else{
+
+   const pair=combinations[
+    pairKey(first.index,second.index)
+   ];
+
+   finalTitle=pair.title;
+   subtitle=first.name+" × "+second.name;
+   description=pair.desc;
+
+  }
+
+ }else{
+
+  finalTitle=first.title;
+  subtitle="主要倫理維度："+first.name;
+  description=first.high;
+
+ }
+
+ $("resultTitle").textContent=finalTitle;
+ $("resultSubtitle").textContent=subtitle;
+
+ $("pattern").innerHTML=`
+  <h3>${subtitle}</h3>
+  <p>${description}</p>
+  <p>以上是本次選擇所呈現的思想傾向，
+  並非固定的道德身分。</p>
+ `;
+}
+
+function renderCourt(ranking){
+
+ const threshold=ranking[2].score;
+
+ const leading=ranking.filter(d=>
+  d.score>=50&&d.score>=threshold
+ );
+
+ const pairs=[];
+
+ for(let i=0;i<leading.length;i++){
+  for(let j=i+1;j<leading.length;j++){
+
+   const a=leading[i];
+   const b=leading[j];
+
+   const pair=combinations[
+    pairKey(a.index,b.index)
+   ];
+
+   pairs.push({
+    a:a,
+    b:b,
+    score:a.score+b.score,
+    challenge:pair.challenge
+   });
+  }
+ }
+
+ pairs.sort((a,b)=>b.score-a.score);
+
+ if(pairs.length){
+
+  $("court").innerHTML=`
+   <div class="center">
+    <h3>${finalTitle}</h3>
+    <p class="muted">對你的思想提出質疑</p>
+   </div>
+  `+pairs.map(pair=>`
+   <div class="divider"></div>
+   <h3>${pair.a.name} × ${pair.b.name}</h3>
+   <p class="muted">
+    ${pair.a.score}% ／ ${pair.b.score}%
+   </p>
+   <p>${pair.challenge}</p>
+  `).join("");
+
+ }else{
+
+  $("court").innerHTML=`
+   <h3>對你的思想提出質疑</h3>
+   <p>${ranking[0].question}</p>
+   <p class="muted">
+   本次未出現足夠的高分維度，
+   因此不強行推論價值間的衝突。
+   </p>
+  `;
+
+ }
+
+ $("court").innerHTML+=`
+  <div class="divider"></div>
+  <h3>最終詰問</h3>
+  <p>當正義本身也需要有人承擔代價時，
+  你是否仍願意維護它？</p>
+  <p class="notice">
+  這些問題是哲學反思提示，
+  並非判定受測者自相矛盾。
+  </p>
+ `;
+}
+
+function showResult(){
+
+ if(answers.some(a=>a===null))return;
+
+ finalScores=calculateScores(questions,answers);
+
+ const ranking=dimensions.map((d,index)=>({
+  ...d,
+  index:index,
+  score:finalScores[index]
+ })).sort((a,b)=>b.score-a.score);
+
+ renderPattern(ranking);
+ renderCourt(ranking);
+ radarChart(finalScores);
+
+ $("scores").innerHTML=dimensions.map((d,i)=>`
+  <div class="score-row">
+   <div class="score-label">
+    <span style="color:${d.color}">${d.name}</span>
+    <strong style="color:${d.color}">
+     ${finalScores[i]}%
+    </strong>
+   </div>
+   <div class="bar">
+    <div class="bar-fill"
+     style="width:${finalScores[i]}%;
+     background:${d.color}">
+    </div>
+   </div>
+   <p class="muted">${d.value}</p>
+  </div>
+ `).join("");
+
+ $("analysis").innerHTML=ranking.map(d=>{
+
+  const explanation=d.score>=65?
+   d.high:d.score<=35?
+   d.low:
+   "本次選擇對此倫理價值呈現中間程度的契合，可能反映你依照不同情境調整判斷原則。";
+
+  return `
+   <div class="analysis"
+    style="border-left-color:${d.color}">
+    <h3 style="color:${d.color}">
+     ${d.name} · ${d.score}%
+    </h3>
+    <p>${explanation}</p>
+    <h3>核心價值</h3>
+    <p>${d.value}</p>
+    <h3>留給你的問題</h3>
+    <p>${d.question}</p>
+   </div>
+  `;
+
+ }).join("");
+
+ $("knowledge").innerHTML=knowledge.map(k=>`
+  <details>
+   <summary>${k.name}</summary>
+   <div class="english">${k.english}</div>
+   <h3>代表人物與探索方向</h3>
+   <p>${k.thinker}</p>
+   <p>${k.desc}</p>
+   <h3>推薦閱讀</h3>
+   <p>${k.reading}</p>
+   <a href="${k.link}"
+    target="_blank"
+    rel="noopener noreferrer">
+    史丹佛哲學百科・延伸閱讀 ↗
+   </a>
+  </details>
+ `).join("");
+
+ $("review").innerHTML=questions.map((q,i)=>`
+  <details>
+   <summary>
+    ${String(i+1).padStart(2,"0")}
+    ｜${q.c}
+   </summary>
+   <p>${q.q}</p>
+   <h3>你的選擇</h3>
+   <p>${q.a[answers[i]][0]}</p>
+   <h3>道德反思</h3>
+   <p>${q.note}</p>
+  </details>
+ `).join("");
+
+ showPage("result");
+}
+
+async function shareResult(){
+
+ const text=
+  "《善惡的兩端》V1.0\n\n"+
+  "我的道德圖譜："+finalTitle+"\n\n"+
+
+  dimensions.map((d,i)=>
+   d.name+"："+finalScores[i]+"%"
+  ).join("\n")+
+
+  "\n\n惡與善的衝突或許容易辨認，真正困難的，是當兩種善彼此為敵。"+
+
+  "\n\n以上為哲學探索結果，並非道德評級。"+
+
+  "\n\n探索你的道德立場：\n"+
+  location.origin+location.pathname;
+
+ try{
+
+  if(navigator.share){
+
+   await navigator.share({
+    title:"善惡的兩端",
+    text:text
+   });
+
+  }else if(navigator.clipboard){
+
+   await navigator.clipboard.writeText(text);
+   alert("測驗結果已複製！");
+
+  }else{
+
+   prompt("複製測驗結果",text);
+
+  }
+
+ }catch(error){
+
+  if(error.name!=="AbortError"){
+   prompt("複製測驗結果",text);
+  }
+
+ }
+}
+
+// 自動檢查題庫、權重、分數上下限、
+// 配對完整性及選項排列。
+
+function selfTest(){
+
+ if(bank.length!==20){
+  throw new Error("Incorrect question count");
+ }
+
+ if(dimensions.length!==6){
+  throw new Error("Incorrect dimension count");
+ }
+
+ if(knowledge.length!==6){
+  throw new Error("Incorrect knowledge count");
+ }
+
+ if(Object.keys(combinations).length!==15){
+  throw new Error("Incorrect combination count");
+ }
+
+ bank.forEach(item=>{
+
+  if(item.a.length!==4||!item.note){
+   throw new Error("Invalid question");
+  }
+
+  item.a.forEach(option=>{
+
+   if(option[1].length!==6||
+    option[1].some(v=>
+     !Number.isInteger(v)||v<0||v>4
+    )){
+    throw new Error("Invalid weights");
+   }
+
+  });
+
+ });
+
+ const audit=[];
+
+ for(let k=0;k<6;k++){
+
+  const best=bank.map(item=>
+   item.a.reduce((best,a,i)=>
+    a[1][k]>item.a[best][1][k]?i:best,0
+   )
+  );
+
+  const worst=bank.map(item=>
+   item.a.reduce((worst,a,i)=>
+    a[1][k]<item.a[worst][1][k]?i:worst,0
+   )
+  );
+
+  if(calculateScores(bank,best)[k]!==100){
+   throw new Error("Maximum scoring error");
+  }
+
+  if(calculateScores(bank,worst)[k]!==0){
+   throw new Error("Minimum scoring error");
+  }
+
+  const minimum=bank.reduce((sum,item)=>
+   sum+Math.min(...item.a.map(a=>a[1][k])),0
+  );
+
+  const maximum=bank.reduce((sum,item)=>
+   sum+Math.max(...item.a.map(a=>a[1][k])),0
+  );
+
+  const coverage=bank.filter(item=>{
+   const w=item.a.map(a=>a[1][k]);
+   return Math.max(...w)>Math.min(...w);
+  }).length;
+
+  audit.push({
+   dimension:dimensions[k].name,
+   minimum:minimum,
+   maximum:maximum,
+   coverage:coverage
+  });
+
+  for(let j=k+1;j<6;j++){
+   if(!combinations[pairKey(k,j)]){
+    throw new Error("Missing combination");
+   }
+  }
+
+ }
+
+ const reversed=bank.map(item=>({
+  ...item,
+  a:[...item.a].reverse()
+ }));
+
+ const original=calculateScores(
+  bank,Array(20).fill(0)
+ );
+
+ const reordered=calculateScores(
+  reversed,Array(20).fill(3)
+ );
+
+ if(original.some((v,i)=>v!==reordered[i])){
+  throw new Error("Option ordering error");
+ }
+
+ console.table(audit);
+ console.log("Morality V1.0 self-test passed");
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
