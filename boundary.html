@@ -1,0 +1,1520 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151c20">
+<title>無形的疆界｜思想的邊界</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+  --bg:#151c20;
+  --panel:#1d2b2d;
+  --accent:#a3d0c5;
+  --gold:#d2bb91;
+  --text:#edf4f2;
+  --muted:#a5b9b7;
+  --border:#405856;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(
+    ellipse at top,#304b48,var(--bg) 65%);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,
+  "Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+
+main{
+  max-width:620px;
+  margin:auto;
+  padding:24px 16px 50px;
+}
+
+.panel{
+  padding:28px 20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:24px;
+  box-shadow:0 20px 60px #0004;
+}
+
+.hidden{display:none!important}
+.center{text-align:center}
+
+.english{
+  color:var(--accent);
+  font-size:11px;
+  letter-spacing:3px;
+  line-height:2;
+}
+
+h1{
+  font-size:34px;
+  letter-spacing:4px;
+  color:var(--accent);
+}
+
+h2{font-size:23px;line-height:1.7}
+
+h3{
+  font-size:17px;
+  color:var(--accent);
+  line-height:1.6;
+}
+
+p{line-height:1.9}
+
+.muted{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.home-link{
+  display:inline-block;
+  margin-bottom:20px;
+  color:var(--gold);
+  text-decoration:none;
+  font-size:13px;
+}
+
+.symbol{
+  width:140px;
+  display:block;
+  margin:15px auto 25px;
+}
+
+.divider{
+  height:1px;
+  background:var(--border);
+  margin:25px 0;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  margin:26px 0;
+}
+
+.stats strong{
+  display:block;
+  font-size:25px;
+  color:var(--accent);
+}
+
+.stats span{
+  color:var(--muted);
+  font-size:12px;
+}
+
+button{
+  display:block;
+  width:100%;
+  padding:16px;
+  margin-top:12px;
+  border-radius:13px;
+  border:1px solid var(--border);
+  font:inherit;
+  line-height:1.7;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+
+.primary{
+  background:linear-gradient(
+    135deg,#a3d0c5,#6d9e95);
+  color:#152825;
+  border:0;
+  font-weight:bold;
+}
+
+.secondary{
+  background:transparent;
+  color:var(--muted);
+}
+
+.option{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  color:var(--text);
+  background:#283c3d;
+  text-align:left;
+}
+
+.option:hover,
+.option:focus-visible,
+.option.selected{
+  background:#36504f;
+  border-color:var(--accent);
+}
+
+.letter{
+  color:var(--accent);
+  font-size:19px;
+  flex-shrink:0;
+}
+
+.question-count{
+  display:flex;
+  justify-content:space-between;
+  color:var(--accent);
+  letter-spacing:2px;
+  font-size:12px;
+}
+
+.progress{
+  height:6px;
+  border-radius:9px;
+  overflow:hidden;
+  background:#344947;
+  margin:15px 0 25px;
+}
+
+.progress-fill{
+  height:100%;
+  background:var(--accent);
+  transition:width .25s;
+}
+
+.radar{
+  display:block;
+  width:100%;
+  max-width:460px;
+  margin:20px auto;
+}
+
+.result-title{
+  color:var(--accent);
+  font-size:27px;
+  line-height:1.6;
+  margin:15px 0;
+}
+
+.score-row{margin:22px 0}
+
+.score-label{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+.bar{
+  height:8px;
+  background:#344947;
+  border-radius:9px;
+  overflow:hidden;
+}
+
+.bar-fill{
+  height:100%;
+  border-radius:9px;
+}
+
+.analysis{
+  background:#263a3b;
+  padding:18px;
+  border-radius:12px;
+  border-left:3px solid var(--accent);
+  margin:18px 0;
+}
+
+.analysis p{font-size:14px}
+
+.notice{
+  color:var(--muted);
+  text-align:center;
+  font-size:11px;
+  line-height:1.9;
+}
+
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin:20px 0;
+}
+
+.tag{
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:8px 12px;
+  color:var(--accent);
+  font-size:12px;
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol" viewBox="0 0 160 160"
+fill="none" stroke="#a3d0c5">
+<circle cx="80" cy="80" r="72" opacity=".3"/>
+<circle cx="80" cy="80" r="57"/>
+<polygon points="80,16 144,80 80,144 16,80"/>
+<circle cx="80" cy="80" r="29"/>
+<path d="M80 8 V152" stroke-dasharray="4 7"
+opacity=".6"/>
+<circle cx="80" cy="80" r="4" fill="#a3d0c5"/>
+</svg>
+
+<div class="english">
+THE INVISIBLE BOUNDARY
+</div>
+
+<h1>無形的疆界</h1>
+
+<p>
+你有權決定自己的人生。<br>
+但你如何理解自己與他人之間的責任？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>16</strong><span>情境題</span></div>
+<div><strong>5</strong><span>分析維度</span></div>
+<div><strong>4–6</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+<span class="tag">自主意識</span>
+<span class="tag">課題分離</span>
+<span class="tag">關係維護</span>
+<span class="tag">責任倫理</span>
+<span class="tag">自我防衛</span>
+</div>
+
+<p class="muted">
+沒有標準答案。<br>
+請選擇最接近自身真實想法的選項。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+開始探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+人際界線・自主與責任
+</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+
+<h3 id="category"></h3>
+
+<h2 id="question"></h2>
+
+<p class="muted">
+請選擇最接近你真實想法的答案。
+</p>
+
+<div id="options"></div>
+
+<button class="secondary" id="back"
+onclick="previousQuestion()">
+← 上一題
+</button>
+
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+
+<div class="english">
+YOUR PERSONAL BOUNDARY
+</div>
+
+<h2>你的界線圖譜</h2>
+
+<div id="resultTitle"
+class="result-title"></div>
+
+<p id="resultSubtitle" class="muted"></p>
+
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 400 400"
+role="img"
+aria-label="五維度人際界線雷達圖">
+</svg>
+
+<p class="notice">
+五項思想維度獨立計分。<br>
+分數高低並不代表心理健康程度。
+</p>
+
+<div class="divider"></div>
+
+<h2>五維度界線分析</h2>
+
+<div id="scores"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+BOUNDARY PATTERN
+</div>
+
+<h2>核心思想傾向</h2>
+
+<div id="pattern" class="analysis"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+RELATIONAL TENSION
+</div>
+
+<h2>潛在思想張力</h2>
+
+<div id="tension"></div>
+
+<div class="divider"></div>
+
+<h2>深入理解你的界線</h2>
+
+<div id="analysis"></div>
+
+<div class="divider"></div>
+
+<button class="primary" onclick="shareResult()">
+分享我的界線圖譜
+</button>
+
+<button class="secondary" onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary"
+onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+本測驗以人際界線、自主性、
+責任倫理與課題分離等概念為基礎，
+提供教育性思想探索。<br><br>
+
+五項維度及權重為自訂設計，
+並非經過學術信效度驗證的心理量表。<br><br>
+
+高分不代表健康，
+低分也不代表缺陷。
+不同情境可能需要不同的界線策略。<br><br>
+
+本站不主動蒐集作答資料。
+</p>
+
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 自主意識
+// 1 課題分離
+// 2 關係維護
+// 3 責任倫理
+// 4 自我防衛
+//
+// 4 高度反映
+// 3 明顯反映
+// 2 部分反映
+// 1 少量反映
+// 0 未明顯反映
+//
+// 0分不是負面評價。
+
+const bank=[
+
+// 第一章：原生家庭
+
+{
+c:"為你好",
+q:"家人以「我是為你好」為理由，要求你放棄自己想走的人生道路，你會？",
+a:[
+["聽取他們的意見，但最終由自己決定。",[4,3,3,2,2]],
+["儘量尋找能兼顧雙方期待的道路。",[2,1,4,3,1]],
+["拒絕他們介入自己的人生決策。",[4,4,0,1,4]],
+["考量自己對家庭的責任，再決定是否妥協。",[2,2,3,4,1]]
+]
+},
+
+{
+c:"情緒的繼承",
+q:"父母經常向你訴說生活中的壓力，讓你逐漸感到疲憊，你會？",
+a:[
+["願意傾聽，但不替他們承擔解決問題的責任。",[3,4,3,3,3]],
+["儘可能陪伴，因為家人之間本來就需要相互扶持。",[1,1,4,3,0]],
+["減少接觸，避免自己持續受到情緒影響。",[3,3,0,1,4]],
+["主動協助解決部分問題，但要求對方共同承擔。",[2,3,3,4,2]]
+]
+},
+
+{
+c:"養育之恩",
+q:"父母認為他們曾經養育你，因此你成年後應當服從他們的安排，你如何看待？",
+a:[
+["感謝養育之恩，但感恩不代表交出人生決定權。",[4,3,3,2,3]],
+["在不嚴重影響自己生活的前提下，願意配合。",[2,1,4,3,2]],
+["養育與服從是不同的事情，不應被當成交換條件。",[4,4,1,2,4]],
+["成年子女確實具有一定的家庭責任，但責任需要合理協商。",[2,3,3,4,2]]
+]
+},
+
+{
+c:"私人領域",
+q:"家人未經你的同意翻閱你的私人訊息，並表示只是出於關心，你會？",
+a:[
+["說明自己的感受，並要求對方往後先取得同意。",[4,3,3,3,3]],
+["理解對方的關心，嘗試重新建立彼此的信任。",[2,1,4,2,1]],
+["加強隱私保護，限制對方接觸自己的私人資訊。",[3,3,1,1,4]],
+["先了解對方這麼做的原因，再決定如何處理。",[2,2,3,3,2]]
+]
+},
+
+// 第二章：人際關係
+
+{
+c:"無法拒絕的請求",
+q:"朋友希望你幫忙完成一件事情，但你原本已有自己的安排，你會？",
+a:[
+["直接說明自己已有安排，拒絕請求。",[4,3,1,2,4]],
+["如果事情對朋友十分重要，願意調整自己的安排。",[2,1,4,3,1]],
+["提供其他可行的方法，但不代替對方完成。",[3,4,3,2,3]],
+["根據彼此過去的承諾與互助關係作出決定。",[2,2,3,4,2]]
+]
+},
+
+{
+c:"失望的權利",
+q:"當你拒絕朋友的請求後，對方表示非常失望，你會？",
+a:[
+["接受他有失望的權利，但不因此改變自己的決定。",[4,4,2,2,3]],
+["主動安撫對方，避免關係受到傷害。",[1,1,4,2,1]],
+["重新評估自己的決定是否造成了不必要的傷害。",[2,2,3,4,1]],
+["如果對方持續以失望施壓，我會重新評估這段關係。",[3,3,1,2,4]]
+]
+},
+
+{
+c:"善意被拒絕",
+q:"你知道朋友正在做一個可能對自己不利的決定，但他拒絕接受你的建議，你會？",
+a:[
+["說明可能的後果，之後尊重他的選擇。",[4,4,3,3,2]],
+["繼續嘗試溝通，希望他能重新考慮。",[1,0,4,2,0]],
+["停止介入，因為這不是我需要承擔的決定。",[3,4,1,2,3]],
+["如果我也會受到影響，就必須與他重新協商。",[3,3,3,4,4]]
+]
+},
+
+{
+c:"關係的失衡",
+q:"你發現一段友誼長期由自己主動維持，而對方很少回應，你會？",
+a:[
+["減少自己的投入，觀察關係是否自然改變。",[3,3,2,1,3]],
+["主動詢問對方是否遇到了什麼困難。",[2,1,4,3,1]],
+["接受彼此對友誼的需求可能不同，不強求對等。",[3,4,3,2,2]],
+["如果長期缺乏互惠，我會考慮結束這段關係。",[4,3,1,2,4]]
+]
+},
+
+// 第三章：責任與權力
+
+{
+c:"責任轉移",
+q:"同事因為自己的疏忽而無法完成工作，希望你替他收拾善後，你會？",
+a:[
+["提供必要的協助，但要求他承擔原本的責任。",[3,4,3,4,3]],
+["優先完成團隊工作，之後再討論責任歸屬。",[1,1,4,4,1]],
+["拒絕替他承擔不屬於自己的工作。",[4,4,0,2,4]],
+["根據事情的嚴重程度與自己的職責決定介入程度。",[3,3,2,4,2]]
+]
+},
+
+{
+c:"模糊的要求",
+q:"主管提出一個沒有明確標準的要求，卻希望你自行理解並完成，你會？",
+a:[
+["要求主管提供具體的目標與驗收標準。",[4,4,2,3,3]],
+["根據自己的經驗先行處理，再與主管確認。",[3,1,4,3,1]],
+["說明要求不夠明確所造成的風險，避免承擔不合理的責任。",[3,4,1,4,4]],
+["主動提出幾種方案，請主管確認方向。",[3,3,4,4,2]]
+]
+},
+
+{
+c:"集體利益",
+q:"團體希望你為了共同利益犧牲部分個人權益，你會？",
+a:[
+["只有在自己充分理解並自願的情況下才接受。",[4,3,2,3,3]],
+["如果能維持團體的穩定，願意承擔合理的犧牲。",[1,1,4,3,1]],
+["要求確認犧牲是否公平分配，而非集中在少數人身上。",[3,3,3,4,3]],
+["優先保護自己的基本權益，不因集體期待而退讓。",[4,3,0,2,4]]
+]
+},
+
+{
+c:"權威的要求",
+q:"一位具有權威地位的人要求你執行一件不符合自身價值觀的事情，你會？",
+a:[
+["說明自己不認同的理由，拒絕違背自身原則。",[4,3,1,3,3]],
+["在不違反底線的情況下，尋找雙方可以接受的做法。",[3,2,4,3,2]],
+["評估自身義務與可能造成的後果，再作出決定。",[3,2,2,4,2]],
+["如果對方持續施壓，會尋求其他管道保護自己。",[3,3,1,2,4]]
+]
+},
+
+// 第四章：愛與自主
+
+{
+c:"親密關係",
+q:"伴侶認為真正相愛的人不應該保有任何秘密，你如何看待？",
+a:[
+["親密不代表失去私人領域，每個人仍具有隱私權。",[4,4,2,2,3]],
+["願意分享大部分事情，以建立彼此的安全感。",[2,1,4,2,1]],
+["只要不違背雙方的承諾，就有權保留自己的事情。",[3,3,3,4,2]],
+["如果分享變成強制要求，我會重新評估這段關係。",[4,3,1,2,4]]
+]
+},
+
+{
+c:"改變對方",
+q:"你十分在乎某個人，但他始終不願改變你認為不健康的生活方式，你會？",
+a:[
+["表達關心與建議，但尊重他作出選擇的權利。",[4,4,3,3,2]],
+["持續陪伴與鼓勵，希望他有一天願意改變。",[1,1,4,3,0]],
+["如果他的生活方式影響到我，就重新設定相處界線。",[3,3,2,4,4]],
+["不再以改變對方為目標，將注意力放回自己的生活。",[4,4,1,2,3]]
+]
+},
+
+{
+c:"承諾與自由",
+q:"你曾經對某人作出承諾，但現在發現履行承諾將嚴重影響自己的人生，你會？",
+a:[
+["主動重新協商，尋找雙方可以接受的解決方式。",[3,2,4,4,2]],
+["儘可能履行承諾，因為自己的選擇應由自己負責。",[1,2,3,4,0]],
+["承認情況已經改變，重新作出適合現在的選擇。",[4,3,1,2,3]],
+["如果承諾已經危及自身的基本權益，就選擇終止。",[4,3,0,2,4]]
+]
+},
+
+{
+c:"愛的定義",
+q:"以下哪一種觀點最接近你對愛的理解？",
+a:[
+["愛是尊重對方成為他自己，而不是成為我期待的樣子。",[4,4,3,2,2]],
+["愛是願意為彼此調整生活，共同維護一段關係。",[2,1,4,3,1]],
+["愛是理解彼此的責任與承諾，並願意承擔選擇的後果。",[2,3,3,4,2]],
+["愛不應以失去自我為代價，任何關係都需要保有底線。",[4,3,2,2,4]]
+]
+}
+
+];
+
+const chapters=[
+"第一章｜原生家庭",
+"第二章｜人際關係",
+"第三章｜責任與權力",
+"第四章｜愛與自主"
+];
+
+const dimensions=[
+
+{
+name:"自主意識",
+color:"#a3d0c5",
+title:"自主的實踐者",
+desc:"你重視個人作出選擇的權利，不認為家庭、親密關係或社會角色足以取代自己的判斷。",
+low:"本次選擇較少凸顯個人的決定權。你可能在部分情境中更優先考慮關係、責任或其他現實條件。",
+value:"自我決定、選擇自由、個人主體性。",
+question:"當自主選擇會影響他人的生活時，你願意承擔哪些後果？"
+},
+
+{
+name:"課題分離",
+color:"#8db8d0",
+title:"清醒的責任辨識者",
+desc:"你重視區分自己與他人的選擇、情緒及責任。願意關心他人，不一定意味著必須替對方解決問題。",
+low:"本次選擇較少強調責任的個別歸屬。你可能更重視共同承擔或情境中的相互依存。",
+value:"責任歸屬、尊重選擇、適度介入。",
+question:"當他人的選擇也會影響自己時，原本獨立的課題是否需要重新協商？"
+},
+
+{
+name:"關係維護",
+color:"#d4b0c4",
+title:"關係的維繫者",
+desc:"你重視情感連結、溝通、信任與相互扶持，傾向考量個人的決定會如何影響雙方的關係。",
+low:"本次選擇較少以維護關係作為優先考量。這不代表缺乏情感，而可能反映你對其他價值的重視。",
+value:"情感連結、理解、協調、信任。",
+question:"當維護關係需要長期犧牲自身需求時，你會如何辨識合理的付出？"
+},
+
+{
+name:"責任倫理",
+color:"#d2bb91",
+title:"承諾的實踐者",
+desc:"你重視義務、承諾、責任歸屬與行為後果。對你而言，自由不只是作出選擇，也包括理解選擇帶來的影響。",
+low:"本次選擇較少以既有義務或承諾作為優先考量。你可能更重視情況的變化與當下的自主性。",
+value:"承諾、公平、義務、後果與責任。",
+question:"當環境已經改變，過去的承諾應繼續履行，還是可以重新協商？"
+},
+
+{
+name:"自我防衛",
+color:"#d49c93",
+title:"界線的捍衛者",
+desc:"你重視自身權益、隱私與安全，傾向在持續施壓、責任轉移或關係失衡時採取保護措施。",
+low:"本次選擇較少凸顯直接的自我保護策略。你可能更傾向協商、理解或依情境調整。",
+value:"個人權益、心理安全、隱私、保護措施。",
+question:"你如何區分必要的自我保護，以及可能妨礙信任建立的過度防衛？"
+}
+
+];
+
+// 五維度的全部10種配對。
+
+const combinations={
+
+"0-1":{
+title:"自主的界線守護者",
+desc:"你可能同時重視個人的決定權，以及自己與他人之間的責任區分。",
+tension:"自主選擇不代表所有後果都只與自己有關。當個人決定影響他人時，你如何區分自己的課題與共同責任？"
+},
+
+"0-2":{
+title:"獨立的同行者",
+desc:"你可能希望在保有個人自主性的同時，與他人維持具有情感連結的關係。",
+tension:"當自己的選擇使親近的人失望時，你會如何兼顧自主與關係？"
+},
+
+"0-3":{
+title:"自由的責任實踐者",
+desc:"你可能將自由理解為作出自主選擇，同時願意面對選擇帶來的責任與後果。",
+tension:"當過去自主作出的承諾限制現在的自由時，重新選擇與履行責任之間應如何取捨？"
+},
+
+"0-4":{
+title:"個人主權的捍衛者",
+desc:"你可能特別重視自己的人生決定權，並在權益受到侵犯時採取明確的保護措施。",
+tension:"保護自身的自主性十分重要，但你如何區分他人的合理意見與不當干涉？"
+},
+
+"1-2":{
+title:"有界線的陪伴者",
+desc:"你可能願意理解與陪伴他人，同時避免將對方的所有困難變成自己的責任。",
+tension:"當親近的人缺乏獨立處理問題的能力時，陪伴與代替承擔之間的界線應如何調整？"
+},
+
+"1-3":{
+title:"責任的辨識者",
+desc:"你可能重視責任的公平分配，也願意履行真正屬於自己的義務與承諾。",
+tension:"有些責任並非由單一個人造成。面對共同困境時，你如何避免責任區分變成彼此推卸？"
+},
+
+"1-4":{
+title:"清醒的界線捍衛者",
+desc:"你可能重視責任歸屬與個人安全，不願因為他人的期待而被迫承擔不合理的負擔。",
+tension:"當他人真正需要協助時，你如何區分責任轉移與合理的互助請求？"
+},
+
+"2-3":{
+title:"關係的承諾者",
+desc:"你可能重視人與人之間的連結，也願意透過承諾與實際行動維護關係。",
+tension:"當維護關係逐漸成為單方面的義務時，你如何判斷承諾是否仍然合理？"
+},
+
+"2-4":{
+title:"溫柔的界線守護者",
+desc:"你可能珍惜情感連結，但也希望關係建立在尊重隱私、權益與安全的基礎上。",
+tension:"當保護自己可能使關係產生距離時，你如何決定應當溝通、退讓或離開？"
+},
+
+"3-4":{
+title:"有原則的責任守護者",
+desc:"你可能願意履行合理義務，但也重視責任不能成為侵犯個人基本權益的理由。",
+tension:"當履行責任與保護自身權益發生衝突時，你如何決定義務的合理限度？"
+}
+
+};
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalTitle="";
+
+function shuffle(items){
+
+  const arr=[...items];
+
+  for(let i=arr.length-1;i>0;i--){
+
+    const j=Math.floor(Math.random()*(i+1));
+
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+
+  return arr;
+}
+
+function showPage(id){
+
+  ["home","quiz","result"].forEach(name=>{
+
+    $(name).classList.toggle(
+      "hidden",name!==id
+    );
+
+  });
+
+  window.scrollTo(0,0);
+}
+
+function startQuiz(){
+
+  questions=bank.map((item,index)=>({
+
+    ...item,
+    chapter:chapters[Math.floor(index/4)],
+    a:shuffle(item.a)
+
+  }));
+
+  answers=Array(questions.length).fill(null);
+
+  current=0;
+  finalScores=[];
+  finalTitle="";
+
+  showPage("quiz");
+  renderQuestion();
+}
+
+function renderQuestion(){
+
+  const item=questions[current];
+
+  const progress=Math.round(
+    current/questions.length*100
+  );
+
+  $("counter").textContent=
+    "QUESTION "+
+    String(current+1).padStart(2,"0")+
+    " / "+questions.length;
+
+  $("percent").textContent=progress+"%";
+
+  $("progress").style.width=progress+"%";
+
+  $("chapter").textContent=item.chapter;
+
+  $("category").textContent=item.c;
+
+  $("question").textContent=item.q;
+
+  $("options").innerHTML="";
+
+  const questionIndex=current;
+
+  item.a.forEach((choice,index)=>{
+
+    const button=document.createElement("button");
+
+    button.className="option";
+
+    if(answers[current]===index){
+
+      button.classList.add("selected");
+
+    }
+
+    const letter=document.createElement("span");
+
+    letter.className="letter";
+
+    letter.textContent=["A","B","C","D"][index];
+
+    const content=document.createElement("span");
+
+    content.textContent=choice[0];
+
+    button.append(letter,content);
+
+    button.onclick=()=>{
+
+      selectAnswer(index,questionIndex);
+
+    };
+
+    $("options").appendChild(button);
+
+  });
+
+  $("back").style.visibility=
+    current===0?"hidden":"visible";
+}
+
+function selectAnswer(index,questionIndex){
+
+  if(current!==questionIndex)return;
+
+  if(current>=questions.length)return;
+
+  answers[current]=index;
+
+  current++;
+
+  if(current<questions.length){
+
+    renderQuestion();
+
+    window.scrollTo(0,0);
+
+  }else{
+
+    showResult();
+
+  }
+}
+
+function previousQuestion(){
+
+  if(current>0){
+
+    current--;
+
+    renderQuestion();
+
+    window.scrollTo(0,0);
+
+  }
+}
+
+function calculateScores(items,responses){
+
+  if(items.length!==responses.length){
+
+    throw new Error("Incomplete answers");
+
+  }
+
+  const totals=Array(5).fill(0);
+  const minima=Array(5).fill(0);
+  const maxima=Array(5).fill(0);
+
+  items.forEach((item,index)=>{
+
+    const answer=responses[index];
+
+    if(!Number.isInteger(answer)||
+      answer<0||answer>=item.a.length){
+
+      throw new Error("Invalid answer");
+
+    }
+
+    for(let k=0;k<5;k++){
+
+      totals[k]+=item.a[answer][1][k];
+
+      const values=item.a.map(a=>a[1][k]);
+
+      minima[k]+=Math.min(...values);
+
+      maxima[k]+=Math.max(...values);
+
+    }
+
+  });
+
+  return totals.map((total,k)=>{
+
+    const range=maxima[k]-minima[k];
+
+    if(range===0)return 0;
+
+    return Math.max(0,Math.min(100,
+
+      Math.round(
+        (total-minima[k])/range*100
+      )
+
+    ));
+
+  });
+}
+
+function radarChart(scores){
+
+  const cx=200;
+  const cy=190;
+  const radius=112;
+
+  function point(index,ratio){
+
+    const angle=-Math.PI/2+
+      index*Math.PI*2/5;
+
+    return [
+
+      cx+Math.cos(angle)*radius*ratio,
+
+      cy+Math.sin(angle)*radius*ratio
+
+    ];
+  }
+
+  function polygon(ratio){
+
+    return dimensions.map((d,index)=>
+      point(index,ratio).join(",")
+    ).join(" ");
+  }
+
+  let markup="";
+
+  for(let level=1;level<=5;level++){
+
+    markup+=`<polygon
+      points="${polygon(level/5)}"
+      fill="none"
+      stroke="#52706e"
+      stroke-width=".8"/>`;
+
+  }
+
+  dimensions.forEach((d,index)=>{
+
+    const [x,y]=point(index,1);
+
+    markup+=`<line
+      x1="${cx}" y1="${cy}"
+      x2="${x}" y2="${y}"
+      stroke="#52706e"/>`;
+
+  });
+
+  for(let level=1;level<=5;level++){
+
+    markup+=`<text
+      x="${cx+5}"
+      y="${cy-radius*level/5+3}"
+      fill="#a5b9b7"
+      font-size="9">
+      ${level*20}
+      </text>`;
+
+  }
+
+  const vertices=scores.map((score,index)=>
+
+    point(index,score/100).join(",")
+
+  ).join(" ");
+
+  markup+=`<polygon
+    points="${vertices}"
+    fill="#a3d0c5"
+    fill-opacity=".24"
+    stroke="#a3d0c5"
+    stroke-width="2.5"/>`;
+
+  scores.forEach((score,index)=>{
+
+    const [x,y]=point(index,score/100);
+
+    markup+=`<circle
+      cx="${x}" cy="${y}"
+      r="4"
+      fill="${dimensions[index].color}"/>`;
+
+  });
+
+  dimensions.forEach((d,index)=>{
+
+    const [x,y]=point(index,1.32);
+
+    markup+=`<text
+      x="${x}" y="${y-4}"
+      text-anchor="middle"
+      font-size="12"
+      fill="${d.color}">
+      ${d.name}
+      </text>`;
+
+    markup+=`<text
+      x="${x}" y="${y+14}"
+      text-anchor="middle"
+      font-size="14"
+      fill="${d.color}">
+      ${scores[index]}%
+      </text>`;
+
+  });
+
+  $("radar").innerHTML=markup;
+}
+
+function pairKey(a,b){
+
+  return [a,b].sort((x,y)=>x-y).join("-");
+}
+
+function showResult(){
+
+  if(answers.some(a=>a===null))return;
+
+  finalScores=calculateScores(
+    questions,answers
+  );
+
+  const ranking=dimensions.map((d,index)=>({
+
+    ...d,
+
+    index:index,
+
+    score:finalScores[index]
+
+  })).sort((a,b)=>b.score-a.score);
+
+  const first=ranking[0];
+  const second=ranking[1];
+
+  const spread=
+    first.score-ranking[4].score;
+
+  let description="";
+  let subtitle="";
+
+  if(spread<=12){
+
+    finalTitle="多元的界線協調者";
+
+    subtitle="五項界線價值分布相近";
+
+    description=
+      "你在本次情境選擇中沒有呈現特別集中的思想方向。這可能反映不同情境中的價值取捨，也可能是本測驗未能充分區分你的立場。";
+
+  }else if(first.score<50){
+
+    finalTitle="開放的界線探索者";
+
+    subtitle="目前未呈現明顯的高分維度";
+
+    description=
+      "本次結果未呈現特別突出的界線價值。這不代表缺乏界線，而是表示你的選擇與本測驗設定的五項維度契合程度有限。";
+
+  }else if(
+    second.score>=50&&
+    first.score-second.score<=15
+  ){
+
+    const leading=ranking.filter(d=>
+
+      d.score>=50&&
+      first.score-d.score<=15
+
+    );
+
+    if(leading.length>2){
+
+      finalTitle="多元的界線探索者";
+
+      subtitle=leading.map(d=>d.name).join(" × ");
+
+      description=
+        "你的選擇同時反映數個較突出的界線價值，適合透過下方配對分析理解它們之間的關係。";
+
+    }else{
+
+      const pair=combinations[
+        pairKey(first.index,second.index)
+      ];
+
+      finalTitle=pair.title;
+
+      subtitle=first.name+" × "+second.name;
+
+      description=pair.desc;
+
+    }
+
+  }else{
+
+    finalTitle=first.title;
+
+    subtitle="主要思想維度："+first.name;
+
+    description=first.desc;
+
+  }
+
+  $("resultTitle").textContent=finalTitle;
+
+  $("resultSubtitle").textContent=subtitle;
+
+  $("pattern").innerHTML=`
+
+    <h3>${subtitle}</h3>
+
+    <p>${description}</p>
+
+    <p>這些傾向是對本次選擇的描述，
+    並非固定人格分類。</p>
+
+  `;
+
+  radarChart(finalScores);
+
+  $("scores").innerHTML=dimensions.map((d,i)=>`
+
+    <div class="score-row">
+
+      <div class="score-label">
+      <span>${d.name}</span>
+      <strong style="color:${d.color}">
+      ${finalScores[i]}%
+      </strong>
+      </div>
+
+      <div class="bar">
+      <div class="bar-fill"
+      style="width:${finalScores[i]}%;
+      background:${d.color}">
+      </div>
+      </div>
+
+      <p class="muted">${d.value}</p>
+
+    </div>
+
+  `).join("");
+
+  const threshold=ranking[2].score;
+
+  const leading=ranking.filter(d=>
+
+    d.score>=50&&d.score>=threshold
+
+  );
+
+  const pairResults=[];
+
+  for(let i=0;i<leading.length;i++){
+
+    for(let j=i+1;j<leading.length;j++){
+
+      const a=leading[i];
+
+      const b=leading[j];
+
+      const pair=combinations[
+        pairKey(a.index,b.index)
+      ];
+
+      pairResults.push(`
+
+        <div class="analysis">
+
+        <h3>${a.name} × ${b.name}</h3>
+
+        <p>${pair.tension}</p>
+
+        </div>
+
+      `);
+
+    }
+  }
+
+  if(pairResults.length){
+
+    $("tension").innerHTML=
+      pairResults.join("")+
+      `<p class="notice">
+      思想張力是反思提示，
+      並非判定你具有心理衝突。
+      </p>`;
+
+  }else{
+
+    $("tension").innerHTML=`
+
+      <div class="analysis">
+
+      <h3>延伸反思</h3>
+
+      <p>${first.question}</p>
+
+      <p>目前沒有足夠的高分維度，
+      因此不強行推論思想之間的衝突。</p>
+
+      </div>
+
+    `;
+
+  }
+
+  $("analysis").innerHTML=ranking.map(d=>`
+
+    <div class="analysis"
+    style="border-left-color:${d.color}">
+
+      <h3 style="color:${d.color}">
+      ${d.name} · ${d.score}%
+      </h3>
+
+      <p>${d.score>=50?d.desc:d.low}</p>
+
+      <h3>核心價值</h3>
+
+      <p>${d.value}</p>
+
+      <h3>留給你的問題</h3>
+
+      <p>${d.question}</p>
+
+    </div>
+
+  `).join("");
+
+  showPage("result");
+}
+
+async function shareResult(){
+
+  const text=
+    "《無形的疆界》V1.0\n\n"+
+    "我的界線圖譜："+finalTitle+"\n\n"+
+    dimensions.map((d,i)=>
+
+      d.name+"："+finalScores[i]+"%"
+
+    ).join("\n")+
+
+    "\n\n探索你的界線：\n"+
+    location.origin+location.pathname;
+
+  try{
+
+    if(navigator.share){
+
+      await navigator.share({
+
+        title:"無形的疆界",
+
+        text:text
+
+      });
+
+    }else if(navigator.clipboard){
+
+      await navigator.clipboard.writeText(text);
+
+      alert("測驗結果已複製！");
+
+    }else{
+
+      prompt("複製測驗結果",text);
+
+    }
+
+  }catch(error){
+
+    if(error.name!=="AbortError"){
+
+      prompt("複製測驗結果",text);
+
+    }
+
+  }
+}
+
+// 自動檢查題數、選項、權重、
+// 計分上下限與隨機排列正確性。
+
+function selfTest(){
+
+  if(bank.length!==16){
+
+    throw new Error("Incorrect question count");
+
+  }
+
+  if(dimensions.length!==5){
+
+    throw new Error("Incorrect dimension count");
+
+  }
+
+  bank.forEach(item=>{
+
+    if(item.a.length!==4){
+
+      throw new Error("Incorrect option count");
+
+    }
+
+    item.a.forEach(option=>{
+
+      if(option[1].length!==5||
+        option[1].some(v=>
+          !Number.isInteger(v)||v<0||v>4
+        )){
+
+        throw new Error("Invalid weights");
+
+      }
+
+    });
+
+  });
+
+  const audit=[];
+
+  for(let k=0;k<5;k++){
+
+    const best=bank.map(item=>
+
+      item.a.reduce((best,a,i)=>
+
+        a[1][k]>item.a[best][1][k]?
+        i:best,0
+
+      )
+
+    );
+
+    const worst=bank.map(item=>
+
+      item.a.reduce((worst,a,i)=>
+
+        a[1][k]<item.a[worst][1][k]?
+        i:worst,0
+
+      )
+
+    );
+
+    if(calculateScores(bank,best)[k]!==100){
+
+      throw new Error("Maximum scoring error");
+
+    }
+
+    if(calculateScores(bank,worst)[k]!==0){
+
+      throw new Error("Minimum scoring error");
+
+    }
+
+    const minimum=bank.reduce((sum,item)=>
+
+      sum+Math.min(...item.a.map(a=>a[1][k])),0
+
+    );
+
+    const maximum=bank.reduce((sum,item)=>
+
+      sum+Math.max(...item.a.map(a=>a[1][k])),0
+
+    );
+
+    audit.push({
+
+      dimension:dimensions[k].name,
+
+      minimum:minimum,
+
+      maximum:maximum
+
+    });
+
+    for(let j=k+1;j<5;j++){
+
+      if(!combinations[pairKey(k,j)]){
+
+        throw new Error("Missing combination");
+
+      }
+
+    }
+
+  }
+
+  const reversed=bank.map(item=>({
+
+    ...item,
+
+    a:[...item.a].reverse()
+
+  }));
+
+  const original=calculateScores(
+    bank,Array(16).fill(0)
+  );
+
+  const reordered=calculateScores(
+    reversed,Array(16).fill(3)
+  );
+
+  if(original.some((v,i)=>v!==reordered[i])){
+
+    throw new Error("Option ordering error");
+
+  }
+
+  console.table(audit);
+
+  console.log(
+    "Boundary V1.0 self-test passed"
+  );
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
