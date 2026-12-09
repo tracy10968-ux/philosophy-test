@@ -1,0 +1,1748 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151c20">
+<title>理性的盲區｜思想的邊界</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+  --bg:#151c20;
+  --panel:#1d2b2d;
+  --accent:#a3d0c5;
+  --gold:#d2bb91;
+  --text:#edf4f2;
+  --muted:#a5b9b7;
+  --border:#405856;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(
+    ellipse at top,#304b48,var(--bg) 65%);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,
+  "Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+
+main{
+  max-width:620px;
+  margin:auto;
+  padding:24px 16px 50px;
+}
+
+.panel{
+  padding:28px 20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:24px;
+  box-shadow:0 20px 60px #0004;
+}
+
+.hidden{display:none!important}
+.center{text-align:center}
+
+.english{
+  color:var(--accent);
+  font-size:11px;
+  letter-spacing:3px;
+  line-height:2;
+}
+
+h1{
+  font-size:34px;
+  letter-spacing:4px;
+  color:var(--accent);
+}
+
+h2{font-size:23px;line-height:1.7}
+
+h3{
+  font-size:17px;
+  color:var(--accent);
+  line-height:1.6;
+}
+
+p{line-height:1.9}
+
+.muted{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.home-link{
+  display:inline-block;
+  margin-bottom:20px;
+  color:var(--gold);
+  text-decoration:none;
+  font-size:13px;
+}
+
+.symbol{
+  width:140px;
+  display:block;
+  margin:15px auto 25px;
+}
+
+.divider{
+  height:1px;
+  background:var(--border);
+  margin:25px 0;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  margin:26px 0;
+}
+
+.stats strong{
+  display:block;
+  color:var(--accent);
+  font-size:25px;
+}
+
+.stats span{
+  color:var(--muted);
+  font-size:12px;
+}
+
+button{
+  display:block;
+  width:100%;
+  padding:16px;
+  margin-top:12px;
+  border-radius:13px;
+  border:1px solid var(--border);
+  font:inherit;
+  line-height:1.7;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+
+.primary{
+  background:linear-gradient(
+    135deg,#a3d0c5,#6d9e95);
+  color:#152825;
+  border:0;
+  font-weight:bold;
+}
+
+.secondary{
+  background:transparent;
+  color:var(--muted);
+}
+
+.option{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  background:#283c3d;
+  color:var(--text);
+  text-align:left;
+}
+
+.option:hover,
+.option:focus-visible,
+.option.selected{
+  background:#36504f;
+  border-color:var(--accent);
+}
+
+.letter{
+  color:var(--accent);
+  font-size:19px;
+  flex-shrink:0;
+}
+
+.question-count{
+  display:flex;
+  justify-content:space-between;
+  color:var(--accent);
+  font-size:12px;
+  letter-spacing:2px;
+}
+
+.progress{
+  height:6px;
+  border-radius:9px;
+  overflow:hidden;
+  background:#344947;
+  margin:15px 0 25px;
+}
+
+.progress-fill{
+  height:100%;
+  background:var(--accent);
+  transition:width .25s;
+}
+
+.radar{
+  display:block;
+  width:100%;
+  max-width:460px;
+  margin:20px auto;
+}
+
+.result-title{
+  color:var(--accent);
+  font-size:27px;
+  line-height:1.6;
+  margin:15px 0;
+}
+
+.score-row{margin:22px 0}
+
+.score-label{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+.bar{
+  height:8px;
+  background:#344947;
+  border-radius:9px;
+  overflow:hidden;
+}
+
+.bar-fill{
+  height:100%;
+  border-radius:9px;
+}
+
+.analysis{
+  background:#263a3b;
+  padding:18px;
+  border-radius:12px;
+  border-left:3px solid var(--accent);
+  margin:18px 0;
+}
+
+.analysis p{font-size:14px}
+
+.gold{
+  color:var(--gold);
+}
+
+.notice{
+  color:var(--muted);
+  font-size:11px;
+  text-align:center;
+  line-height:1.9;
+}
+
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin:20px 0;
+}
+
+.tag{
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:8px 12px;
+  color:var(--accent);
+  font-size:12px;
+}
+
+details{
+  padding:15px;
+  margin:10px 0;
+  background:#263a3b;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+summary{
+  color:var(--accent);
+  cursor:pointer;
+  line-height:1.7;
+}
+
+details p{
+  font-size:14px;
+  color:var(--muted);
+}
+
+a{color:var(--accent)}
+
+.quote{
+  color:var(--gold);
+  text-align:center;
+  line-height:2;
+  padding:25px 0;
+  font-size:16px;
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<a class="home-link" href="index.html">
+← 返回思想的邊界
+</a>
+
+<section id="home" class="panel center">
+
+<svg class="symbol"
+viewBox="0 0 160 160"
+fill="none" stroke="#a3d0c5">
+
+<circle cx="80" cy="80" r="72" opacity=".25"/>
+<circle cx="80" cy="80" r="57" opacity=".6"/>
+
+<polygon points="80,18 134,49 134,111
+80,142 26,111 26,49"/>
+
+<path d="M22 80 Q80 12 138 80
+Q80 148 22 80Z"/>
+
+<circle cx="80" cy="80" r="23"/>
+<circle cx="80" cy="80" r="12"
+fill="#a3d0c5" opacity=".7"/>
+
+<path d="M80 8 V152"
+stroke-dasharray="3 7" opacity=".4"/>
+
+</svg>
+
+<div class="english">
+THE BLIND SPOT OF REASON
+</div>
+
+<h1>理性的盲區</h1>
+
+<p>
+你以為自己正在理性思考。<br>
+但你所相信的真相，<br>
+是否也存在尚未察覺的盲區？
+</p>
+
+<div class="divider"></div>
+
+<div class="stats">
+<div><strong>20</strong><span>情境題</span></div>
+<div><strong>6</strong><span>認知維度</span></div>
+<div><strong>5–7</strong><span>分鐘</span></div>
+</div>
+
+<div class="tags">
+
+<span class="tag">信念固著</span>
+<span class="tag">權威依賴</span>
+<span class="tag">群體從眾</span>
+<span class="tag">情緒推論</span>
+<span class="tag">經驗錨定</span>
+<span class="tag gold">認知彈性</span>
+
+</div>
+
+<p class="muted">
+請選擇最接近你實際反應的答案，<br>
+而不是看起來最理性的答案。
+</p>
+
+<button class="primary" onclick="startQuiz()">
+開始認知探索 →
+</button>
+
+<p class="notice">
+VERSION 1.0<br>
+認知偏誤・理性與自我反思
+</p>
+
+</section>
+
+<section id="quiz" class="panel hidden">
+
+<div class="question-count">
+<span id="counter"></span>
+<span id="percent"></span>
+</div>
+
+<div class="progress">
+<div id="progress" class="progress-fill"></div>
+</div>
+
+<div class="english" id="chapter"></div>
+
+<h2 id="question"></h2>
+
+<p class="muted">
+請選擇最符合你真實反應的選項。
+</p>
+
+<div id="options"></div>
+
+<button class="secondary" id="back"
+onclick="previousQuestion()">
+← 上一題
+</button>
+
+</section>
+
+<section id="result" class="panel hidden">
+
+<div class="center">
+
+<div class="english">
+YOUR COGNITIVE PROFILE
+</div>
+
+<h2>你的認知圖譜</h2>
+
+<div id="resultTitle"
+class="result-title"></div>
+
+<p id="resultSubtitle" class="muted"></p>
+
+</div>
+
+<svg id="radar" class="radar"
+viewBox="0 0 400 400"
+role="img"
+aria-label="六維度認知雷達圖">
+</svg>
+
+<p class="notice">
+青綠色指標呈現五種判斷傾向。<br>
+金色指標呈現認知彈性。<br>
+圖形面積不代表理性程度。
+</p>
+
+<div class="divider"></div>
+
+<h2>六維度認知分析</h2>
+
+<div id="scores"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+PATTERNS OF REASONING
+</div>
+
+<h2>你的思考模式</h2>
+
+<div id="pattern"></div>
+
+<div class="divider"></div>
+
+<div class="english">
+COGNITIVE REFLECTION
+</div>
+
+<h2>值得留意的認知傾向</h2>
+
+<div id="analysis"></div>
+
+<div class="divider"></div>
+
+<h2>認知偏誤知識庫</h2>
+
+<p class="muted">
+點擊各項概念，了解它們在日常生活中的表現。
+</p>
+
+<div id="knowledge"></div>
+
+<p class="muted">
+
+延伸閱讀：
+
+<a href="https://dictionary.apa.org/"
+target="_blank"
+rel="noopener noreferrer">
+APA 心理學詞典
+</a>
+
+</p>
+
+<div class="divider"></div>
+
+<h2>回顧你的選擇</h2>
+
+<p class="muted">
+重新思考每一道題目所涉及的判斷條件。
+</p>
+
+<div id="review"></div>
+
+<div class="quote">
+理性最危險的盲區，<br>
+或許就是深信自己沒有盲區。
+</div>
+
+<button class="primary" onclick="shareResult()">
+分享我的認知圖譜
+</button>
+
+<button class="secondary" onclick="startQuiz()">
+重新探索
+</button>
+
+<button class="secondary"
+onclick="location.href='index.html'">
+返回思想的邊界
+</button>
+
+<p class="notice">
+
+本測驗為教育性思想探索。<br><br>
+
+六項維度及選項權重為自訂設計，
+並非經過學術信效度驗證的心理量表。<br><br>
+
+結果僅反映本次自述選擇，
+不能證明實際認知偏誤、智力、
+批判思考能力或心理健康程度。<br><br>
+
+不同情境可能需要不同的判斷策略。
+信任專家、參考經驗與保持警覺，
+本身並不等於認知偏誤。<br><br>
+
+本站不主動蒐集作答資料。
+
+</p>
+
+</section>
+</main>
+
+<script>
+
+// 權重順序：
+// 0 信念固著
+// 1 權威依賴
+// 2 群體從眾
+// 3 情緒推論
+// 4 經驗錨定
+// 5 認知彈性
+//
+// 0 至 4 為自訂傾向權重。
+// 不代表行為好壞或心理健康程度。
+// 不相關的維度不參與該題的分數差異。
+
+const bank=[
+
+// 第一章
+
+{
+c:"相互矛盾的資訊",
+q:"你在網路上看到兩篇文章，針對同一件事情提出完全相反的解釋，你會？",
+a:[
+["優先閱讀與自己原本理解相近的文章。",[4,0,0,0,1,1]],
+["比較雙方引用的資料與論證過程。",[0,0,0,0,0,4]],
+["參考兩篇文章作者的專業背景。",[0,2,0,0,0,2]],
+["觀察哪一篇文章獲得更多人的支持。",[0,0,3,0,0,1]]
+],
+note:"文章的可信度不能單靠作者身分、受歡迎程度或是否符合自己的觀點決定。這些線索可以協助判斷，但仍須檢查證據。"
+},
+
+{
+c:"被推翻的信念",
+q:"你長期相信的一個觀念，突然出現了與之矛盾的新研究，你會？",
+a:[
+["暫時保留原本的觀念，等待更多研究。",[1,0,0,0,0,2]],
+["尋找其他研究，確認原本的觀念是否仍然成立。",[2,0,0,0,0,2]],
+["檢查新研究的方法與證據，再調整自己的看法。",[0,0,0,0,0,4]],
+["參考自己過去的實際經驗，判斷研究是否可信。",[1,0,0,0,3,1]]
+],
+note:"保留原有觀點不一定是固著。重要的是你是否以相同的證據標準，檢驗支持與反對原有信念的資訊。"
+},
+
+{
+c:"不喜歡的人",
+q:"一個你非常討厭的人，提出了一個具有說服力的論點，你會？",
+a:[
+["承認他的論點有道理，但仍然不喜歡他。",[0,0,0,0,0,4]],
+["懷疑他提出這個論點背後的動機。",[1,0,0,3,0,1]],
+["保留判斷，直到其他可信的人提出相同看法。",[0,2,1,0,0,2]],
+["優先尋找這個論點可能存在的漏洞。",[2,0,0,2,0,2]]
+],
+note:"不喜歡一個人與他的論點是否成立，是兩個不同問題。檢查論點的漏洞合理，但也應對自己喜歡的人使用相同標準。"
+},
+
+{
+c:"完美的解釋",
+q:"某個理論似乎能夠解釋你過去遇到的所有困惑，你會？",
+a:[
+["將它作為理解世界的重要框架。",[3,0,0,0,2,1]],
+["嘗試尋找這個理論無法解釋的情況。",[0,0,0,0,0,4]],
+["了解提出這個理論的人是否具有專業背景。",[0,2,0,0,0,2]],
+["先觀察它能否有效解決自己目前的問題。",[0,0,0,0,1,3]]
+],
+note:"一個理論能解釋許多經驗，不代表它必然正確。值得進一步思考的是，它是否能接受反例與檢驗。"
+},
+
+// 第二章
+
+{
+c:"專家的分歧",
+q:"兩位具有相近專業資格的專家，對同一個問題提出不同結論，你會？",
+a:[
+["相信研究經歷與資歷較豐富的一方。",[0,4,0,0,0,1]],
+["比較雙方的證據、研究方法與適用條件。",[0,0,0,0,0,4]],
+["選擇與自己過去經驗較相符的結論。",[2,0,0,0,4,1]],
+["等待更多同領域的專家形成共識。",[0,1,0,0,0,3]]
+],
+note:"專業共識與單純多數意見不同。前者可以建立在累積證據之上，因此等待可靠共識也可能是審慎的判斷方式。"
+},
+
+{
+c:"沉默的少數",
+q:"在一場團體討論中，所有人都支持同一個觀點，只有你持不同意見，你會？",
+a:[
+["暫時不表態，以免影響討論氣氛。",[0,0,3,0,0,1]],
+["重新思考自己是否忽略了什麼。",[0,0,1,0,0,3]],
+["提出自己的理由，請大家共同檢視。",[0,0,0,0,0,4]],
+["先私下詢問自己信任的人，再決定是否發言。",[0,0,2,0,0,2]]
+],
+note:"選擇沉默可能出於社交策略或安全考量，不必然表示內心從眾。應區分公開表態與真正改變信念。"
+},
+
+{
+c:"學歷與論點",
+q:"兩個人提出相似的論點，其中一位擁有相關領域的博士學位，另一位沒有相關學歷，你會？",
+a:[
+["優先相信具有專業資格的人。",[0,3,0,0,0,1]],
+["分別檢查兩人的論證與證據。",[0,0,0,0,0,4]],
+["更重視兩人是否具有實際操作經驗。",[0,0,0,0,2,2]],
+["參考其他專業人士對兩人的評價。",[0,1,0,0,0,3]]
+],
+note:"相關專業資格具有參考價值，但不應取代對具體主張及其證據的檢驗。"
+},
+
+{
+c:"集體的決定",
+q:"一個團體曾經多次作出成功的決策，這次提出的方案卻讓你感到疑慮，你會？",
+a:[
+["相信團體過去累積的判斷經驗。",[0,0,1,0,3,1]],
+["提出疑慮，確認這次的條件是否有所不同。",[0,0,0,0,0,4]],
+["如果大部分成員都認同，就先接受方案。",[0,0,4,0,0,1]],
+["依照自己對這次事件的直覺決定是否支持。",[0,0,0,4,1,1]]
+],
+note:"團體過去的成功值得參考，但不能保證當前決策正確。條件改變時，過往經驗的適用程度也可能改變。"
+},
+
+// 第三章
+
+{
+c:"沒有回覆的訊息",
+q:"一位平時經常與你聯絡的朋友，突然一整天沒有回覆訊息，你首先會？",
+a:[
+["回想自己最近是否做了讓對方不高興的事。",[0,0,0,1,1,2]],
+["根據他過去的生活習慣推測可能的原因。",[0,0,0,0,2,2]],
+["暫時保留各種可能性，等待更多資訊。",[0,0,0,0,0,4]],
+["詢問共同朋友是否知道他的近況。",[0,0,0,0,0,3]]
+],
+note:"沒有回覆只是一項已知事實。對方生氣、忙碌或遇到其他狀況，都是仍須確認的可能性。回想原因不等於已經認定原因。"
+},
+
+{
+c:"令人憤怒的影片",
+q:"你看到一段令人憤怒的影片，但影片只有事件發生時的部分畫面，你會？",
+a:[
+["根據影片中已經看見的行為作出判斷。",[0,0,0,2,1,1]],
+["尋找完整影片與事件的前後經過。",[0,0,0,0,0,4]],
+["閱讀留言，了解其他人如何解讀。",[0,0,2,0,0,2]],
+["根據自己曾經遇過的類似事件理解這段影片。",[1,0,0,2,4,1]]
+],
+note:"情緒可以提醒我們注意重要事件，但片段畫面未必足以支持對整起事件的完整判斷。"
+},
+
+{
+c:"不安的直覺",
+q:"你第一次接觸某個人，對方沒有任何明顯不當的行為，卻讓你感到不安，你會？",
+a:[
+["將不安視為重要警訊，暫時保持距離。",[0,0,0,1,0,2]],
+["思考對方是否具有與過往負面經驗相似的特徵。",[0,0,0,1,3,3]],
+["保留不安的感受，但不急著判定對方的人品。",[0,0,0,0,0,4]],
+["參考其他認識他的人所提供的評價。",[0,0,2,0,0,2]]
+],
+note:"保持距離是一種安全策略，並不等於認定對方具有惡意。情緒推理的問題，在於直接將感受當作外部事實。"
+},
+
+{
+c:"令人感動的故事",
+q:"一個感人的故事宣稱，某種生活方式徹底改變了一個人的人生，你會？",
+a:[
+["被故事打動，願意嘗試相同的生活方式。",[0,0,0,4,0,1]],
+["確認這個人的經歷是否具有普遍參考價值。",[0,0,0,0,0,4]],
+["觀察是否還有其他人分享相似的成功經驗。",[1,0,1,0,1,2]],
+["根據這個故事與自己人生經歷的相似程度判斷。",[1,0,0,2,3,2]]
+],
+note:"個人的成功故事可能是真實的，但不能單靠故事確立因果關係，也不能保證對其他人具有相同效果。"
+},
+
+// 第四章
+
+{
+c:"價格的錯覺",
+q:"某件商品原價6,000元，現在特價3,000元，但你並不知道同類商品的市場價格，你會？",
+a:[
+["認為五折具有相當大的吸引力。",[0,0,0,1,4,1]],
+["比較同類商品的實際價格與品質。",[0,0,0,0,0,4]],
+["根據自己過去購買類似商品的價格判斷。",[0,0,0,0,2,2]],
+["參考其他消費者對這件商品的評價。",[0,0,1,0,0,2]]
+],
+note:"原價可能形成價格錨點，使折扣看起來特別有吸引力。但商品是否值得購買，仍取決於實際價值及替代方案。"
+},
+
+{
+c:"第一次的印象",
+q:"你第一次與某人合作時，對方犯了一個嚴重錯誤，但後續幾次的表現都相當出色，你會？",
+a:[
+["仍將第一次的錯誤視為重要參考。",[1,0,0,0,3,1]],
+["根據所有合作經驗重新評估他的能力。",[0,0,0,0,0,4]],
+["認為後續的表現可能是為了彌補第一次的失誤。",[3,0,0,0,3,1]],
+["詢問其他曾與他合作的人如何評價他。",[0,0,1,0,0,3]]
+],
+note:"第一印象可能影響後續資訊的解讀。不過，嚴重錯誤也可能具有持續的風險意義，重點是評估所有證據，而非機械地遺忘過去。"
+},
+
+{
+c:"成功的經驗",
+q:"你曾經用某種方法成功解決一個問題，現在遇到看起來十分相似的情況，你會？",
+a:[
+["優先使用上次成功的方法。",[0,0,0,0,3,1]],
+["確認這次與上次的條件有哪些差異。",[0,0,0,0,0,4]],
+["參考其他人在類似情況下採用的方法。",[0,0,1,0,0,3]],
+["根據這次情況帶給自己的感受調整做法。",[0,0,0,3,0,2]]
+],
+note:"經驗可以有效節省判斷時間，但當環境條件不同時，仍須重新檢查舊方法是否適用。"
+},
+
+{
+c:"已經付出的代價",
+q:"你花費大量時間與金錢投入一項計畫，卻發現原本預期的成果可能無法達成，你會？",
+a:[
+["繼續投入一段時間，避免先前的努力白費。",[3,0,0,1,4,0]],
+["只評估未來的成本與可能收益，再決定是否繼續。",[0,0,0,0,0,4]],
+["參考有類似經歷的人最後如何選擇。",[0,0,1,0,1,2]],
+["考量自己對這項計畫的情感與重視程度。",[0,0,0,2,0,2]]
+],
+note:"已經無法收回的成本，不應單獨成為繼續投入的理由。但計畫未來能提供的情感價值，仍然可以是合理的決策因素。"
+},
+
+// 第五章
+
+{
+c:"公開的錯誤",
+q:"你曾經公開發表某個觀點，後來發現自己引用的資料有誤，你會？",
+a:[
+["公開更正資料，重新檢視原本的結論。",[0,0,0,0,0,4]],
+["修正引用的資料，但保留仍有其他理由支持的結論。",[0,0,0,0,0,4]],
+["暫時不再討論，等待自己掌握更完整的資訊。",[1,0,0,0,0,2]],
+["先確認其他人是否也對相同資料提出質疑。",[0,0,3,0,0,1]]
+],
+note:"修正錯誤不一定需要放棄整個結論。如果仍有充分且獨立的理由支持結論，保留它也可以符合認知彈性。"
+},
+
+{
+c:"未知的答案",
+q:"當別人向你詢問一個你並不熟悉的問題時，你會？",
+a:[
+["根據自己已知的資訊提出暫時性的推測。",[0,0,0,0,0,3]],
+["坦白表示目前不知道，確認資料後再回答。",[0,0,0,0,0,4]],
+["參考自己曾經聽過的相關專家說法。",[0,2,0,0,0,2]],
+["透過與對方討論，嘗試共同推導答案。",[0,0,0,0,0,3]]
+],
+note:"承認不知道、提出明確標示的暫時假設，以及查找可靠資料，都可以是合理的認知策略。"
+},
+
+{
+c:"不同的世界觀",
+q:"你遇到一個人生經歷與你完全不同，價值觀也與你相差甚遠的人，你會？",
+a:[
+["嘗試理解他的經歷如何形塑他的觀點。",[0,0,0,0,0,4]],
+["以自己的價值標準檢視他的觀點。",[1,0,0,0,0,2]],
+["尋找雙方都能接受的證據與討論原則。",[0,0,0,0,0,4]],
+["保留彼此的差異，不必強求相互理解。",[0,0,0,0,0,2]]
+],
+note:"價值觀的差異未必存在唯一正確答案。理解不同立場，不代表必須放棄原本的價值原則。"
+},
+
+{
+c:"理性的傲慢",
+q:"假如有一天，你發現自己長期批評他人的某種思考偏誤，其實也存在於自己身上，你會？",
+a:[
+["分析自己在哪些情境下容易出現這種偏誤。",[0,0,0,0,0,4]],
+["區分自己的情況與過去所批評的案例是否真的相同。",[1,0,0,0,0,3]],
+["尋找其他人對自己思考方式的評價。",[0,0,1,0,0,3]],
+["接受人無法完全避免偏誤，重新思考自己對理性的要求。",[0,0,0,0,0,4]]
+],
+note:"辨識自身偏誤需要反思，也需要一致的判斷標準。承認人的認知限制，不等於放棄改善思考的可能。"
+}
+
+];
+
+const chapters=[
+"第一章｜你所相信的真相",
+"第二章｜權威與群體",
+"第三章｜感受與事實",
+"第四章｜經驗與判斷",
+"第五章｜理性的自我檢驗"
+];
+
+const dimensions=[
+
+{
+name:"信念固著",
+color:"#a3d0c5",
+label:"既有信念的影響",
+desc:"這項維度探索你在接收新資訊時，是否傾向使用既有觀念作為主要判斷框架。",
+high:"你的部分選擇較重視原有信念及支持它的資訊。可以留意自己是否對反對意見使用了不同的證據標準。",
+low:"你的選擇較少以維持既有信念作為優先考量，但這不代表實際思考中完全沒有確認偏誤。",
+question:"如果相同的證據支持與反對你的信念，你會以相同標準評估它嗎？"
+},
+
+{
+name:"權威依賴",
+color:"#8db8d0",
+label:"專業與身分線索",
+desc:"這項維度探索你在判斷資訊時，對專業資格、資歷及權威身分的重視程度。",
+high:"你較常參考權威或專業資格作為判斷線索。這可以節省資訊成本，但仍值得確認專業是否與問題相關。",
+low:"你的選擇較少依靠權威身分直接判斷主張，但也要注意是否充分考慮可靠的專業知識。",
+question:"你相信的是專家這個人，還是他所提出的證據與論證？"
+},
+
+{
+name:"群體從眾",
+color:"#b1b8dc",
+label:"群體與社會線索",
+desc:"這項維度探索多數意見、團體氣氛與他人評價在你作出判斷時所扮演的角色。",
+high:"你較常參考群體意見或他人的反應。這可能是資訊蒐集或社交協調策略，不能單獨證明盲目從眾。",
+low:"你的選擇較少將群體支持作為主要判斷依據，但獨立思考仍不應排除可靠的共同知識。",
+question:"如果你不知道其他人的選擇，你原本會如何判斷？"
+},
+
+{
+name:"情緒推論",
+color:"#d4a6ad",
+label:"感受與事實的關係",
+desc:"這項維度探索情緒、直覺與好惡如何影響你對事件和資訊的理解。",
+high:"你的部分選擇較重視當下感受。情緒具有重要資訊價值，但感到不安或憤怒，不必然代表對事件的解釋正確。",
+low:"你的選擇較少直接依靠情緒進行判斷，但情緒仍可以是值得理解的心理訊號。",
+question:"我現在知道的是一項事實，還是一種感受所產生的推測？"
+},
+
+{
+name:"經驗錨定",
+color:"#9bbdb4",
+label:"過往經驗與初始資訊",
+desc:"這項維度探索第一印象、既有經驗及初始參考資訊對後續判斷的影響。",
+high:"你較常使用既有經驗或初始資訊作為判斷起點。值得檢查這些參考是否仍然適用於當前條件。",
+low:"你的選擇較少依靠過往經驗或初始印象，但仍可適度運用可靠經驗，避免不必要的重複探索。",
+question:"如果我沒有這段過往經驗，現在會如何理解同一件事？"
+},
+
+{
+name:"認知彈性",
+color:"#d2bb91",
+label:"反思與修正的意願",
+desc:"這項維度探索你是否願意保留不確定性、檢查不同解釋，並在必要時修正自己的觀點。",
+high:"你的選擇較常反映檢視證據與保留不同可能性的意願。這是一種值得持續實踐的思考策略，但不等於已經消除認知偏誤。",
+low:"你的本次選擇較少凸顯主動檢驗及修正觀點的策略。可以嘗試為重要判斷設定重新檢查的條件。",
+question:"什麼樣的證據，會使我願意改變目前的看法？"
+}
+
+];
+
+const knowledge=[
+
+{
+name:"確認偏誤",
+english:"Confirmation Bias",
+desc:"人可能傾向尋找、解讀或記住支持既有信念的資訊，而對相反證據給予較少注意。",
+example:"相信某個觀念後，只閱讀支持它的文章。",
+practice:"刻意尋找可靠的反方證據，並使用一致的檢驗標準。"
+},
+
+{
+name:"信念持續效應",
+english:"Belief Perseverance",
+desc:"即使原本支持某個信念的證據遭到否定，人仍可能繼續保留該信念。",
+example:"得知一則傳聞已被證實不實，卻仍以傳聞形成的印象評價當事人。",
+practice:"重新列出支持原本結論的有效證據，排除已被推翻的理由。"
+},
+
+{
+name:"權威偏誤",
+english:"Authority Bias",
+desc:"因為某個主張來自權威人物，而給予超過其證據所能支持的信任。",
+example:"僅因為某人具有知名度，就相信他在不相關領域提出的主張。",
+practice:"區分專業資格、相關領域及主張本身的證據。"
+},
+
+{
+name:"從眾效應",
+english:"Conformity",
+desc:"個人的表態或行為受到群體規範及多數意見影響。",
+example:"因為團體成員都支持某個方案，而放棄提出原本的疑慮。",
+practice:"在接觸群體意見之前，先記錄自己的初步判斷。"
+},
+
+{
+name:"情緒推理",
+english:"Emotional Reasoning",
+desc:"將個人感受直接視為外部事實的證據，而未充分檢驗其他可能性。",
+example:"因為自己感到被討厭，就直接認定別人真的討厭自己。",
+practice:"區分感受、已知事實及仍待確認的推測。"
+},
+
+{
+name:"定錨效應",
+english:"Anchoring Bias",
+desc:"初始資訊或參考數值可能對後續估計造成過大的影響。",
+example:"看到高昂原價後，將折扣價格判斷為划算，卻沒有比較市場行情。",
+practice:"尋找獨立的參考基準，再重新作出估計。"
+},
+
+{
+name:"首因效應",
+english:"Primacy Effect",
+desc:"較早接觸的資訊可能在記憶或印象形成中具有較大的影響。",
+example:"對一個人的第一次印象長期影響後續評價。",
+practice:"定期重新檢視後續出現的資訊及行為變化。"
+},
+
+{
+name:"沉沒成本謬誤",
+english:"Sunk Cost Fallacy",
+desc:"因為已付出且無法收回的成本，而持續投入原本不值得繼續的計畫。",
+example:"只因已花費大量金錢，就不願停止失去前景的計畫。",
+practice:"從現在開始評估未來的成本、收益及替代方案。"
+},
+
+{
+name:"認知彈性",
+english:"Cognitive Flexibility",
+desc:"依據不同情境與資訊調整思考方式、觀點或行動策略的能力。",
+example:"發現舊方法不適用於新問題時，願意重新建立解決方案。",
+practice:"替同一個問題提出數種可能解釋，並思考各自的適用條件。"
+},
+
+{
+name:"偏誤盲點",
+english:"Bias Blind Spot",
+desc:"人可能較容易辨識他人的認知偏誤，卻低估自己也受到偏誤影響的程度。",
+example:"認為別人的判斷受到情緒影響，卻認定自己的判斷完全客觀。",
+practice:"將用來檢查他人論點的標準，同樣應用在自己身上。"
+}
+
+];
+
+const $=id=>document.getElementById(id);
+
+let questions=[];
+let answers=[];
+let current=0;
+let finalScores=[];
+let finalTitle="";
+
+function shuffle(items){
+
+  const arr=[...items];
+
+  for(let i=arr.length-1;i>0;i--){
+
+    const j=Math.floor(Math.random()*(i+1));
+
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+
+  }
+
+  return arr;
+}
+
+function showPage(id){
+
+  ["home","quiz","result"].forEach(name=>{
+
+    $(name).classList.toggle(
+      "hidden",name!==id
+    );
+
+  });
+
+  window.scrollTo(0,0);
+}
+
+function startQuiz(){
+
+  questions=bank.map((item,index)=>({
+
+    ...item,
+
+    chapter:chapters[Math.floor(index/4)],
+
+    a:shuffle(item.a)
+
+  }));
+
+  answers=Array(questions.length).fill(null);
+
+  current=0;
+
+  finalScores=[];
+
+  finalTitle="";
+
+  showPage("quiz");
+
+  renderQuestion();
+}
+
+function renderQuestion(){
+
+  const item=questions[current];
+
+  const progress=Math.round(
+    current/questions.length*100
+  );
+
+  $("counter").textContent=
+    "QUESTION "+
+    String(current+1).padStart(2,"0")+
+    " / "+questions.length;
+
+  $("percent").textContent=progress+"%";
+
+  $("progress").style.width=progress+"%";
+
+  $("chapter").textContent=item.chapter;
+
+  $("question").textContent=item.q;
+
+  $("options").innerHTML="";
+
+  const questionIndex=current;
+
+  item.a.forEach((choice,index)=>{
+
+    const button=document.createElement("button");
+
+    button.className="option";
+
+    if(answers[current]===index){
+
+      button.classList.add("selected");
+
+    }
+
+    const letter=document.createElement("span");
+
+    letter.className="letter";
+
+    letter.textContent=["A","B","C","D"][index];
+
+    const content=document.createElement("span");
+
+    content.textContent=choice[0];
+
+    button.append(letter,content);
+
+    button.onclick=()=>{
+
+      selectAnswer(index,questionIndex);
+
+    };
+
+    $("options").appendChild(button);
+
+  });
+
+  $("back").style.visibility=
+    current===0?"hidden":"visible";
+}
+
+function selectAnswer(index,questionIndex){
+
+  if(current!==questionIndex)return;
+
+  if(current>=questions.length)return;
+
+  answers[current]=index;
+
+  current++;
+
+  if(current<questions.length){
+
+    renderQuestion();
+
+    window.scrollTo(0,0);
+
+  }else{
+
+    showResult();
+
+  }
+}
+
+function previousQuestion(){
+
+  if(current>0){
+
+    current--;
+
+    renderQuestion();
+
+    window.scrollTo(0,0);
+
+  }
+}
+
+// 六項維度獨立標準化。
+// 無差異權重的題目不會改變該維度分數。
+
+function calculateScores(items,responses){
+
+  if(items.length!==responses.length){
+
+    throw new Error("Incomplete answers");
+
+  }
+
+  const totals=Array(6).fill(0);
+
+  const minima=Array(6).fill(0);
+
+  const maxima=Array(6).fill(0);
+
+  items.forEach((item,index)=>{
+
+    const answer=responses[index];
+
+    if(!Number.isInteger(answer)||
+      answer<0||answer>=item.a.length){
+
+      throw new Error("Invalid answer");
+
+    }
+
+    for(let k=0;k<6;k++){
+
+      totals[k]+=item.a[answer][1][k];
+
+      const values=item.a.map(a=>a[1][k]);
+
+      minima[k]+=Math.min(...values);
+
+      maxima[k]+=Math.max(...values);
+
+    }
+
+  });
+
+  return totals.map((total,k)=>{
+
+    const range=maxima[k]-minima[k];
+
+    if(range===0){
+
+      throw new Error("Empty dimension");
+
+    }
+
+    return Math.max(0,Math.min(100,
+
+      Math.round(
+        (total-minima[k])/range*100
+      )
+
+    ));
+
+  });
+}
+
+function radarChart(scores){
+
+  const cx=200;
+  const cy=200;
+  const radius=112;
+
+  function point(index,ratio){
+
+    const angle=-Math.PI/2+
+      index*Math.PI/3;
+
+    return [
+
+      cx+Math.cos(angle)*radius*ratio,
+
+      cy+Math.sin(angle)*radius*ratio
+
+    ];
+  }
+
+  function polygon(ratio){
+
+    return dimensions.map((d,index)=>
+
+      point(index,ratio).join(",")
+
+    ).join(" ");
+  }
+
+  let markup="";
+
+  for(let level=1;level<=5;level++){
+
+    markup+=`<polygon
+      points="${polygon(level/5)}"
+      fill="none"
+      stroke="#52706e"
+      stroke-width=".8"/>`;
+
+  }
+
+  dimensions.forEach((d,index)=>{
+
+    const [x,y]=point(index,1);
+
+    markup+=`<line
+      x1="${cx}" y1="${cy}"
+      x2="${x}" y2="${y}"
+      stroke="${index===5?"#d2bb91":"#52706e"}"
+      stroke-width="1"/>`;
+
+  });
+
+  for(let level=1;level<=5;level++){
+
+    markup+=`<text
+      x="${cx+5}"
+      y="${cy-radius*level/5+3}"
+      font-size="9"
+      fill="#a5b9b7">
+      ${level*20}
+      </text>`;
+
+  }
+
+  const vertices=scores.map((score,index)=>
+
+    point(index,score/100).join(",")
+
+  ).join(" ");
+
+  markup+=`<polygon
+    points="${vertices}"
+    fill="#a3d0c5"
+    fill-opacity=".22"
+    stroke="#a3d0c5"
+    stroke-width="2.4"/>`;
+
+  scores.forEach((score,index)=>{
+
+    const [x,y]=point(index,score/100);
+
+    markup+=`<circle
+      cx="${x}" cy="${y}" r="4"
+      fill="${dimensions[index].color}"/>`;
+
+  });
+
+  dimensions.forEach((d,index)=>{
+
+    const [x,y]=point(index,1.37);
+
+    markup+=`<text
+      x="${x}" y="${y-4}"
+      text-anchor="middle"
+      font-size="12"
+      fill="${d.color}">
+      ${d.name}
+      </text>`;
+
+    markup+=`<text
+      x="${x}" y="${y+14}"
+      text-anchor="middle"
+      font-size="14"
+      fill="${d.color}">
+      ${scores[index]}%
+      </text>`;
+
+  });
+
+  $("radar").innerHTML=markup;
+}
+
+function renderPattern(scores){
+
+  const biases=dimensions.slice(0,5).map((d,i)=>({
+
+    ...d,
+
+    score:scores[i],
+
+    index:i
+
+  })).sort((a,b)=>b.score-a.score);
+
+  const flexibility=scores[5];
+
+  const highest=biases[0].score;
+
+  const leading=biases.filter(d=>
+
+    d.score>=60&&highest-d.score<=10
+
+  );
+
+  let desc="";
+
+  if(flexibility>=65&&highest>=60){
+
+    finalTitle="反思中的探索者";
+
+    desc="本次作答同時呈現較突出的判斷線索與認知彈性。願意修正觀點，與仍然受到經驗、信念或情緒影響，並不互相矛盾。";
+
+  }else if(flexibility>=65&&highest<60){
+
+    finalTitle="開放的檢視者";
+
+    desc="你的選擇較常反映檢查證據、保留不確定性與重新思考的意願。這仍然只是自述策略，不能證明實際判斷完全客觀。";
+
+  }else if(leading.length>1){
+
+    finalTitle="多元的判斷者";
+
+    desc="你的選擇反映多種較突出的判斷線索。不同情境可能使你採用不同的理解方式。";
+
+  }else if(leading.length===1){
+
+    const titles=[
+
+      "信念的檢視者",
+
+      "專業線索的參考者",
+
+      "群體資訊的觀察者",
+
+      "感受的觀察者",
+
+      "經驗的運用者"
+
+    ];
+
+    finalTitle=titles[leading[0].index];
+
+    desc="本次作答中，「"+leading[0].label+"」相對突出。這項結果適合作為反思起點，而非固定人格判定。";
+
+  }else{
+
+    finalTitle="情境的探索者";
+
+    desc="本次作答未呈現特別突出的判斷線索。這可能反映你依照情境採用不同策略，也可能是測驗未能充分涵蓋你的思考方式。";
+
+  }
+
+  $("resultTitle").textContent=finalTitle;
+
+  $("resultSubtitle").textContent=
+
+    leading.length?
+    "較突出的判斷傾向："+
+
+    leading.map(d=>d.name).join("、"):
+
+    "未呈現明顯集中的判斷傾向";
+
+  $("pattern").innerHTML=`
+
+    <div class="analysis">
+
+    <h3>${finalTitle}</h3>
+
+    <p>${desc}</p>
+
+    </div>
+
+    <div class="analysis"
+    style="border-left-color:#d2bb91">
+
+    <h3 class="gold">
+    認知彈性 · ${flexibility}%
+    </h3>
+
+    <p>${flexibility>=65?
+      "你較常選擇重新檢視與修正觀點的策略。":
+      flexibility<=35?
+      "本次作答較少凸顯主動修正觀點的策略。":
+      "你的選擇呈現一定程度的反思與情境調整。"
+    }</p>
+
+    <p>認知彈性與其他維度獨立計算，
+    不會抵銷偏誤傾向的分數。</p>
+
+    </div>
+
+  `;
+}
+
+function showResult(){
+
+  if(answers.some(a=>a===null))return;
+
+  finalScores=calculateScores(
+
+    questions,answers
+
+  );
+
+  renderPattern(finalScores);
+
+  radarChart(finalScores);
+
+  $("scores").innerHTML=dimensions.map((d,i)=>`
+
+    <div class="score-row">
+
+      <div class="score-label">
+
+      <span style="color:${d.color}">
+      ${d.name}
+      </span>
+
+      <strong style="color:${d.color}">
+      ${finalScores[i]}%
+      </strong>
+
+      </div>
+
+      <div class="bar">
+
+      <div class="bar-fill"
+      style="width:${finalScores[i]}%;
+      background:${d.color}">
+      </div>
+
+      </div>
+
+      <p class="muted">${d.desc}</p>
+
+    </div>
+
+  `).join("");
+
+  $("analysis").innerHTML=dimensions.map((d,i)=>{
+
+    const score=finalScores[i];
+
+    const explanation=
+
+      score>=60?d.high:
+
+      score<=35?d.low:
+
+      "你的本次選擇在這項維度呈現中間程度的分布，可能會依照情境調整判斷方式。";
+
+    return `
+
+      <div class="analysis"
+      style="border-left-color:${d.color}">
+
+        <h3 style="color:${d.color}">
+        ${d.name} · ${score}%
+        </h3>
+
+        <p>${explanation}</p>
+
+        <h3>反思問題</h3>
+
+        <p>${d.question}</p>
+
+      </div>
+
+    `;
+
+  }).join("");
+
+  $("knowledge").innerHTML=knowledge.map(k=>`
+
+    <details>
+
+      <summary>${k.name}</summary>
+
+      <div class="english">${k.english}</div>
+
+      <p>${k.desc}</p>
+
+      <h3>日常例子</h3>
+
+      <p>${k.example}</p>
+
+      <h3>反思練習</h3>
+
+      <p>${k.practice}</p>
+
+    </details>
+
+  `).join("");
+
+  $("review").innerHTML=questions.map((q,i)=>`
+
+    <details>
+
+      <summary>
+      ${String(i+1).padStart(2,"0")}
+      ｜${q.c}
+      </summary>
+
+      <p>${q.q}</p>
+
+      <h3>你的選擇</h3>
+
+      <p>${q.a[answers[i]][0]}</p>
+
+      <h3>延伸思考</h3>
+
+      <p>${q.note}</p>
+
+    </details>
+
+  `).join("");
+
+  showPage("result");
+}
+
+async function shareResult(){
+
+  const text=
+
+    "《理性的盲區》V1.0\n\n"+
+
+    "我的認知圖譜："+finalTitle+"\n\n"+
+
+    dimensions.map((d,i)=>
+
+      d.name+"："+finalScores[i]+"%"
+
+    ).join("\n")+
+
+    "\n\n以上為思想探索結果，並非心理診斷。"+
+
+    "\n\n探索你的認知圖譜：\n"+
+
+    location.origin+location.pathname;
+
+  try{
+
+    if(navigator.share){
+
+      await navigator.share({
+
+        title:"理性的盲區",
+
+        text:text
+
+      });
+
+    }else if(navigator.clipboard){
+
+      await navigator.clipboard.writeText(text);
+
+      alert("測驗結果已複製！");
+
+    }else{
+
+      prompt("複製測驗結果",text);
+
+    }
+
+  }catch(error){
+
+    if(error.name!=="AbortError"){
+
+      prompt("複製測驗結果",text);
+
+    }
+
+  }
+}
+
+// 檢查題數、權重、分數上下限、
+// 各維度的題目覆蓋率，以及選項排列。
+
+function selfTest(){
+
+  if(bank.length!==20){
+
+    throw new Error("Incorrect question count");
+
+  }
+
+  if(dimensions.length!==6){
+
+    throw new Error("Incorrect dimension count");
+
+  }
+
+  if(knowledge.length!==10){
+
+    throw new Error("Incorrect knowledge count");
+
+  }
+
+  bank.forEach(item=>{
+
+    if(item.a.length!==4){
+
+      throw new Error("Incorrect option count");
+
+    }
+
+    if(!item.note){
+
+      throw new Error("Missing reflection");
+
+    }
+
+    item.a.forEach(option=>{
+
+      if(option[1].length!==6||
+
+        option[1].some(v=>
+
+          !Number.isInteger(v)||v<0||v>4
+
+        )){
+
+        throw new Error("Invalid weights");
+
+      }
+
+    });
+
+  });
+
+  const audit=[];
+
+  for(let k=0;k<6;k++){
+
+    const best=bank.map(item=>
+
+      item.a.reduce((best,a,i)=>
+
+        a[1][k]>item.a[best][1][k]?
+
+        i:best,0
+
+      )
+
+    );
+
+    const worst=bank.map(item=>
+
+      item.a.reduce((worst,a,i)=>
+
+        a[1][k]<item.a[worst][1][k]?
+
+        i:worst,0
+
+      )
+
+    );
+
+    if(calculateScores(bank,best)[k]!==100){
+
+      throw new Error("Maximum scoring error");
+
+    }
+
+    if(calculateScores(bank,worst)[k]!==0){
+
+      throw new Error("Minimum scoring error");
+
+    }
+
+    const coverage=bank.filter(item=>{
+
+      const weights=item.a.map(a=>a[1][k]);
+
+      return Math.max(...weights)>
+
+        Math.min(...weights);
+
+    }).length;
+
+    const minimum=bank.reduce((sum,item)=>
+
+      sum+Math.min(...item.a.map(a=>a[1][k])),0
+
+    );
+
+    const maximum=bank.reduce((sum,item)=>
+
+      sum+Math.max(...item.a.map(a=>a[1][k])),0
+
+    );
+
+    audit.push({
+
+      dimension:dimensions[k].name,
+
+      minimum:minimum,
+
+      maximum:maximum,
+
+      coverage:coverage
+
+    });
+
+  }
+
+  const reversed=bank.map(item=>({
+
+    ...item,
+
+    a:[...item.a].reverse()
+
+  }));
+
+  const original=calculateScores(
+
+    bank,Array(20).fill(0)
+
+  );
+
+  const reordered=calculateScores(
+
+    reversed,Array(20).fill(3)
+
+  );
+
+  if(original.some((v,i)=>v!==reordered[i])){
+
+    throw new Error("Option ordering error");
+
+  }
+
+  console.table(audit);
+
+  console.log(
+    "Cognition V1.0 self-test passed"
+  );
+}
+
+selfTest();
+
+</script>
+</body>
+</html>
