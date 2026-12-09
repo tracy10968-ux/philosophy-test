@@ -254,6 +254,21 @@ button{
   *{transition:none!important}
 }
 </style>
+
+<link rel="canonical" href="https://tracy10968-ux.github.io/philosophy-test/boundary.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tracy10968-ux.github.io/philosophy-test/boundary.html">
+<meta property="og:title" content="無形的疆界｜思想的邊界">
+<meta property="og:description" content="16 題情境思想測驗。探索人際界線、自主性與責任。">
+<meta property="og:image" content="https://tracy10968-ux.github.io/philosophy-test/boundary-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="無形的疆界 專屬封面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="無形的疆界｜思想的邊界">
+<meta name="twitter:description" content="探索人際界線、自主性與責任。">
+<meta name="twitter:image" content="https://tracy10968-ux.github.io/philosophy-test/boundary-cover.png">
 </head>
 
 <body>
@@ -313,7 +328,7 @@ THE INVISIBLE BOUNDARY
 </button>
 
 <p class="notice">
-VERSION 1.0<br>
+VERSION 1.1<br>
 人際界線・自主與責任
 </p>
 
@@ -1325,7 +1340,7 @@ function showResult(){
 async function shareResult(){
 
   const text=
-    "《無形的疆界》V1.0\n\n"+
+    "《無形的疆界》V1.1\n\n"+
     "我的界線圖譜："+finalTitle+"\n\n"+
     dimensions.map((d,i)=>
 
@@ -1513,6 +1528,27 @@ function selfTest(){
 }
 
 selfTest();
+
+</script>
+<script>
+
+(function(){
+const cfg={"key": "boundary", "title": "無形的疆界", "en": "INVISIBLE BOUNDARIES", "count": 16, "url": "https://tracy10968-ux.github.io/philosophy-test/boundary.html"};
+const style=document.createElement('style');style.textContent=`#thoughtShare{position:fixed;inset:0;z-index:9999;background:#000b;display:flex;align-items:center;justify-content:center;padding:12px}#thoughtShare[hidden]{display:none}#thoughtShare .ts-panel{width:min(100%,560px);max-height:90vh;max-height:90dvh;overflow:auto;background:#1b2b2c;color:#e5efeb;border:1px solid #557c75;border-radius:16px;padding:16px;box-sizing:border-box}#thoughtShare h2{color:#d5bc95;margin:0 0 12px}#thoughtShare img{display:block;width:100%;height:auto;border-radius:8px}#thoughtShare button{display:block;width:100%;margin:10px 0;padding:12px;border:1px solid #557c75;border-radius:8px;background:#2b4442;color:#e5efeb;font:inherit;cursor:pointer}#thoughtShare button.ts-primary{background:#d5bc95;color:#1b2b2c}#thoughtShare button:disabled{opacity:.45}#thoughtShare p{font-size:14px;color:#b9d2cb}#thoughtShare .ts-close{position:sticky;top:0;z-index:1}`;document.head.append(style);
+const box=document.createElement('div');box.id='thoughtShare';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.innerHTML='<div class="ts-panel"><button class="ts-close">返回測驗結果</button><h2>你的思想・分享卡</h2><img alt="個人測驗結果分享卡"><p role="status">正在生成圖片…</p><button class="ts-primary" data-action="share" disabled>分享圖片</button><button data-action="save" disabled>儲存 PNG 圖片</button><button data-action="copy">複製測驗連結</button></div>';document.body.append(box);
+let blob=null,file=null,url='',gen=0,trigger=null;const msg=box.querySelector('p'),img=box.querySelector('img'),share=box.querySelector('[data-action=share]'),save=box.querySelector('[data-action=save]');
+function close(){box.hidden=true;gen++;if(trigger)trigger.focus()}
+box.querySelector('.ts-close').onclick=close;box.onclick=e=>{if(e.target===box)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()});
+function make(){const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d'),gold='#d5bc95',purple='#9ccdc2',ink='#e5efeb';const g=x.createLinearGradient(0,0,1080,1350);g.addColorStop(0,'#2b4744');g.addColorStop(1,'#142020');x.fillStyle=g;x.fillRect(0,0,1080,1350);x.strokeStyle='#557c75';x.lineWidth=3;x.strokeRect(30,30,1020,1290);x.strokeStyle=gold;x.lineWidth=1;x.strokeRect(42,42,996,1266);
+function txt(t,y,size,color=ink,bold=false,xx=540,max=940){x.fillStyle=color;x.font=`${bold?'bold ':''}${size}px "PingFang TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif`;x.textAlign='center';x.textBaseline='middle';x.fillText(t,xx,y,max)}
+txt(cfg.en,95,24,purple);txt(cfg.title,165,60,gold,true);txt(finalTitle,255,54,gold,true);txt(document.getElementById('resultSubtitle').textContent,320,27,ink);x.strokeStyle='#557c75';x.beginPath();x.moveTo(100,365);x.lineTo(980,365);x.stroke();const a=dimensions.map((p,i)=>({...p,score:finalScores[i]})),n=a.length,cx=540,cy=710,r=210;const point=(i,f)=>[cx+Math.sin(i*2*Math.PI/n)*r*f,cy-Math.cos(i*2*Math.PI/n)*r*f];function poly(f,values){x.beginPath();a.forEach((p,i)=>{let z=point(i,values?p.score/100:f);i?x.lineTo(...z):x.moveTo(...z)});x.closePath()}
+for(let f of [.2,.4,.6,.8,1]){poly(f);x.strokeStyle='#557c75';x.stroke()}a.forEach((p,i)=>{x.beginPath();x.moveTo(cx,cy);x.lineTo(...point(i,1));x.stroke();let [xx,yy]=point(i,1.40);txt(p.short||p.name,yy-15,n>8?22:27,purple,false,xx,190);txt(p.score+'%',yy+19,28,ink,true,xx,170)});poly(1,true);x.fillStyle='#9ccdc255';x.fill();x.strokeStyle=gold;x.lineWidth=4;x.stroke();a.forEach((p,i)=>{x.beginPath();x.arc(...point(i,p.score/100),5,0,Math.PI*2);x.fillStyle=gold;x.fill()});x.strokeStyle='#557c75';x.beginPath();x.moveTo(100,1055);x.lineTo(980,1055);x.stroke();txt(cfg.count+' 題 · 思想探索',1100,27,purple);txt('思想的邊界 · SAPERE AUDE',1190,34,gold,true);txt('思想反思用途 · 非心理診斷',1245,23,ink);return c;}
+function open(e){if(!finalScores.length)return;trigger=e.currentTarget;let id=++gen;box.hidden=false;box.querySelector('.ts-close').focus();blob=file=null;share.disabled=save.disabled=true;msg.textContent='正在生成圖片…';img.removeAttribute('src');if(url)URL.revokeObjectURL(url);try{make().toBlob(b=>{if(id!==gen)return;if(!b){msg.textContent='圖片生成失敗，請重試。';return}blob=b;file=new File([b],cfg.key+'-result.png',{type:'image/png'});url=URL.createObjectURL(b);img.src=url;save.disabled=share.disabled=false;msg.textContent='圖片已就緒，可分享或儲存。'},'image/png')}catch(err){msg.textContent='圖片生成失敗，請重試。'}}
+share.onclick=async()=>{if(!file)return;try{if(navigator.canShare&&navigator.canShare({files:[file]})&&navigator.share){await navigator.share({files:[file],title:cfg.title});}else{msg.textContent='此瀏覽器不支援直接分享圖片，請先儲存 PNG，再從社群 App 傳送。'}}catch(e){if(e.name!=='AbortError')msg.textContent='無法直接分享，請先儲存 PNG。'}};
+save.onclick=()=>{if(!url)return;const a=document.createElement('a');a.href=url;a.download=cfg.key+'-result.png';document.body.append(a);a.click();a.remove();msg.textContent='已送出圖片下載指令；若手機未下載，可長按上方圖片儲存。'};
+box.querySelector('[data-action=copy]').onclick=async()=>{try{await navigator.clipboard.writeText(cfg.url);msg.textContent='已複製測驗連結。'}catch(e){prompt('複製測驗連結',cfg.url)}};
+const original=document.querySelector('#result button[onclick="shareResult()"]');if(original){const b=document.createElement('button');b.className=original.className;b.textContent='生成結果分享卡';b.onclick=open;original.before(b);original.textContent='分享文字與網址';}
+})();
 
 </script>
 </body>
